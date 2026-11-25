@@ -8,6 +8,29 @@ All notable changes to Ultimate Envelopes are documented here.
 
 ---
 
+## v26.12.5 — 2026-11-25
+
+### New
+- **Update Balances:** enter balances by hand for accounts that have no bank feed, like a house, a car or a loan. Open it from the **Balances** tools or menu, type the new balances, pick the date and save. Each one is added to your **Balance History**. Accounts updated by a bank feed are shown but can't be changed here
+- **Add Account:** add an account that has no bank feed, with its name, institution, class, type, group and starting balance
+- **Update Account:** the pencil in an account's details lets you change its **Group**, **hide** it, and update its balance. Groups are picked from a list, or you can add a new one
+- **Hidden** filter on the Balances tab shows only the accounts marked Hide, so you can open them and unhide them
+- **None** grouping on the Balances tab: one list, A to Z
+- Each account shows whether it's updated by a **Bank feed** or by hand (**Manual**), and its Account ID at the bottom of its details
+
+### Improvements
+- **Net worth chart:** slimmer, rounded bars, less empty space below $0, bigger labels, and smaller **6M / 1Y / 2Y** buttons. The amounts sit at the top of the section
+- **Account balance chart:** a line through each month's balance, with the selected month's highest and lowest marked. Accounts that didn't change no longer show odd 0 / -0 labels
+- **Payday:** each envelope's status is a colored pill: green **Fully Funded**, blue for money still to fund, red **Overfunded**
+- On phones, the Balances table shows just Account and Balance, with a slimmer header
+
+### Fixes
+- **Liabilities** (accounts with Class **Liability**) always show as negative and are subtracted from group totals. Before, a mortgage could be added to its group's total
+- Accounts marked **Hide** are left off the Balances list on UE sheets too, as on Tiller sheets
+- Updating the same account twice on the same day now changes that day's balance instead of adding a second row the sheet would ignore
+
+---
+
 ## v26.12.4 — 2026-11-16
 
 ### Improvements
