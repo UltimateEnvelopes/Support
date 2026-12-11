@@ -4,33 +4,44 @@ All notable changes to Ultimate Envelopes are documented here.
 
 ---
 
-## Unreleased
+## v27.0.0 — 2026-12-11
 
 ### New
-- **Recurring Transactions:** the app finds your subscriptions, bills, paychecks and transfers in your transactions. Each one gets a score from 0 to 100 (timing, amount and history); tap its **Likely** or **Possible** pill to see why
-- **My Recurring:** mark a series **Recurring** (pick one or more types) or **Ignore**. Your choices are saved to a new **Recurring Rules** tab in your sheet. The list is grouped by type with monthly totals, and you can filter, sort, collapse groups, add a note to a series, or delete a rule
-- **Recurring tags:** each series is tagged **Recurring** plus how often it comes (Weekly to Annual), with suggested tags or your own. New charges are tagged when your transactions load
+- **Recurring Transactions:** the app finds your subscriptions, bills, paychecks and transfers in your transactions. Each one gets a score from 0 to 100 based on how regular its timing and amount are and how many times it has come; tap its **Likely** or **Possible** pill to see why, in plain words
+- **My Recurring:** mark a series **Recurring** (pick one or more types) or **Ignore**. Your choices are saved to a new **Recurring Rules** tab in your sheet. The list is grouped by type with monthly totals, and you can filter, sort, collapse groups, and see which ones have ended
+- **Edit a recurring item:** tap **Edit** to change its status, tags, **Next date** and the **Amount** of the next charge, or add a note. **Save** and **Cancel** keep or drop your changes
+- **Make recurring from a transaction:** a transaction's details show which recurring item it belongs to, with **View**. If it isn't recurring yet, tap **Make recurring**, pick how often and the type, and save. You can also take one charge out of a series
+- **Recurring tags:** each series is tagged **Recurring**, its type and how often it comes (Weekly to Annual). New charges are tagged when your transactions load. **Remove tag** takes all of them off
 - **Upcoming Recurring** card on Insights: what's due in the next 30 days, with late charges flagged, suggestions and calendar links. Filter by Expense, Income or Transfer, and by type, tag or frequency
-- **Transactions views:** pick **Month**, **Week**, **Day** or **Table** from one menu. The app opens on Day and remembers your choice. The calendar shows expected charges with an amber strip and **Expected** (orange **Late** when overdue), and tapping a day lists its transactions
-- **Show chips** on Transactions: Expenses, Income, Transfers, Recurring and Expected
-- **Edit Budgets:** on Payday, the pencil now opens **Budgets** and **Funding Templates** tabs. **Budgets** changes every envelope's budget at once from the month you pick forward; earlier months stay the same. For sheets using Budget Tools
-- **Payday filters:** show All, With an amount, Favorites, Underfunded or Negative balance, each with a count
+- **Transactions views:** pick **Month**, **Week**, **Day** or **Table** from the menu next to **+**. The app opens on Day and remembers your choice. Expected charges show with an outlined circle and **Expected** (red **Late** when overdue), and tapping a day lists its transactions
+- **Sort button** on Transactions: newest first to start; tap it to switch to oldest first. Day and Table both follow it
+- **Type filter** on Transactions: the filter button opens Expenses, Income, Transfers, Recurring and Expected. Expected charges are hidden to start. The button gets an orange outline while they're shown, and fills in when you've hidden a type
+- **Edit Budgets:** on Payday, **Edit** opens **Budgets** and **Funding Templates** tabs. **Budgets** changes every envelope's budget at once from the month you pick forward; earlier months stay the same. For sheets using Budget Tools
+- **Payday Show filter:** All, With an amount, Favorites, Underfunded or Negative balance, each with a count
 - **Rearrange groups** on Envelopes and Balances: tap **Rearrange** (bottom left) and drag groups into the order you want. It's saved for each Group by choice
-- **Net worth history:** tap **Total**, **Assets** or **Liabilities** on the Net Worth card, or **Assets**, **Liabilities** or **Net worth** on the Balances chart, to chart just that one
+- **Net worth history:** tap **Total**, **Assets** or **Liabilities** on the Net Worth card, or **Assets**, **Liabilities** or **Net worth** on the Balances chart, to chart just that one. **Assets** and **Liabilities** show your six largest accounts and **Other** as stacked bars; hover over a month (or tap it on a phone) to see each one
 
 ### Improvements
-- **Payday:** your funding templates are pills under **Fill from** (tap one to fill the amounts), on one slim line with the funding date and **Sweep**. The pills scroll sideways when there are many
+- **Payday bar:** the **Funding Date** and four round buttons on one slim line: **Fill from** (your funding templates as pills), **Show**, **Edit** and **Sweep**. The tab's old Payday Controls and tools panel are gone
 - **Payday summary:** Available to fund, Remaining to fund and Total funded side by side, with a status pill
-- **Payday:** the funding amount and its **±** are in one box. On larger screens, the Funding Progress column shows the progress bar; click it for the Balance, Budget, Funded and Remaining details
-- **Transactions on phones:** every day in one scrolling list, a month at a time, with month banners you can fold. The date bar and date strip stay at the top, and the list always opens on today
+- **Payday:** the funding amount and its **±** are in one box. On larger screens, the Funding Progress column shows the progress bar; click it for the Balance, Budget, Funded and Remaining details. **Fund Envelopes** shows Saving… then Saved
+- **Envelopes and Balances tools:** one row of round buttons, starting with **+**. **Filter** and **Group** open small panels; **Settings** opens the settings
+- **Envelope Settings, Balance Settings and the Settings tab** have a cleaner card layout with switches
+- **Transactions list:** every day in one scrolling list, a month at a time, on phones and in Day view on larger screens. Month banners show the month's total and fold away. The date strip has a dot for each type of transaction on a date and arrows for the week before and after
+- **Day headings** show a count circle for each type of transaction, so you can see a day's mix at a glance
+- **Money in** has a green **Deposit** or **Credit** strip, and each day lists Deposits, then Purchases, then Transfers
+- **Transactions toolbar:** **+**, the view menu, **All** / **Uncategorized**, then filter, sort and Recurring. Search and **Advanced** filters are one control
 - **Add Transaction:** a **Tags** field with your most-used tags, and **More** to search for or add a tag
 - **Uncategorized** transactions show a solid amber envelope pill everywhere (dashed now means an expected charge)
-- **Insights:** **Rearrange** mode, with a bar and grip for each card, replaces Edit layout
+- **Insights:** **Rearrange** mode, with a bar and grip for each card, replaces Edit layout. On larger screens you rearrange the dashboard in place, cards stay where you put them, and hidden cards wait in their own section
 - **Refreshed forms:** envelope details, New and Edit Envelope, transaction details, Split Transaction, Update Account and Update Balances now share one cleaner layout, with rounded section cards
 - **Budget & Templates** and **Recent Activity** use underline tabs
-- **Expand / collapse all** sits at the right end of the table header on larger screens
+- **Phones:** bigger buttons and pills that are easier to tap
+- **Dark mode:** selected pills, menus, the date strip, dropdowns and Insights colours are all easier to see
+- Pop-up panels and menus stay on the screen instead of running off the edge
 
 ### Fixes
+- Saving a transaction while new transactions were arriving from your bank feed could put the change on the wrong row. The app now saves by Transaction ID and checks the result
 - On phones, the amount boxes when editing funding templates no longer run off the right edge of the screen
 
 ---

@@ -9,7 +9,7 @@ toc_label: "On This Page"
 
 Categorizing a transaction means assigning it to an envelope, so its amount counts against that envelope's balance. In Tiller sheets, envelopes are called categories. It takes two taps and saves straight to your spreadsheet.
 
-A transaction needs categorizing when its envelope shows a dashed **Choose envelope** pill (Tiller sheets: **Choose category**). That covers transactions with a blank category or one marked Uncategorized or Unknown.
+A transaction needs categorizing when its envelope shows an amber **Choose envelope** pill (Tiller sheets: **Choose category**). That covers transactions with a blank category or one marked Uncategorized or Unknown.
 
 ## Find Transactions That Need Categorizing
 

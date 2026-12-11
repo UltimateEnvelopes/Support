@@ -68,11 +68,12 @@ The app has a tab for each part of your budget. Each page below covers what the 
 | [**Insights**](/ue26/companion-home/) | Your budget at a glance: balances, envelope health, favorites, top envelopes, and recent activity |
 | [**Envelopes**](/ue26/companion-envelopes/) | Envelope balances, per-envelope charts, and envelope settings |
 | [**Balances**](/ue26/companion-balances/) | Accounts, net worth over time, and balance settings |
-| [**Transactions**](/ue26/companion-transactions/) | Add, edit, search, and categorize transactions |
+| [**Transactions**](/ue26/companion-transactions/) | Add, edit, search, and categorize transactions, in a list or a calendar |
+| [**Recurring**](/ue26/companion-recurring/) | Subscriptions, bills and paychecks: what's recurring and what's due next |
 | [**Payday**](/ue26/companion-payday/) | Fund your envelopes when you get paid, with funding templates |
 | [**Settings**](/ue26/companion-settings/) | Theme, font size, starting tab, merchant logos, and your sheet connection |
 
-**Tip:** tap the tab you're already on to open its tools panel (the small arrow next to the name is the hint): filters, Group By, and that tab's actions and settings.
+**Tip:** on Envelopes and Balances, tap the tab you're already on to show its tools (the small arrow next to the name is the hint): add, filter, group, and that tab's settings. Transactions and Payday keep their tools at the top of the screen.
 {: .notice--info}
 
 If you connected a **Tiller Foundation** sheet instead of a UE Sheet, the app shows budget vs. actuals instead of envelopes, and Payday funding isn't available.

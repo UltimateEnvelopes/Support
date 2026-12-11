@@ -42,6 +42,8 @@ docs:
                 url: /ue26/categorize-transactions/
               - title: 'Split Transaction <span class="badge-now-available">(Now Available)</span>'
                 url: /ue26/split-transaction/
+              - title: 'Recurring Transactions <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>'
+                url: /ue26/companion-recurring/
           - title: 'Payday <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
             url: /ue26/companion-payday/
           - title: 'Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'

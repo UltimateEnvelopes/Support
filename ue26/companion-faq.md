@@ -49,11 +49,11 @@ No. The app reads and writes your Google Sheet directly, and your amounts and ba
 
 ### How do I add a transaction?
 
-On the **Transactions** tab, tap **＋** at the end of the row at the top (if you don't see the row, tap **Transactions** in the tab bar again). Fill in the description, amount, envelope, and account. It shows in the app right away and saves to your Google Sheet in the background.
+On the **Transactions** tab, tap **＋** at the start of the row at the top. Fill in the description, amount, envelope, and account. It shows in the app right away and saves to your Google Sheet in the background.
 
 ### Can I customize which columns are visible?
 
-Yes. Tap the tab again in the tab bar to open its tools panel, then **More Settings**, and check the columns you want. The order you check them is the order they appear. See [Envelope Settings](/ue26/companion-envelopes/#envelope-settings) and [Balance Settings](/ue26/companion-balances/#balance-settings).
+Yes. Tap the tab again in the tab bar to show its tools row, then **Settings**, and check the columns you want. The order you check them is the order they appear. See [Envelope Settings](/ue26/companion-envelopes/#envelope-settings) and [Balance Settings](/ue26/companion-balances/#balance-settings).
 
 On a phone, envelopes are shown as cards, so envelope column choices only appear on a computer.
 

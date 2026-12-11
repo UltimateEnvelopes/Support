@@ -125,20 +125,28 @@ Changes apply from the month you pick onward. Earlier months keep their amounts.
 ## Envelope Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
 {: #envelope-settings}
 
-### The Tools Panel <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+### The Tools Row <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
 {: #the-tools-panel}
 
-Tap **Envelopes** in the tab bar again (the small arrow next to the name is the hint) to open the tools panel. Tap it once more to close it; the app remembers whether you left it open.
+Tap **Envelopes** in the tab bar again (the small arrow next to the name is the hint) to show a row of round buttons above the list. Tap it once more to hide them; the app remembers whether you left them open.
 
-- **Filter pills:** Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All, or Hidden. Group totals add up only the envelopes you're showing.
-- **Group By pills:** Account, Group, Type, Visibility, or Off.
-- **New Envelope** creates an envelope, and **More Settings** opens Envelope Settings.
+| Button | What it does |
+|---|---|
+| **＋** | Create a new envelope. |
+| **Filter** | Show Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All, or Hidden envelopes. Group totals add up only the envelopes you're showing. |
+| **Group** | Group envelopes by Account, Group, Type, Visibility, or Off. |
+| **Settings** | Open Envelope Settings. |
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-tools.jpg" alt="Envelopes tools panel with filter pills, Group By pills, and New Envelope and More Settings buttons above the envelope list" caption="The Envelopes tools panel" %}
+**Filter** and **Group** open a small panel of pills. The button is filled in while a filter is on.
 
-### More Settings
+### Rearrange Groups <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+{: #rearrange-groups}
 
-Tap **More Settings** in the tools panel.
+Tap **Rearrange** at the bottom left of the list, then drag the groups into the order you want, and tap **Done**. The order is saved separately for each **Group** choice.
+
+### Envelope Settings
+
+Tap **Settings** in the tools row. Settings are grouped in sections, with switches to turn things on and off.
 
 | Setting | What it does |
 |---|---|

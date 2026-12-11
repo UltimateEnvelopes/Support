@@ -10,7 +10,7 @@ toc_label: "On This Page"
 Make the app look and work the way you like. Settings live in two places:
 
 - **The Settings tab** (this page) for app-wide choices: colors, text size, which tab opens first, and your sheet connection.
-- **Each tab's own settings** for what that screen shows. Tap the tab again in the tab bar to open its tools panel, then **More Settings**. See [Envelope Settings](/ue26/companion-envelopes/#envelope-settings) and [Balance Settings](/ue26/companion-balances/#balance-settings).
+- **Each tab's own settings** for what that screen shows. Tap the tab again in the tab bar to show its tools row, then **Settings**. See [Envelope Settings](/ue26/companion-envelopes/#envelope-settings) and [Balance Settings](/ue26/companion-balances/#balance-settings).
 
 ---
 

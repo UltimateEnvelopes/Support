@@ -17,18 +17,21 @@ Payday funding is available when the app is connected to a UE Sheet. It doesn't 
 ## The Payday Screen <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
 {: #the-payday-screen}
 
-At the top, two numbers keep you on track:
+At the top, three numbers keep you on track:
 
 - **Available to Fund:** income that hasn't been put into envelopes yet.
 - **Remaining to Fund:** how much your envelopes still need, after taking off any extra in envelopes that are over-funded. It counts down to $0.00 as you enter amounts, and turns red if your envelopes have more than their budgets overall.
+- **Total Funded:** the total of the amounts you've entered.
 
-When everything is covered, a small **All money allocated** badge appears.
+A status pill next to them tells you when everything is covered.
+
+Below them is the [Payday bar](#the-payday-bar), with the funding date and the Payday tools.
 
 Envelopes are grouped by their funding account. Tap an account to open it, or use **+** / **−** to open or close them all. Each account's header shows how much its envelopes still need, or **$X over-funded** in red, with a red edge, when they have more than they need.
 
 When you change the month, Payday shows **Loading Payday data…** until that month's numbers are in.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-overview.jpg" alt="Payday tab showing Available to Fund and Remaining to Fund, Show Payday Controls, and envelopes grouped by funding account" caption="The Payday tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-overview.jpg" alt="Payday tab showing the funding summary, the Payday bar, and envelopes grouped by funding account" caption="The Payday tab" %}
 
 ---
 
@@ -38,42 +41,45 @@ When you change the month, Payday shows **Loading Payday data…** until that mo
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-envelope.jpg" alt="Eating Out envelope on the Payday tab with funding amount box, plus-minus button, progress bar, balance, budget, funded, remaining, and notes" caption="An envelope on the Payday tab" %}
 
 - **Funding amount:** type how much to add.
-  - Use **±** to make it negative and take money *out* of the envelope.
+  - Use **±**, inside the same box, to make it negative and take money *out* of the envelope.
   - You can type simple math, like `250+75`, and it's worked out for you.
 - **Under the name:** how much the envelope still needs, **Fully Funded** when it's exactly covered, or **Overfunded $X** in red when it has more than its budget.
-- **Progress bar and numbers:** the envelope's **Balance**, **Budget**, **Funded** so far this month, and **Remaining** to fund.
+- **Progress bar and numbers:** the envelope's **Balance**, **Budget**, **Funded** so far this month, and **Remaining** to fund. On larger screens, click the progress bar to see these numbers.
 - **Notes:** add a comment. It's saved with the funding in your sheet's Funding Transactions.
 
 ---
 
 ## Fund Your Envelopes
 
-1. Enter amounts for the envelopes you want to fund, or apply a [funding template](#funding-templates).
-2. Check the **Funding Date**. It defaults to today (or the 1st, if you're viewing a future month).
-3. Tap **Fund Envelopes** at the bottom of the screen.
+1. Enter amounts for the envelopes you want to fund, or fill them from a [funding template](#funding-templates).
+2. Check the **Funding Date** on the Payday bar. It defaults to today (or the 1st, if you're viewing a future month).
+3. Tap **Fund Envelopes** at the bottom of the screen. It shows **Saving…**, then **Saved**.
 
 The amounts are saved to your sheet's **Funding Transactions**, and your envelope balances update.
 
 ---
 
-## Payday Controls
+## The Payday Bar <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+{: #the-payday-bar}
 
-Tap **Show Payday Controls** to open them.
+One slim bar holds the **Funding Date** and four round buttons. On a phone the buttons show just their icons.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-controls.jpg" alt="Payday Controls with Funding Templates dropdown, Funding Date, and Sweep Eligible Envelopes button" caption="Payday Controls" %}
-
-| Control | What it does |
+| Button | What it does |
 |---|---|
-| **Funding Templates** | Pick a saved template to fill in amounts for a specific paycheck or account. |
-| **Funding Date** | The date the funding is recorded on. |
-| **Sweep Eligible Envelopes** | Fills in amounts that bring every sweep-enabled envelope back to $0.00. |
+| **Fill from** | Shows your funding templates as pills. Tap one to fill in its amounts. |
+| **Show** | Choose which envelopes are listed: **All**, **With an amount**, **Favorites**, **Underfunded** or **Negative balance**. Each shows how many envelopes it has. |
+| **Edit** | Change your funding templates and budgets. See [Edit a Template](#edit-a-template) and [Edit Budgets](#edit-budgets). |
+| **Sweep** | **All eligible** fills in amounts that bring every sweep-enabled envelope back to $0.00. |
+
+Payday Controls and the Payday tools panel are gone. Everything they did is on this bar.
+{: .notice--info}
 
 ### Sweeping Envelopes
 
 Sweeping empties an envelope's leftover balance (or covers its overspending) so it starts fresh. It works on envelopes that have **Sweep** turned on.
 
 - **One envelope:** tap the broom icon next to its name.
-- **All of them:** tap **Sweep Eligible Envelopes**.
+- **All of them:** tap **Sweep** on the Payday bar, then **All eligible**.
 
 A note like *"Swept $-25.00 on …"* is added automatically. Tap the broom again to undo before you fund.
 
@@ -82,20 +88,18 @@ A note like *"Swept $-25.00 on …"* is added automatically. Tap the broom again
 ## Funding Templates <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
 {: #funding-templates}
 
-Templates save the amounts you usually give each envelope, for example one per paycheck. Pick one under **Payday Controls** to fill in its amounts, then adjust anything before you fund.
+Templates save the amounts you usually give each envelope, for example one per paycheck. Tap **Fill from** on the Payday bar and pick one to fill in its amounts, then adjust anything before you fund.
 
 <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span> Using [Budget Tools](/ue26/budget-tools/) in your sheet? Then the app isn't limited to the sheet's four templates:
 
-- The list shows your four sheet templates first, then every other template under **More templates**.
+- **Fill from** shows your four sheet templates first, then every other template.
 - Template amounts can change from month to month. The amounts filled in are the ones for the month of your **Funding Date**.
 
 ### Edit a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
 {: #edit-a-template}
 
-1. Tap **Payday** in the tab bar again to open the tools panel, then tap **Edit Templates**.
-
-   {% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-tools.jpg" alt="Payday tools panel with an Edit Templates button above Available to Fund" caption="The Payday tools panel" %}
-2. Choose the template to edit (for example, **Paycheck 1**, **Paycheck 2**). If you have more than fit on the screen, swipe the list or tap the **›** arrow.
+1. Tap **Edit** on the Payday bar, then the **Funding Templates** tab.
+2. Choose the template to edit (for example, **Paycheck 1**, **Paycheck 2**). If you have more than fit on the screen, swipe the list.
 3. Change the amounts. Each account header shows how many envelopes have an amount and the total.
 4. Tap **Save Template**. To leave without saving, tap **×**.
 
@@ -106,12 +110,26 @@ Editing a template only changes its saved amounts. Nothing is funded until you u
 
 On a sheet using [Budget Tools](/ue26/budget-tools/), template changes start from the sheet's budget month. Earlier months keep their amounts. To change a template from a different month, use **Budget & Templates** in an [envelope's details](/ue26/companion-envelopes/#budget--templates).
 
+### Edit Budgets <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+{: #edit-budgets}
+
+*Available on sheets using [Budget Tools](/ue26/budget-tools/).*
+
+Change every envelope's budget at once, from a month you choose.
+
+1. Tap **Edit** on the Payday bar, then the **Budgets** tab.
+2. Pick the **Budget Month** the new budgets start from, with the **‹ ›** arrows.
+3. Change the budgets you want.
+4. Tap **Save Budgets**. Earlier months keep their budgets.
+
+To change one envelope's budget, you can also use **Budget & Templates** in its [details](/ue26/companion-envelopes/#budget--templates).
+
 ### Add a Template <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
 {: #add-a-template}
 
 *Available on sheets using [Budget Tools](/ue26/budget-tools/).*
 
-1. In **Edit Templates**, tap the round **+** button at the start of the template list.
+1. Tap **Edit** on the Payday bar, then the **Funding Templates** tab. Tap the round **+** button at the start of the template list.
 2. Type a name and tap **Add** (or press Enter). **Cancel** brings the template list back.
 3. Enter amounts for the envelopes that should get money from it.
 4. Tap **Save Template**. The new template now appears in the **Funding Templates** list.
@@ -125,7 +143,7 @@ A new template is only kept once it has at least one amount saved.
 
 *Available on sheets using [Budget Tools](/ue26/budget-tools/), for templates other than the sheet's four.*
 
-- **Retire:** set every amount to $0.00 and tap **Save Template**. The template disappears from the Payday list but its history is kept. In Edit Templates it moves to the end of the list, faded. Enter amounts again to bring it back.
+- **Retire:** set every amount to $0.00 and tap **Save Template**. The template disappears from the Payday list but its history is kept. In the template editor it moves to the end of the list, faded. Enter amounts again to bring it back.
 - **Delete:** once a template's amounts are all saved at $0.00, its **🗑 Delete** button turns on. Tap it, then **Delete** to confirm. The template and its history are removed for good.
 
 The sheet's four templates can't be deleted from the app. To stop using one, pick a different template for that column in the sheet. See [Budget Tools](/ue26/budget-tools/#choose-which-four-templates-the-sheet-shows).
