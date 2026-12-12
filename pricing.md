@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Pricing"
-description: "Ultimate Envelopes is $19.99, one time: the UE Sheet add-on and the Companion App, with every future version included."
+description: "Ultimate Envelopes is only $19.99, one time: the UE Sheet add-on and the Companion App, with every future version included."
 permalink: /pricing/
 ---
 
-Ultimate Envelopes is **$19.99, one time**. You pay once and keep it for good, including every future version.
+Ultimate Envelopes is **only $19.99**, one time. You pay once and keep it for good, including every future version.
 
-[Get Ultimate Envelopes — $19.99](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary .btn--large}
+[Get Ultimate Envelopes — Only $19.99](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary .btn--large}
 
 ---
 

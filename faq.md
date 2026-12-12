@@ -16,7 +16,7 @@ Pick the FAQ for the part of Ultimate Envelopes you're using:
 
 ### How much does Ultimate Envelopes cost?
 
-Ultimate Envelopes is **$19.99, one time**. That covers the UE Sheet add-on and the Companion App, and every future version. See the [Pricing page](/pricing/) for details.
+Ultimate Envelopes is **only $19.99**, one time. That covers the UE Sheet add-on and the Companion App, and every future version. See the [Pricing page](/pricing/) for details.
 
 ### I already have UE 2026. Do I have to pay again?
 
