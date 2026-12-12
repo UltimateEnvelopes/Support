@@ -3,6 +3,7 @@ name: Build and Deploy Jekyll Site
 on:
   push:
     branches: [main]
+  # Also run by dev-docs.yml (on the dev branch) after each push to dev.
   workflow_dispatch:
 
 permissions:
@@ -35,6 +36,30 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+
+      # Dev docs: the dev branch, built into /dev/ (noindex) for the dev
+      # Companion's Help panel. Root-relative links in page Markdown
+      # ("/ue26/...") are rewritten so readers stay inside /dev/.
+      # Skipped when there is no dev branch.
+      - name: Checkout dev branch
+        id: devsrc
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: dev
+          path: dev-src
+
+      - name: Build dev docs into /dev/
+        if: steps.devsrc.outcome == 'success'
+        working-directory: dev-src
+        run: |
+          bundle install
+          bundle exec jekyll build --config _config.yml,_config_dev.yml --baseurl /dev -d ../_site/dev
+          find ../_site/dev -name '*.html' -exec perl -pi -e 's{\b(href|src|content|srcset|data-[\w-]+)="/(?!/|dev/)}{$1="/dev/}g' {} +
+          rm -f ../_site/dev/CNAME ../_site/dev/robots.txt ../_site/dev/sitemap.xml
+        env:
+          JEKYLL_ENV: production
+          BUNDLE_GEMFILE: ${{ github.workspace }}/dev-src/Gemfile
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
