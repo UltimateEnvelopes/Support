@@ -28,6 +28,18 @@ If your sheet has an **Emoji** column, each envelope's emoji shows in place of t
 
 ---
 
+## Add an Envelope
+{: #add-an-envelope}
+
+1. On the **Envelopes** tab, tap **Envelopes** in the tab bar again. A row of round buttons appears above the list (see [The Tools Row](#the-tools-panel)).
+2. Tap **＋**.
+3. Fill in the **Name**, pick a **Group** (or type a new one), and choose the **Type**: **Expense**, **Income** or **Transfer**. You can also [choose an emoji](#choose-an-emoji).
+4. Tap **Create Envelope**. It's added to your sheet and appears in the list.
+
+To set its funding account, savings target or switches, open it and tap the pencil (see [Edit an Envelope](#edit-an-envelope)).
+
+---
+
 ## Envelope Details
 {: #envelope-details}
 
@@ -79,7 +91,7 @@ Open any envelope for a full set of insights. The first card, **Summary**, shows
 - **Spending:** This month and last month.
 - **Budget / Funding:** the envelope's Budget and how much is Funded, with a **Budget used** bar. The bar is green, turns amber near your budget, and red once you're over.
 
-After that come the charts: current balance, a 12-month spending history chart, spending comparisons, funding progress, and savings balance over time. Tap a bar or point on any chart to focus on that period.
+After that come the charts: current balance, a 12-month spending history chart, spending comparisons, funding progress, and a savings plan toward the envelope's target. Tap a bar or point on any chart to focus on that period.
 
 <div class="screenshot-grid">
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-summary.png" alt="Groceries envelope's Summary card: Balances current and total $444.63, Spending this month -$142.87 and last month -$513.28, Budget $600 and Funded $300, Budget used 24%" caption="Summary" %}
@@ -87,7 +99,7 @@ After that come the charts: current balance, a 12-month spending history chart, 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-history.jpg" alt="Spending History chart for the Groceries envelope showing monthly totals and a trend vs. the prior month" caption="Spending History" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-comparison.jpg" alt="Spending Comparison chart for the Groceries envelope" caption="Spending Comparison" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-funding-progress.jpg" alt="Funding Progress chart for the Groceries envelope" caption="Funding Progress" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-savings-balance.jpg" alt="Savings Plan chart for the Car Maintenance envelope, 39% of the way to its target" caption="Savings Balance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-savings-balance.jpg" alt="Savings Plan chart for the Car Maintenance envelope, 39% of the way to its target" caption="Savings Plan" %}
 </div>
 
 You choose which charts appear, and in what order, in [Envelope Settings](#envelope-settings).
@@ -146,7 +158,7 @@ Tap **Envelopes** in the tab bar again (the small arrow next to the name is the 
 
 Tap **Rearrange** at the bottom left of the list, then drag the groups into the order you want, and tap **Done**. The order is saved separately for each **Group** choice.
 
-### Envelope Settings
+### The Settings Panel
 
 Tap **Settings** in the tools row. Settings are grouped in sections, with switches to turn things on and off.
 

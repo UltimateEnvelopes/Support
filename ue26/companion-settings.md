@@ -40,7 +40,7 @@ Below them:
 
 These choices are saved with your app, so they're the same on every device.
 
-Looking for the Tiller shortcut? It moved to the **ⓘ** menu at the bottom right of the footer, next to **Help & Docs**, on every tab except Settings. See [Help Inside the App](/ue26/companion-app/#help-inside-the-app-now-available).
+Looking for help or the Tiller shortcut? They're in the **ⓘ** menu at the bottom right of the footer (**Help & Docs** and **Open Tiller**), on every tab except Settings. See [Help Inside the App](/ue26/companion-app/#help-inside-the-app-now-available).
 {: .notice--info}
 
 <div class="screenshot-grid">

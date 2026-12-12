@@ -16,6 +16,13 @@ New versions arrive on their own. You always get the latest app the next time yo
 Set up the Companion App the old way (deploying it from a Companion App sheet)? You can stop using that copy. Open the link above instead, and connect the same budget sheet.
 {: .notice--info}
 
+## Before You Start
+
+You need a budget sheet in your Google Drive for the app to connect to:
+
+- **A UE Sheet**, already set up. If you haven't done that yet, start with [Getting Started with the UE Sheet](/ue26/getting-started/) and the [Startup Wizard](/ue26/startup-wizard/), then come back here.
+- **Or a Tiller Foundation Template sheet.** See [Companion for Tiller](/ue26/tiller/).
+
 ## Step 1: Open the App
 
 Go to **[ultimateenvelopes.com/app](https://www.ultimateenvelopes.com/app)** on your computer or phone. If Google asks you to sign in, use the Google account that has your budget sheet in its Drive.
@@ -49,7 +56,7 @@ The app loads your envelopes, balances and transactions. That's it.
 
 ## Next Steps
 
-- **Put it on your phone's home screen** for one-tap access. See [Can I put it on my phone's home screen?](/ue26/companion-faq/#can-i-put-it-on-my-phones-home-screen)
+- **Put it on your phone's home screen** for one-tap access. See [Installing to Your Home Screen](/ue26/companion-app/#installing-to-your-home-screen).
 - **Connect a different sheet** any time from **Settings → Change Connected Sheet**.
 - Take the tour: start with [Insights](/ue26/companion-home/), then [Categorizing Transactions](/ue26/categorize-transactions/).
 

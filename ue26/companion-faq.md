@@ -26,12 +26,7 @@ No. The first time you open the app, you choose which kind of spreadsheet you're
 
 ### Can I put it on my phone's home screen?
 
-Yes. Open your app link on your phone, then:
-
-- **iPhone (Safari):** tap the Share button and choose **Add to Home Screen**.
-- **Android (Chrome):** tap the menu and choose **Add to Home Screen**.
-
-You'll get an icon that opens the app in one tap.
+Yes. See [Installing to Your Home Screen](/ue26/companion-app/#installing-to-your-home-screen) for iPhone and Android.
 
 ### Does the companion app require a login?
 
@@ -50,6 +45,21 @@ No. The app reads and writes your Google Sheet directly, and your amounts and ba
 ### How do I add a transaction?
 
 On the **Transactions** tab, tap **＋** at the start of the row at the top. Fill in the description, amount, envelope, and account. It shows in the app right away and saves to your Google Sheet in the background.
+
+### Can I delete a transaction?
+
+Not in the app. Open your budget sheet and delete the row on the **Transactions** tab. The app picks up the change the next time it loads, or tap ↻ at the bottom left to reload now.
+
+To fix a transaction instead, open it in the app: you can change its envelope, description, notes and more, or [split it](/ue26/split-transaction/).
+
+### What does the app change in my sheet?
+
+Only what you do in the app: the transactions you add or categorize, the envelopes you fund or edit, and your budgets and templates. It also adds two tabs of its own the first time you use these features:
+
+- **Recurring Rules:** the recurring items you confirm or ignore. See [Recurring Transactions](/ue26/companion-recurring/).
+- **MerchantMappings:** the merchant logos you add. See [Merchant Logos](/ue26/companion-settings/#merchant-logos).
+
+Leave these tabs in place. Deleting one clears those choices.
 
 ### Can I customize which columns are visible?
 

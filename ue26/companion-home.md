@@ -105,7 +105,7 @@ Your five biggest envelopes for the period, with a bar for each.
 </details>
 
 <details class="doc-expand" markdown="1">
-<summary>Upcoming Recurring (New)</summary>
+<summary>Upcoming Recurring <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span></summary>
 
 What your [recurring transactions](/ue26/companion-recurring/) have due in the next 30 days.
 
@@ -154,13 +154,13 @@ Tap **Rearrange** at the bottom left, below the cards. What you see depends on y
 
 1. **Move a card:** drag its grip up or down.
 2. **Change its size:** tap **S** (Small), **M** (Medium), or **L** (Large). Small cards show just the headline.
-3. **Hide it:** tap the eye. Hidden cards move below a line, dimmed, so you can bring them back.
+3. **Hide it:** tap the eye. Hidden cards move below a line, under **Other widgets**, dimmed, so you can bring them back.
 
 **On a larger screen**, you arrange the dashboard itself, exactly as it will look.
 
 1. **Move a card:** drag it to a new spot. It stays where you put it.
 2. **Change its size:** drag its corner.
-3. **Hide it:** tap the eye. Hidden cards wait in a section below the dashboard, called **Other widgets** on a phone and **Hidden widgets** on a larger screen.
+3. **Hide it:** tap the eye. Hidden cards wait below the dashboard, under **Hidden widgets**, so you can bring them back.
 4. Choose **Fill gaps** to let the cards close up empty spaces, or **Keep exact order**.
 
 Tap **Done** when you're finished.

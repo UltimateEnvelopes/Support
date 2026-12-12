@@ -53,6 +53,49 @@ One row at the top of the list holds everything you need, from left to right:
 
 ---
 
+## Add a Transaction
+
+1. Tap **＋** at the start of the toolbar.
+2. Fill in the date, description, amount, envelope, and account. Add **Tags** if you like: your most-used tags are listed, and **More** lets you search for one or add a new one.
+3. Tap **Add Transaction**. It shows in the list right away and saves to your Google Sheet in the background.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form with Date, Description, Amount, Envelope, Account and Tags" caption="Adding a transaction" %}
+
+---
+
+## Categorize Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
+{: #categorize-transactions}
+
+Transactions that still need an envelope show an amber **Choose envelope** pill (Tiller sheets: **Choose category**). Tap it to pick an envelope from the Recent, Frequent, Expense, Income, or Transfer tabs. The change shows straight away and saves in the background.
+
+When any transaction needs an envelope, a card at the top of the list shows how many. Tap **Review** to see only those transactions, or **✕** to hide the card.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transaction-categorization.jpg" alt="Envelope picker for categorizing a transaction, organized into Recent, Frequent, Expense, Income, and Transfer tabs" caption="Assigning an envelope to a transaction" %}
+
+---
+
+## Search and Filter <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
+{: #search-and-filter}
+
+Type in the search box to match a transaction's description, envelope, account, amount, date, or tags.
+
+For more, tap **Advanced** at the right end of the search box (a **⌄** chevron on a phone). A filter card opens below it:
+
+| Filter | What it does |
+|---|---|
+| **Envelope** (Tiller: **Category**) | Show only one envelope's transactions. |
+| **Account** | Show only one account's transactions. |
+| **Tag** | Show only transactions with a certain tag. |
+| **Dates** | Show only transactions from one date to another. Leave either end empty to keep it open. |
+| **Clear filters** | Remove every filter. The card also shows how many transactions match. |
+
+While the filter card is open, the search box matches descriptions only. Use the filters for the rest.
+
+**Filter chips.** Close the card and each filter you've set shows as a small chip above the list, for example **Groceries ✕** or **11/1/26 – 11/30/26 ✕**. Tap a chip to remove just that filter, or **Clear** to remove them all. The Transactions tab icon also gets a small red search badge, so you can tell from any tab that the list isn't showing everything.
+{: .notice--info}
+
+---
+
 ## Views <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #views}
 
@@ -92,49 +135,6 @@ The button shows what you've chosen:
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-filter.jpg" alt="Transactions filter menu open with Expenses, Income, Transfers and Expected all on, and expected charges showing in the list" caption="The filter menu, with expected charges shown" %}
 
 Tap the ↺ button in the panel to go back to the default.
-
----
-
-## Add a Transaction
-
-1. Tap **＋** at the start of the toolbar.
-2. Fill in the date, description, amount, envelope, and account. Add **Tags** if you like: your most-used tags are listed, and **More** lets you search for one or add a new one.
-3. Tap **Add Transaction**. It shows in the list right away and saves to your Google Sheet in the background.
-
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form with Date, Description, Amount, Envelope, Account and Tags" caption="Adding a transaction" %}
-
----
-
-## Search and Filter <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
-{: #search-and-filter}
-
-Type in the search box to match a transaction's description, envelope, account, amount, date, or tags.
-
-For more, tap **Advanced** at the right end of the search box (a **⌄** chevron on a phone). A filter card opens below it:
-
-| Filter | What it does |
-|---|---|
-| **Envelope** (Tiller: **Category**) | Show only one envelope's transactions. |
-| **Account** | Show only one account's transactions. |
-| **Tag** | Show only transactions with a certain tag. |
-| **Dates** | Show only transactions from one date to another. Leave either end empty to keep it open. |
-| **Clear filters** | Remove every filter. The card also shows how many transactions match. |
-
-While the filter card is open, the search box matches descriptions only. Use the filters for the rest.
-
-**Filter chips.** Close the card and each filter you've set shows as a small chip above the list, for example **Groceries ✕** or **11/1/26 – 11/30/26 ✕**. Tap a chip to remove just that filter, or **Clear** to remove them all. The Transactions tab icon also gets a small red search badge, so you can tell from any tab that the list isn't showing everything.
-{: .notice--info}
-
----
-
-## Categorize Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
-{: #categorize-transactions}
-
-Transactions that still need an envelope show an amber **Choose envelope** pill (Tiller sheets: **Choose category**). Tap it to pick an envelope from the Recent, Frequent, Expense, Income, or Transfer tabs. The change shows straight away and saves in the background.
-
-When any transaction needs an envelope, a card at the top of the list shows how many. Tap **Review** to see only those transactions, or **✕** to hide the card.
-
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-transaction-categorization.jpg" alt="Envelope picker for categorizing a transaction, organized into Recent, Frequent, Expense, Income, and Transfer tabs" caption="Assigning an envelope to a transaction" %}
 
 ---
 
