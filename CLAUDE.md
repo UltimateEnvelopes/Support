@@ -35,7 +35,7 @@ Build status: https://github.com/UltimateEnvelopes/Support/actions
 
 ## Theme
 
-Minimal Mistakes (`minimal-mistakes-jekyll` gem, `mint` skin). The theme is installed as a gem — not a remote theme. Custom overrides live in `assets/css/main.scss`, which imports the theme then adds project-specific CSS.
+Minimal Mistakes (`minimal-mistakes-jekyll` gem, `mint` skin). The theme is installed as a gem — not a remote theme. Custom overrides live in `assets/css/main.scss`, which imports the theme then adds project-specific CSS. The site colour is deep teal `#26717C` (the logo teal darkened for readable white text; the homepage hero overlay is `#1F5E67`), and the header logo is `assets/images/ue-logo-header.png` (`logo:` in `_config.yml`). App screenshots keep the app's default blue accent.
 
 Key theme behaviors:
 - `layout: single` pages automatically get the `docs` sidebar and a right-hand TOC if `toc: true` is set
