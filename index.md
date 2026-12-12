@@ -3,7 +3,7 @@ layout: splash
 title: "Ultimate Envelopes"
 permalink: /
 header:
-  overlay_color: "#1a4731"
+  overlay_color: "#1F5E67"
   side_carousel:
     - image: "/assets/images/sheet-envelopes-overview.jpg"
       alt: "Ultimate Envelopes Google Sheet showing envelope groups and balances"
