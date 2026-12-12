@@ -29,12 +29,20 @@ Go to **[ultimateenvelopes.com/app](https://www.ultimateenvelopes.com/app)** on 
 
 ## Step 2: Allow Access
 
-Google shows a permission screen for Ultimate Envelopes. It asks for two things:
+Google asks you to let the app in. It takes three quick screens, and you only see them the first time.
 
-- **See your email address**, so the app knows which Google account is signed in.
-- **See, edit, create, and delete only the specific Google Drive files you use with this app.** This lets the app open the one sheet you pick in the next step. It can't see anything else in your Drive.
+1. **Authorization needed.** Click **Review Permissions**. Google opens a small sign-in window.
+2. **Sign in to Ultimate Envelopes.** Check it shows the right Google account, then click **Continue**. This lets the app see your email address, so it knows who's signed in.
+3. **Ultimate Envelopes wants access to your Google Account.** Leave the Google Drive box ticked and click **Continue**. This lets the app open only the sheet you pick in the next step. It can't see anything else in your Drive.
 
-Click **Continue** (or **Allow**).
+<div class="screenshot-grid">
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-setup-1-authorize.jpg" alt="Google Apps Script box: Ultimate Envelopes needs your permission to access your data on Google, with Cancel and Review Permissions" caption="1. Click Review Permissions" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-setup-2-sign-in.jpg" alt="Sign in to Ultimate Envelopes, showing the Google account and that the app will see its email address, with Cancel and Continue" caption="2. Check the account, then Continue" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-setup-3-permission.jpg" alt="Ultimate Envelopes wants access to your Google Account, with the Google Drive box ticked: see, edit, create and delete only the specific Google Drive files you use with this app" caption="3. Leave the Drive box ticked, then Continue" %}
+</div>
+
+Nothing happens when you click **Review Permissions**? Your browser may be blocking the sign-in window. Allow pop-ups for script.google.com, then try again.
+{: .notice--info}
 
 If you unticked the Drive box, the app shows a **One more permission** page. Tap **Review permissions**, make sure that box is ticked, then tap **Open Ultimate Envelopes**.
 {: .notice--warning}
@@ -46,11 +54,19 @@ Pick the kind of spreadsheet you're connecting:
 - **Ultimate Envelopes:** full envelope budgeting, with Envelopes, Payday funding, Balances, and Transactions.
 - **Tiller Foundation:** budget vs. actuals for a Tiller Foundation Template sheet, plus Balances and Transactions. See [Companion for Tiller](/ue26/tiller/).
 
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-setup-4-sheet-type.jpg" alt="Choose the spreadsheet you're connecting to: Ultimate Envelopes or Tiller Foundation, with the signed-in account and a Use a different Google account link below" caption="Choose Ultimate Envelopes or Tiller Foundation" %}
+
 Wrong Google account? Tap **Use a different Google account** at the bottom of the page.
 
 ## Step 4: Pick Your Budget Sheet
 
-Google's file picker opens. Find your budget sheet (the one with your actual data), select it, and click **Select**.
+Google's file picker opens.
+
+1. Find your budget sheet (the one with your actual data). If you have lots of files, type part of its name in the search box and tap the **search** button.
+2. Tap the sheet once to highlight it.
+3. Tap **Select**.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-setup-5-picker.jpg" alt="Choose your Ultimate Envelopes sheet: Google's file picker after a search, with one sheet highlighted and the Select button ready" caption="Search, highlight your sheet, then tap Select" %}
 
 The app loads your envelopes, balances and transactions. That's it.
 
