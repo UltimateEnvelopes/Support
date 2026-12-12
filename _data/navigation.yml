@@ -29,22 +29,22 @@ docs:
         children:
           - title: 'Getting Started'
             url: /ue26/companion-setup/
-          - title: 'Insights <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Insights <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-home/
-          - title: 'Envelopes <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Envelopes <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-envelopes/
-          - title: 'Balances <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Balances <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-balances/
-          - title: 'Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-transactions/
             children:
               - title: 'Categorizing Transactions'
                 url: /ue26/categorize-transactions/
-              - title: 'Split Transaction <span class="badge-now-available">(Now Available)</span>'
+              - title: 'Split Transaction'
                 url: /ue26/split-transaction/
-              - title: 'Recurring Transactions <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>'
+              - title: 'Recurring Transactions <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
                 url: /ue26/companion-recurring/
-          - title: 'Payday <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Payday <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-payday/
           - title: 'Settings'
             url: /ue26/companion-settings/
@@ -52,6 +52,17 @@ docs:
             url: /ue26/companion-faq/
           - title: "Changelog"
             url: /ue26/changelog/
+      - title: 'Companion for Tiller <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
+        url: /ue26/tiller/
+        children:
+          - title: 'Insights'
+            url: /ue26/tiller/insights/
+          - title: 'Budget'
+            url: /ue26/tiller/budget/
+          - title: 'Balances'
+            url: /ue26/tiller/balances/
+          - title: 'Transactions'
+            url: /ue26/tiller/transactions/
   - title: "Videos"
     url: /videos/
   - title: "Pricing"

@@ -4,6 +4,10 @@ title: "Documentation"
 description: "Every Ultimate Envelopes page in one list, grouped by product."
 permalink: /help/
 toc: false
+header:
+  overlay_image: /assets/images/companion-envelope-balances-desktop.jpg
+  overlay_filter: 0.55
+excerpt: "Every Ultimate Envelopes page, grouped by product."
 ---
 
 Find instructions for each part of Ultimate Envelopes. Questions? Email [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com).

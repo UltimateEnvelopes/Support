@@ -1,6 +1,6 @@
 ---
 layout: single
-title: 'Split Transaction <span class="badge-now-available">(Now Available)</span>'
+title: 'Split Transaction'
 description: "Split one transaction across several envelopes or categories."
 permalink: /ue26/split-transaction/
 toc: true

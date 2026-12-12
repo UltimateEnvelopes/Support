@@ -37,7 +37,7 @@ If you unticked the Drive box, the app shows a **One more permission** page. Tap
 Pick the kind of spreadsheet you're connecting:
 
 - **Ultimate Envelopes:** full envelope budgeting, with Envelopes, Payday funding, Balances, and Transactions.
-- **Tiller Foundation:** budget vs. actuals for a Tiller Foundation Template sheet, plus Balances and Transactions.
+- **Tiller Foundation:** budget vs. actuals for a Tiller Foundation Template sheet, plus Balances and Transactions. See [Companion for Tiller](/ue26/tiller/).
 
 Wrong Google account? Tap **Use a different Google account** at the bottom of the page.
 

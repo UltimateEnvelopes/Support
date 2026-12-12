@@ -34,7 +34,7 @@ Tap into any account for its own Account Insights: a balance history chart along
 
 ---
 
-## Balance Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Balance Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #balance-settings}
 
 Tap **Balances** in the tab bar again (the small arrow next to the name is the hint) to show a row of round buttons above the accounts:

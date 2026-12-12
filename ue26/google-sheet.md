@@ -24,6 +24,10 @@ sheet_screenshots:
   - image: /assets/images/sheet-payday-tab.jpg
     alt: "Payday tab showing funding templates and envelope fund amounts"
     caption: "Payday tab"
+header:
+  overlay_image: /assets/images/sheet-envelopes-overview.jpg
+  overlay_filter: 0.55
+excerpt: "Envelope budgeting in a Google Sheet you own."
 ---
 
 The Google Sheet is the foundation of your Ultimate Envelopes budget. It's a template you copy into your own Google Drive — you own it completely, and it never expires.

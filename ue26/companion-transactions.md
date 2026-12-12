@@ -11,7 +11,7 @@ Add, find, and categorize transactions without opening Google Sheets.
 
 ---
 
-## Your Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Your Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #your-transactions}
 
 The list starts with your newest transactions. Each day has a heading with its date and total, and a small count circle for each type of transaction that day: expenses, income and transfers. Months are separated by a banner showing the month's total; tap a banner to fold that month. Scroll down for older months.
@@ -36,7 +36,7 @@ The red number on the **Transactions** tab is how many transactions still need a
 
 ---
 
-## The Toolbar <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## The Toolbar <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #the-transactions-menu}
 
 One row at the top of the list holds everything you need, from left to right:
@@ -53,7 +53,7 @@ One row at the top of the list holds everything you need, from left to right:
 
 ---
 
-## Views <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## Views <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #views}
 
 Pick a view from the menu next to **＋**. The app opens on **Day** and remembers your choice on each device.
@@ -69,14 +69,14 @@ On a phone, the list always works like **Day**, so it's easy to scroll.
 
 ---
 
-## Sort Order <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## Sort Order <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #sort-order}
 
 The list starts with the newest transactions at the top. Tap the **Sort** button to put the oldest at the top instead, and tap it again to switch back. Day and Table both follow it, and the app remembers your choice. Month and Week are always in date order, so the button is hidden there.
 
 ---
 
-## Filter by Type <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## Filter by Type <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #filter-by-type}
 
 Tap the **Filter** button to choose what's in the list: **Expenses**, **Income**, **Transfers** and **Expected**. Tap a type to hide or show it.
@@ -105,7 +105,7 @@ Tap the ↺ button in the panel to go back to the default.
 
 ---
 
-## Search and Filter <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Search and Filter <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #search-and-filter}
 
 Type in the search box to match a transaction's description, envelope, account, amount, date, or tags.
@@ -127,7 +127,7 @@ While the filter card is open, the search box matches descriptions only. Use the
 
 ---
 
-## Categorize Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Categorize Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #categorize-transactions}
 
 Transactions that still need an envelope show an amber **Choose envelope** pill (Tiller sheets: **Choose category**). Tap it to pick an envelope from the Recent, Frequent, Expense, Income, or Transfer tabs. The change shows straight away and saves in the background.

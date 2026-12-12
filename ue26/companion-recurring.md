@@ -1,6 +1,6 @@
 ---
 layout: single
-title: 'Recurring Transactions <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>'
+title: 'Recurring Transactions <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
 description: "Find your subscriptions, bills and paychecks, tag them, and see what's coming next."
 permalink: /ue26/companion-recurring/
 toc: true

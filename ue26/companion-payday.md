@@ -9,12 +9,12 @@ toc_label: "On This Page"
 
 When you get paid, use the Payday tab to give every dollar a job. Enter how much goes into each envelope, then fund them all at once.
 
-Payday funding is available when the app is connected to a UE Sheet. It doesn't apply to Tiller Foundation sheets.
+Payday funding is available when the app is connected to a UE Sheet. It doesn't apply to Tiller Foundation sheets (see [Companion for Tiller](/ue26/tiller/)).
 {: .notice}
 
 ---
 
-## The Payday Screen <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## The Payday Screen <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #the-payday-screen}
 
 At the top, three numbers keep you on track:
@@ -35,7 +35,7 @@ When you change the month, Payday shows **Loading Payday data…** until that mo
 
 ---
 
-## Each Envelope <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Each Envelope <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #each-envelope}
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-envelope.jpg" alt="Clothing envelope on the Payday tab: $75.00 to fund, a plus-minus button and funding amount box, progress bar, Balance, Budget, Funded and Remaining, and a notes box" caption="An envelope on the Payday tab" %}
@@ -59,7 +59,7 @@ The amounts are saved to your sheet's **Funding Transactions**, and your envelop
 
 ---
 
-## The Payday Bar <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## The Payday Bar <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #the-payday-bar}
 
 One slim bar holds the **Funding Date** and four round buttons. On a phone the buttons show just their icons.
@@ -85,7 +85,7 @@ A note like *"Swept $-25.00 on …"* is added automatically. Tap the broom again
 
 ---
 
-## Funding Templates <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Funding Templates <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #funding-templates}
 
 Templates save the amounts you usually give each envelope, for example one per paycheck. Tap **Fill from** on the Payday bar and pick one to fill in its amounts, then adjust anything before you fund.
@@ -95,7 +95,7 @@ Using [Budget Tools](/ue26/budget-tools/) in your sheet? Then the app isn't limi
 - **Fill from** shows your four sheet templates first, then every other template.
 - Template amounts can change from month to month. The amounts filled in are the ones for the month of your **Funding Date**.
 
-### Edit a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+### Edit a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #edit-a-template}
 
 1. Tap **Edit** on the Payday bar, then the **Funding Templates** tab.
@@ -110,7 +110,7 @@ Editing a template only changes its saved amounts. Nothing is funded until you u
 
 On a sheet using [Budget Tools](/ue26/budget-tools/), template changes start from the sheet's budget month. Earlier months keep their amounts. To change a template from a different month, use **Budget & Templates** in an [envelope's details](/ue26/companion-envelopes/#budget--templates).
 
-### Edit Budgets <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+### Edit Budgets <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #edit-budgets}
 
 *Available on sheets using [Budget Tools](/ue26/budget-tools/).*
@@ -126,7 +126,7 @@ Change every envelope's budget at once, from a month you choose.
 
 To change one envelope's budget, you can also use **Budget & Templates** in its [details](/ue26/companion-envelopes/#budget--templates).
 
-### Add a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+### Add a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #add-a-template}
 
 *Available on sheets using [Budget Tools](/ue26/budget-tools/).*
@@ -140,7 +140,7 @@ To change one envelope's budget, you can also use **Budget & Templates** in its 
 
 A new template is only kept once it has at least one amount saved.
 
-### Retire or Delete a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+### Retire or Delete a Template <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #retire-or-delete-a-template}
 
 *Available on sheets using [Budget Tools](/ue26/budget-tools/), for templates other than the sheet's four.*

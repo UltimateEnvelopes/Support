@@ -122,10 +122,10 @@ Changes apply from the month you pick onward. Earlier months keep their amounts.
 
 ---
 
-## Envelope Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Envelope Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #envelope-settings}
 
-### The Tools Row <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+### The Tools Row <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #the-tools-panel}
 
 Tap **Envelopes** in the tab bar again (the small arrow next to the name is the hint) to show a row of round buttons above the list. Tap it once more to hide them; the app remembers whether you left them open.
@@ -141,7 +141,7 @@ Tap **Envelopes** in the tab bar again (the small arrow next to the name is the 
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-tools.jpg" alt="Envelopes tools row with the plus, Filter, Group and Settings buttons, and the Filter panel open showing Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All and Hidden pills" caption="The tools row with the Filter panel open" %}
 
-### Rearrange Groups <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+### Rearrange Groups <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #rearrange-groups}
 
 Tap **Rearrange** at the bottom left of the list, then drag the groups into the order you want, and tap **Done**. The order is saved separately for each **Group** choice.

@@ -77,6 +77,7 @@ This site is UE's primary source of end-user support documentation — write for
 | `ue26/companion-app.md` | UE Companion App overview: requirements, a table linking each tab page, screenshot carousel, home-screen install |
 | `ue26/companion-home.md` (the Insights tab; the URL kept its old name) / `companion-envelopes.md` / `companion-balances.md` / `companion-transactions.md` / `companion-payday.md` / `companion-settings.md` | One page per app tab (Companion subpages). Each covers what the tab shows, then that tab's own settings. Per-tab settings (Envelope/Balance Settings) live on that tab's page; app-wide settings and Merchant Logos live on the Settings page |
 | `ue26/companion-setup.md` | Companion App Getting Started: open ultimateenvelopes.com/app, allow access, pick UE/Tiller and the sheet (Companion subpage). The old self-deploy steps were removed in v26.12.0 |
+| `ue26/tiller/` (`index.md`, `insights.md`, `budget.md`, `balances.md`, `transactions.md`) | Companion for Tiller: the Companion on a Tiller Foundation sheet. Each page covers only what's different (Budget tab instead of Envelopes, no Payday, Tiller's Balances columns, Category Health/Top Categories) and links to the main Companion pages for the rest |
 | `ue26/categorize-transactions.md` | Categorizing transactions in the Companion, incl. Suggested envelopes (Companion subpage) |
 | `ue26/split-transaction.md` | Split Transaction walkthrough (Companion subpage) — nav title carries the "Now Available" badge |
 | `ue26/changelog.md` | Companion App changelog — renders via `{% include changelog-content.md %}` |
@@ -117,6 +118,8 @@ docs:
       Settings                  → /ue26/companion-settings/
       FAQ                       → /ue26/companion-faq/
       Changelog                 → /ue26/changelog/
+    Companion for Tiller → /ue26/tiller/
+      Insights / Budget / Balances / Transactions → /ue26/tiller/insights/ … /ue26/tiller/transactions/
   Videos            → /videos/
   Pricing           → /pricing/
   FAQ               → /faq/  (hub: pricing, support, links to both product FAQs)
@@ -176,9 +179,11 @@ None pending. (Help Inside the App and the Tiller shortcut shipped in Companion 
 
 The Insights, tools-panel, Transactions search and ⓘ menu doc updates describe Companion v26.11 (feature branch `feature/envelope-details`); they go live with that release.
 
-**"New" badges** (`<span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>`, a green pill) mark pages and features added in Companion v27.0.0: the Recurring Transactions page (title and sidebar), Envelopes (Rearrange Groups), Payday (The Payday Bar, Edit Budgets) and Transactions (Views, Sort Order, Filter by Type). Headings with a badge carry an explicit `{: #id}` so their links don't change. Remove these badges in the release after.
+**"New" badges** (`<span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>`, a green pill) read **"New in 27"** and mark pages and features added in Companion v27.0.0: the Recurring Transactions page and the Companion for Tiller section (titles and sidebar), Envelopes (Rearrange Groups), Payday (The Payday Bar, Edit Budgets) and Transactions (Views, Sort Order, Filter by Type). Headings with a badge carry an explicit `{: #id}` so their links don't change. Remove these badges in the release after.
 
-**"Updated" badges** (`<span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>`, a blue pill): whenever a doc edit significantly changes an existing section, put this badge next to that section's heading **and** next to the page's entry in the sidebar (`_data/navigation.yml`); brand-new sections and pages get "New" instead. Give a badged heading an explicit `{: #id}` (its old anchor) so links keep working. Currently on (v27.0.0): Insights (The Cards, Arrange the Dashboard; sidebar), Envelopes (Envelope Settings, The Tools Row; sidebar), Balances (Balance Settings; sidebar), Transactions (Your Transactions, The Toolbar, Search and Filter, Categorize Transactions; sidebar), Payday (The Payday Screen, Each Envelope, Funding Templates, Edit a Template, Add a Template, Retire or Delete a Template; sidebar). Remove them in the release after, along with the "New" badges. (The v26.11 Budget Tools badges were removed in v27.0.0.)
+**"Updated" badges** (`<span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>`, a blue pill): whenever a doc edit significantly changes an existing section, put this badge next to that section's heading **and** next to the page's entry in the sidebar (`_data/navigation.yml`); brand-new sections and pages get "New" instead. Give a badged heading an explicit `{: #id}` (its old anchor) so links keep working. The text reads **"Updated in 27"**. Currently on (v27.0.0): Insights (The Cards, Arrange the Dashboard; sidebar), Envelopes (Envelope Settings, The Tools Row; sidebar), Balances (Balance Settings; sidebar), Transactions (Your Transactions, The Toolbar, Search and Filter, Categorize Transactions; sidebar), Payday (The Payday Screen, Each Envelope, Funding Templates, Edit a Template, Add a Template, Retire or Delete a Template; sidebar). Remove them in the release after, along with the "New" badges. (The v26.11 Budget Tools badges and the Split Transaction "Now Available" badge were removed in v27.0.0.) `_includes/toc.html` is the theme's contents list with one change: it drops the badge text from "On This Page". It matches the strings "New in 27" and "Updated in 27", so update it when the badge wording changes.
+
+**Hero banners** sit on the three overview pages only: UE Sheet, UE Companion App and Documentation (`/help/`), set in front matter with `header: overlay_image` + `overlay_filter: 0.55` and a short `excerpt` as the tagline.
 
 ## Help Page (/help/)
 

@@ -39,6 +39,10 @@ companion_screenshots:
   - image: /assets/images/companion-settings-accent-color.jpg
     alt: "Settings page with an accent color picker open"
     caption: "Settings"
+header:
+  overlay_image: /assets/images/companion-insights-dashboard-desktop.jpg
+  overlay_filter: 0.55
+excerpt: "Your budget on your phone or any browser. Nothing to install."
 ---
 
 The UE Companion App is a browser-based web app that connects directly to your Google Sheet. Use it to manage your budget from your phone or desktop without opening the spreadsheet.
@@ -76,7 +80,7 @@ The app has a tab for each part of your budget. Each page below covers what the 
 **Tip:** on Envelopes and Balances, tap the tab you're already on to show its tools (the small arrow next to the name is the hint): add, filter, group, and that tab's settings. Transactions and Payday keep their tools at the top of the screen.
 {: .notice--info}
 
-If you connected a **Tiller Foundation** sheet instead of a UE Sheet, the app shows budget vs. actuals instead of envelopes, and Payday funding isn't available.
+If you connected a **Tiller Foundation** sheet instead of a UE Sheet, the app shows budget vs. actuals instead of envelopes, and Payday funding isn't available. See [Companion for Tiller](/ue26/tiller/).
 
 ### Help Inside the App
 {: #help-inside-the-app-now-available}
