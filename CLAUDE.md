@@ -64,7 +64,7 @@ This site is UE's primary source of end-user support documentation — write for
 | `faq.md` | FAQ hub (`/faq/`): buttons to the two product FAQs, plus general Pricing and Support questions |
 | `ue26/sheet-faq.md` | UE Sheet FAQ (Sheet subpage) |
 | `ue26/companion-faq.md` | Companion App FAQ (Companion subpage) |
-| `pricing.md` | Pricing page (pay-what-you-want) |
+| `pricing.md` | Pricing page: $19.99 one time (lifetime) for UE 2027, Sheet add-on + Companion; free upgrade for UE 2026 buyers |
 | `videos.md` | Full videos page |
 | `privacy.md` / `terms.md` | Legal pages (linked in footer, not sidebar) |
 | `ue26/index.md` | UE overview page (`/ue26/`), links to the Sheet and Companion App pages |
@@ -94,7 +94,7 @@ Navigation is **manually defined** in `_data/navigation.yml` — there is no aut
 
 Current structure:
 ```
-main:       → masthead "Get the Sheet" link (Gumroad)
+main:       → masthead "Get UE — $19.99" link (Gumroad)
 docs:
   Documentation  → /help/  (index of every doc page; also the Companion App's Help panel)
     UE Sheet       → /ue26/google-sheet/

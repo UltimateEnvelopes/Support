@@ -1,22 +1,40 @@
 ---
 layout: single
 title: "Pricing"
-description: "Ultimate Envelopes is pay what you want, for both the Sheet and the Companion App."
+description: "Ultimate Envelopes is $19.99, one time: the UE Sheet add-on and the Companion App, with every future version included."
 permalink: /pricing/
 ---
 
-Ultimate Envelopes is **pay what you want** — both the UE Sheet and the Companion App. Enter $0 at checkout on [Gumroad](https://ultimateenvelopes.gumroad.com/l/2026), or pay whatever feels fair if you find it useful. It's entirely up to you.
+Ultimate Envelopes is **$19.99, one time**. You pay once and keep it for good, including every future version.
 
-If you find real value in it, give what you think is appropriate. And if you can't afford anything right now, that's completely fine too — I just hope the UE Sheet can help you budget better.
-
-[Get the Sheet — Pay What You Want](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary .btn--large}
+[Get Ultimate Envelopes — $19.99](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary .btn--large}
 
 ---
 
-## If I can pay $0, why do I have to "buy" it through Gumroad?
+## What's Included
 
-Going through Gumroad (even at $0) lets us:
+- **The UE Sheet add-on** for Google Sheets: envelopes, transactions, account balances, and the Payday funding workflow.
+- **The UE Companion App:** your budget on your phone or any browser, with no app to install.
+- **Both versions:** the standard version for entering transactions yourself, and the Tiller version that brings in your bank transactions automatically.
+- **Every future update and version**, at no extra cost.
 
-- Automatically grant the correct permissions on the Google Sheet file to each buyer
-- Send you specific setup instructions right after you get it
-- See how many people are using Ultimate Envelopes
+There's no subscription and nothing to renew.
+
+Tiller is separate. If you use the Tiller version, Tiller bills you for its own subscription.
+{: .notice--info}
+
+---
+
+## Already Have UE 2026?
+
+**UE 2027 is a free upgrade** for everyone who got UE 2026, whatever you paid for it.
+
+---
+
+## Why Gumroad?
+
+Buying through Gumroad lets us:
+
+- Give you access to your copy straight away
+- Send you setup instructions right after you buy
+- Keep a record of your purchase, so you can get future versions
