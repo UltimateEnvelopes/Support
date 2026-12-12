@@ -55,9 +55,9 @@ The UE Companion App is a browser-based web app that connects directly to your G
 
 ## Requirements
 
-- Any modern web browser (Chrome, Safari, Firefox, Edge)
-- Your Google Sheet (UE) saved in your Google Drive
-- A Google account to authorize the connection
+- **A budget sheet in your Google Drive:** your copy of the [UE Sheet](/ue26/google-sheet/), set up with the [Startup Wizard](/ue26/startup-wizard/), or a [Tiller Foundation](/ue26/tiller/) sheet. The app shows what's in your sheet, so set the sheet up first.
+- The Google account that owns that sheet.
+- Any modern web browser (Chrome, Safari, Firefox, Edge) on a phone or computer.
 
 See the [Getting Started guide](/ue26/companion-setup/) to connect the Companion App to your Sheet for the first time.
 
@@ -85,14 +85,14 @@ If you connected a **Tiller Foundation** sheet instead of a UE Sheet, the app sh
 ### Help Inside the App
 {: #help-inside-the-app-now-available}
 
-Tap the small **ⓘ** icon at the bottom right of the footer, then **Help & Docs**, to open this support site inside the app. The title bar and tabs stay visible, so you can switch back any time. The same menu has **Open Tiller**, which opens my.tiller.com in a new tab.
+Tap the small **ⓘ** icon at the bottom right of the footer, then **Help & Docs**. These Companion App pages open in a new browser tab, so the app stays where you left it. On a Tiller sheet, you get the [Companion for Tiller](/ue26/tiller/) pages instead.
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-footer-info-menu.jpg" alt="The footer info menu open, showing Help & Docs and Open Tiller" caption="The ⓘ menu: Help & Docs and Open Tiller" %}
 
+- The same menu has **Open Tiller**, which opens my.tiller.com in a new tab.
 - The ⓘ icon is hidden on the Settings tab.
-- Tap **↗** to open the page in a full browser tab, or **×** (or any tab) to close help.
 - On a phone, once you scroll down and the tab bar is replaced by the **☰** menu, **Help** is in that menu instead.
-- Can't find the answer? The bottom of the Help panel links to [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com).
+- Can't find the answer? Email [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com).
 
 ---
 
@@ -114,7 +114,7 @@ Add the app to your phone's home screen for quick one-tap access:
 **On Android (Chrome):**
 1. Open the app in Chrome
 2. Tap the menu (⋮)
-3. Tap **Add to Home Screen**
+3. Tap **Add to Home screen** (on some phones it's **Install app**)
 
 You'll get an icon that opens the app in one tap.
 

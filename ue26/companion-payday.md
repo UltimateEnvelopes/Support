@@ -19,7 +19,7 @@ Payday funding is available when the app is connected to a UE Sheet. It doesn't 
 
 At the top, three numbers keep you on track:
 
-- **Available to Fund:** income that hasn't been put into envelopes yet.
+- **Available to Fund:** money you have that isn't in an envelope yet. It comes from your sheet: your [starting balance](/ue26/starting-balance/), plus income, less what you've already funded. Shows $0.00? Check that your paychecks are categorized with an **Income** envelope (see [How Transactions Affect Your Envelopes](/ue26/sheet-reference/#how-transactions-affect-your-envelopes)).
 - **Remaining to Fund:** how much your envelopes still need, after taking off any extra in envelopes that are over-funded. It counts down to $0.00 as you enter amounts, and turns red if your envelopes have more than their budgets overall.
 - **Total Funded:** the total of the amounts you've entered.
 
@@ -35,6 +35,30 @@ When you change the month, Payday shows **Loading Payday data…** until that mo
 
 ---
 
+## The Payday Bar <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
+{: #the-payday-bar}
+
+One slim bar holds the **Funding Date** and four round buttons. On a phone the buttons show just their icons.
+
+| Button | What it does |
+|---|---|
+| **Fill from** | Shows your funding templates as pills. Tap one to fill in its amounts. |
+| **Show** | Choose which envelopes are listed: **All**, **With an amount**, **Favorites**, **Underfunded** or **Negative balance**. Each shows how many envelopes it has. |
+| **Edit** | Change your funding templates and budgets. See [Edit a Template](#edit-a-template) and [Edit Budgets](#edit-budgets). |
+| **Sweep** | **All eligible** fills in amounts that bring every sweep-enabled envelope back to $0.00. See [Sweeping Envelopes](#sweeping-envelopes). |
+
+---
+
+## Fund Your Envelopes
+
+1. Enter amounts for the envelopes you want to fund (see [Each Envelope](#each-envelope)), or tap **Fill from** to fill them from a [funding template](#funding-templates).
+2. Check the **Funding Date** on the Payday bar. It defaults to today (or the 1st, if you're viewing a future month).
+3. Tap **Fund Envelopes** at the bottom of the screen. It shows **Saving…**, then **Saved**.
+
+The amounts are saved to your sheet's **Funding Transactions**, and your envelope balances update.
+
+---
+
 ## Each Envelope <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #each-envelope}
 
@@ -46,33 +70,6 @@ When you change the month, Payday shows **Loading Payday data…** until that mo
 - **Under the name:** how much the envelope still needs, **Fully Funded** when it's exactly covered, or **Overfunded $X** in red when it has more than its budget.
 - **Progress bar and numbers:** the envelope's **Balance**, **Budget**, **Funded** so far this month, and **Remaining** to fund. Tap the progress bar to see these numbers.
 - **Notes:** add a comment. It's saved with the funding in your sheet's Funding Transactions.
-
----
-
-## Fund Your Envelopes
-
-1. Enter amounts for the envelopes you want to fund, or fill them from a [funding template](#funding-templates).
-2. Check the **Funding Date** on the Payday bar. It defaults to today (or the 1st, if you're viewing a future month).
-3. Tap **Fund Envelopes** at the bottom of the screen. It shows **Saving…**, then **Saved**.
-
-The amounts are saved to your sheet's **Funding Transactions**, and your envelope balances update.
-
----
-
-## The Payday Bar <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
-{: #the-payday-bar}
-
-One slim bar holds the **Funding Date** and four round buttons. On a phone the buttons show just their icons.
-
-| Button | What it does |
-|---|---|
-| **Fill from** | Shows your funding templates as pills. Tap one to fill in its amounts. |
-| **Show** | Choose which envelopes are listed: **All**, **With an amount**, **Favorites**, **Underfunded** or **Negative balance**. Each shows how many envelopes it has. |
-| **Edit** | Change your funding templates and budgets. See [Edit a Template](#edit-a-template) and [Edit Budgets](#edit-budgets). |
-| **Sweep** | **All eligible** fills in amounts that bring every sweep-enabled envelope back to $0.00. |
-
-Payday Controls and the Payday tools panel are gone. Everything they did is on this bar.
-{: .notice--info}
 
 ### Sweeping Envelopes
 

@@ -28,7 +28,13 @@ Net worth is tracked over time too, so you can watch it trend up or down month t
 
 ## Account Insights
 
-Tap into any account for its own Account Insights: a balance history chart alongside that account's latest transactions.
+Tap any account to open its Account Insights:
+
+- **Balance History:** a chart of the account's balance over time.
+- **Recent Activity:** the account's latest transactions. Tap one to open it.
+- **Additional Details:** more about the account.
+
+Tap the **pencil** next to the account's name to update its balance, change its group, or turn on **Hide account** to leave it off the Balances tab.
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-account-insights.jpg" alt="Account Insights for the Rewards Card showing its Balance History chart, with Recent Activity and Additional Details below" caption="Account Insights: balance history and transactions for a single account" %}
 
@@ -49,13 +55,33 @@ Tap **Balances** in the tab bar again (the small arrow next to the name is the h
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-balances-tools.jpg" alt="Balances tools row with the plus, Group, Filter, Update and Settings buttons, and the Group panel open showing Group, Type, Class, Institution and None" caption="The tools row with the Group panel open" %}
 
+### Add an Account Without a Bank Feed
+{: #add-an-account}
+
+For things your bank feed doesn't cover, like a house, a car loan or cash:
+
+1. Tap **＋** in the tools row.
+2. Enter a name (for example, *House* or *Car Loan*), choose **Asset** or **Liability**, pick a type, and enter its balance.
+3. Tap **Add Account**. It's added to your sheet and shows on the Balances tab.
+
+### Update Balances
+{: #update-balances}
+
+Accounts without a bank feed only change when you tell them to:
+
+1. Tap **Update** in the tools row. Your accounts are listed, with a search box at the top.
+2. Type each new balance, and check the **Date**.
+3. Tap **Save**. The new balances are added to your sheet's Balance History, so your net worth chart picks them up.
+
+### Arrange and Set Up the Tab
+
 To put the groups in your own order, tap **Rearrange** at the bottom left of the list and drag them. It's saved for each **Group** choice.
 
 In **Settings**, sections are rounded boxes with switches:
 
 | Setting | What it does |
 |---|---|
-| **Column Visibility** | Show or hide **Last Updated**, **Envelope Balance**, and **Difference**. |
+| **Column Visibility** | Show or hide **Last Updated**, **Envelope Balance** (the total in the envelopes funded from that account) and **Difference** (the account's balance minus its Envelope Balance). For a bank account that pays your credit cards, Difference is the money set aside for those bills. See [How do I track what I owe on my credit cards?](/ue26/sheet-faq/#how-do-i-track-what-i-owe-on-my-credit-cards) |
 | **Visibility** | Show or hide your **Net Worth**. Turn on **Include hidden accounts** to count accounts you've hidden in that total. |
 | **Account Insight Charts** | Show or hide the **Balance History** chart when you open an account. |
 
