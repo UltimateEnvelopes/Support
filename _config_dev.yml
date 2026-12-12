@@ -1,0 +1,4 @@
+# Extra settings for the dev docs at ultimateenvelopes.com/dev/, layered on
+# _config.yml by the deploy workflow (jekyll build --config _config.yml,_config_dev.yml).
+# The dev Companion (ultimateenvelopes.com/appdev) opens its Help from here.
+dev_site: true

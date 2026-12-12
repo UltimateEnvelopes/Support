@@ -1,0 +1,19 @@
+name: Rebuild site for dev docs
+
+# A push to the dev branch rebuilds the whole site from main, which also
+# builds dev into /dev/ (see deploy.yml on main). Running deploy.yml on main
+# keeps the github-pages environment's branch rule (main only) unchanged.
+on:
+  push:
+    branches: [dev]
+
+permissions:
+  actions: write
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
