@@ -11,7 +11,7 @@ See all your envelopes and their current balances at a glance, then tap into any
 
 ---
 
-## Envelope Balances <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Envelope Balances
 {: #envelope-balances}
 
 Envelopes are organized in collapsible groups, just like the sheet. Tap an envelope to open its details.
@@ -28,7 +28,7 @@ If your sheet has an **Emoji** column, each envelope's emoji shows in place of t
 
 ---
 
-## Envelope Details <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## Envelope Details
 {: #envelope-details}
 
 Tap an envelope to open its details. Each section opens and closes with a tap, and the app remembers which ones you left open.
@@ -41,20 +41,20 @@ Tap an envelope to open its details. Each section opens and closes with a tap, a
 | **Additional Details** | The envelope's setup: Funding Account, Group, Type, Savings Target, and tags for **Favorite**, **Sweep**, and **Hidden from funding**. |
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-recent-activity.png" alt="Clothing envelope details with Recent Activity open on the Spending tab, showing transactions grouped by month" caption="Recent Activity: Spending and Funding tabs" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-additional-details.png" alt="Additional Details showing the Setup card: Funding Account Joint Checking, Group Monthly, Type Expense, and a Favorite tag" caption="Additional Details: the envelope's setup" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-recent-activity.png" alt="Groceries envelope details with Recent Activity open on the Spending tab, showing transactions grouped by month" caption="Recent Activity: Spending and Funding tabs" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-additional-details.png" alt="Additional Details showing the Setup card: Funding Account Everyday Checking, Group Food, Type Expense, and a Favorite tag" caption="Additional Details: the envelope's setup" %}
 </div>
 
 ### Edit an Envelope
 
 Tap the **pencil** next to the envelope's name to edit it: name, emoji, group, type, funding account, savings target, and the Favorite and Sweep switches. Changes show everywhere straight away.
 
-### Hide an Envelope <i class="fas fa-eye" aria-hidden="true"></i> <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+### Hide an Envelope <i class="fas fa-eye" aria-hidden="true"></i>
 {: #hide-an-envelope}
 
 While you're editing, the pencil is replaced by an **eye**. Tap it to hide the envelope from funding, or show it again. Hidden envelopes drop out of the list right away (unless you're viewing **Hidden** or **All**).
 
-### Choose an Emoji <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+### Choose an Emoji
 {: #choose-an-emoji}
 
 The **Emoji** box sits to the left of the envelope's name, in both Edit Envelope and New Envelope.
@@ -66,14 +66,14 @@ The **Emoji** box sits to the left of the envelope's name, in both Edit Envelope
 
 To go back to the regular envelope icon, open the picker and tap **Remove**. **Done** closes it without changing anything.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-emoji-picker.png" alt="Edit Envelope for Cell with the emoji picker open at the bottom: Remove, Choose an emoji, Done, category icons, a Search box, Frequently used and Smileys and People emojis" caption="The emoji picker while editing an envelope" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-emoji-picker.png" alt="Edit Envelope for Groceries with the emoji picker open at the bottom: Remove, Choose an emoji, Done, category icons, a Search box, Frequently used and Smileys and People emojis" caption="The emoji picker while editing an envelope" %}
 
 ---
 
-## Envelope Insights <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Envelope Insights
 {: #envelope-insights}
 
-Open any envelope for a full set of insights. The first card, **Summary** <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>, shows the numbers at a glance:
+Open any envelope for a full set of insights. The first card, **Summary**, shows the numbers at a glance:
 
 - **Balances:** Current and Total balance.
 - **Spending:** This month and last month.
@@ -82,19 +82,19 @@ Open any envelope for a full set of insights. The first card, **Summary** <span 
 After that come the charts: current balance, a 12-month spending history chart, spending comparisons, funding progress, and savings balance over time. Tap a bar or point on any chart to focus on that period.
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-summary.png" alt="Clothing envelope's Summary card: Balances current $75 and total $125, Spending this month -$56.64 and last month -$43.27, Budget $50 and Funded $100, Budget used 113% in red" caption="Summary" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-balance.jpg" alt="Envelope Insights balance view for an envelope" caption="Balance" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-history.jpg" alt="Spending history chart for an envelope showing monthly totals and a trend vs. the prior month" caption="Spending History" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-comparison.jpg" alt="Spending comparison chart for an envelope" caption="Spending Comparison" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-funding-progress.jpg" alt="Funding progress chart for an envelope" caption="Funding Progress" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-savings-balance.jpg" alt="Savings balance chart for an envelope" caption="Savings Balance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-summary.png" alt="Groceries envelope's Summary card: Balances current and total $444.63, Spending this month -$142.87 and last month -$513.28, Budget $600 and Funded $300, Budget used 24%" caption="Summary" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-balance.jpg" alt="Current Balance chart for the Groceries envelope" caption="Balance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-history.jpg" alt="Spending History chart for the Groceries envelope showing monthly totals and a trend vs. the prior month" caption="Spending History" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-comparison.jpg" alt="Spending Comparison chart for the Groceries envelope" caption="Spending Comparison" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-funding-progress.jpg" alt="Funding Progress chart for the Groceries envelope" caption="Funding Progress" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-savings-balance.jpg" alt="Savings Plan chart for the Car Maintenance envelope, 39% of the way to its target" caption="Savings Balance" %}
 </div>
 
 You choose which charts appear, and in what order, in [Envelope Settings](#envelope-settings).
 
 ---
 
-## Budget & Templates <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## Budget & Templates
 {: #budget--templates}
 
 Change an envelope's budget and funding template amounts from a given month, without opening the sheet. This section appears only when your sheet uses [Budget Tools](/ue26/budget-tools/). It works the same way as **Edit Budgets and Templates** in the sheet, and both save to the same place.
@@ -113,8 +113,8 @@ Open the envelope, expand **Budget & Templates**, and pick a tab.
 4. Tap **Save Funding**.
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-budget-templates-budget.png" alt="Budget and Templates on the Budget tab: Budget Month October 2026 marked Current month, budget $50.00, a New Amount box and Save Budget" caption="Budget tab" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-budget-templates-funding.png" alt="Budget and Templates on the Funding Templates tab: Paycheck 1 and Paycheck 2 at $25.00, a new row with Choose a template, Add Template and Save Funding" caption="Funding Templates tab, adding a template" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-budget-templates-budget.png" alt="Budget and Templates on the Budget tab: Budget Month December 2026 marked Current month, budget $600.00, a New Amount box and Save Budget" caption="Budget tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-budget-templates-funding.png" alt="Budget and Templates on the Funding Templates tab: Funding Month December 2026, Paycheck 1 and Paycheck 2 at $300.00, Add Template and Save Funding" caption="Funding Templates tab" %}
 </div>
 
 Changes apply from the month you pick onward. Earlier months keep their amounts. Save buttons stay greyed out until you've changed something.
@@ -139,6 +139,8 @@ Tap **Envelopes** in the tab bar again (the small arrow next to the name is the 
 
 **Filter** and **Group** open a small panel of pills. The button is filled in while a filter is on.
 
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-tools.jpg" alt="Envelopes tools row with the plus, Filter, Group and Settings buttons, and the Filter panel open showing Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All and Hidden pills" caption="The tools row with the Filter panel open" %}
+
 ### Rearrange Groups <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
 {: #rearrange-groups}
 
@@ -154,7 +156,7 @@ Tap **Settings** in the tools row. Settings are grouped in sections, with switch
 | **Progress Bar** | Show or hide each envelope's progress bar, and **Show expanded by default** to open every bar with its Funded, Spent, and Remaining. Envelopes you open or close yourself keep your choice. |
 | **Envelope Insight Charts** | Choose which cards appear when you open an envelope: Summary, Current Balance, Funding Progress, Spending Comparison, Spending History, Savings Plan. |
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-settings.png" alt="Envelope Settings panel with Progress Bar and Envelope Insight Charts numbered 1 to 6 starting with Summary" caption="Envelope Settings on a phone. The numbers show the order charts will appear" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-settings.png" alt="Envelope Settings panel with Progress Bar and Envelope Insight Charts numbered 1 to 6 starting with Summary" caption="Envelope Settings. The numbers show the order charts will appear" %}
 
 **Tip:** for columns and charts, the order you check them is the order they appear. The number next to each chart shows its position.
 {: .notice--info}

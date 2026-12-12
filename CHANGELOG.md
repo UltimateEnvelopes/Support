@@ -15,7 +15,7 @@ All notable changes to Ultimate Envelopes are documented here.
 - **Upcoming Recurring** card on Insights: what's due in the next 30 days, with late charges flagged, suggestions and calendar links. Filter by Expense, Income or Transfer, and by type, tag or frequency
 - **Transactions views:** pick **Month**, **Week**, **Day** or **Table** from the menu next to **+**. The app opens on Day and remembers your choice. Expected charges show with an outlined circle and **Expected** (red **Late** when overdue), and tapping a day lists its transactions
 - **Sort button** on Transactions: newest first to start; tap it to switch to oldest first. Day and Table both follow it
-- **Type filter** on Transactions: the filter button opens Expenses, Income, Transfers, Recurring and Expected. Expected charges are hidden to start. The button gets an orange outline while they're shown, and fills in when you've hidden a type
+- **Type filter** on Transactions: the filter button opens Expenses, Income, Transfers and Expected. Expected charges are hidden to start. The button gets an orange outline while they're shown, and fills in when you've hidden a type
 - **Edit Budgets:** on Payday, **Edit** opens **Budgets** and **Funding Templates** tabs. **Budgets** changes every envelope's budget at once from the month you pick forward; earlier months stay the same. For sheets using Budget Tools
 - **Payday Show filter:** All, With an amount, Favorites, Underfunded or Negative balance, each with a count
 - **Rearrange groups** on Envelopes and Balances: tap **Rearrange** (bottom left) and drag groups into the order you want. It's saved for each Group by choice

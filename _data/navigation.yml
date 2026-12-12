@@ -16,18 +16,18 @@ docs:
                 url: /ue26/startup-wizard/
               - title: "Starting Balance"
                 url: /ue26/starting-balance/
-          - title: 'Sheet Reference <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Sheet Reference'
             url: /ue26/sheet-reference/
-          - title: 'Budget Tools <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>'
+          - title: 'Budget Tools'
             url: /ue26/budget-tools/
-          - title: 'FAQ <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'FAQ'
             url: /ue26/sheet-faq/
           - title: "Changelog"
             url: /ue26/sheet-changelog/
-      - title: 'UE Companion App <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+      - title: 'UE Companion App'
         url: /ue26/companion-app/
         children:
-          - title: 'Getting Started <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Getting Started'
             url: /ue26/companion-setup/
           - title: 'Insights <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
             url: /ue26/companion-home/
@@ -38,7 +38,7 @@ docs:
           - title: 'Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
             url: /ue26/companion-transactions/
             children:
-              - title: 'Categorizing Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+              - title: 'Categorizing Transactions'
                 url: /ue26/categorize-transactions/
               - title: 'Split Transaction <span class="badge-now-available">(Now Available)</span>'
                 url: /ue26/split-transaction/
@@ -46,9 +46,9 @@ docs:
                 url: /ue26/companion-recurring/
           - title: 'Payday <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
             url: /ue26/companion-payday/
-          - title: 'Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'Settings'
             url: /ue26/companion-settings/
-          - title: 'FAQ <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+          - title: 'FAQ'
             url: /ue26/companion-faq/
           - title: "Changelog"
             url: /ue26/changelog/

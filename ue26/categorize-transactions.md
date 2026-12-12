@@ -19,7 +19,7 @@ There are three ways to find them.
 2. **The Uncategorized Transactions card on the Insights tab.** It shows how many need categorizing and their total. Tap a transaction in the card to open it, or tap **Review now** to jump to the filtered list.
 3. **Scroll the Transactions list.** Look for the **Choose envelope** pills. Days that contain uncategorized transactions open automatically.
 
-{% include figure image_path="/assets/images/categorize-04-insights-card.png" alt="The Uncategorized Transactions card on Insights" caption="The Uncategorized Transactions card on Insights" %}
+{% include figure image_path="/assets/images/categorize-04-insights-card.png" alt="The Uncategorized Transactions card showing $143 across 1 transaction" caption="The Uncategorized Transactions card on Insights, at its smallest size. Make it larger to list the transactions" %}
 
 ## Categorize from the Transactions List
 
@@ -75,7 +75,7 @@ The picker has a search box at the top, tabs down the left, and the envelopes on
 
 The score is a guide. Pick whichever envelope is right; your choice teaches future suggestions.
 
-{% include figure image_path="/assets/images/categorize-11-confidence-scores.png" alt="An amber confidence score (60–84%) — a good match, but check it before you pick it" caption="An amber confidence score (60–84%) — a good match, but check it before you pick it" %}
+{% include figure image_path="/assets/images/categorize-11-confidence-scores.png" alt="The Suggested tab with Groceries at a green 99% confidence score" caption="A green confidence score (85–100%): a close match to past transactions" %}
 
 ### Search
 
@@ -108,7 +108,7 @@ The picker remembers the last tab you used, except Suggested, which only opens w
 
 See [Split Transaction](/ue26/split-transaction/) for the full walkthrough.
 
-{% include figure image_path="/assets/images/categorize-13-split.png" alt="Splitting a $98.15 receipt between Groceries and Shopping / Household — Save Split is ready once the lines add up" caption="Splitting a $98.15 receipt between Groceries and Shopping / Household — Save Split is ready once the lines add up" %}
+{% include figure image_path="/assets/images/categorize-13-split.png" alt="Splitting a $142.87 receipt: $120.00 to Groceries and $22.87 to Gifts, with Save Split ready once the lines add up" caption="Splitting a $142.87 receipt between Groceries and Gifts. Save Split is ready once the lines add up" %}
 
 ## Tips and Common Questions
 

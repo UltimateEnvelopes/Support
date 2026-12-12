@@ -79,7 +79,7 @@ The list starts with the newest transactions at the top. Tap the **Sort** button
 ## Filter by Type <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
 {: #filter-by-type}
 
-Tap the **Filter** button to choose what's in the list: **Expenses**, **Income**, **Transfers**, **Recurring** and **Expected**. Tap a type to hide or show it.
+Tap the **Filter** button to choose what's in the list: **Expenses**, **Income**, **Transfers** and **Expected**. Tap a type to hide or show it.
 
 **Expected** charges are upcoming [recurring](/ue26/companion-recurring/) charges that haven't arrived yet. They're hidden to start. Turn them on to see what's coming, with a dashed envelope pill and an **Expected** label, or a red **Late** label once one is overdue.
 
@@ -89,7 +89,9 @@ The button shows what you've chosen:
 - **Orange outline:** expected charges are shown.
 - **Plain:** the usual list.
 
-Tap **Back to the default** in the panel to undo your changes.
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-filter.jpg" alt="Transactions filter menu open with Expenses, Income, Transfers and Expected all on, and expected charges showing in the list" caption="The filter menu, with expected charges shown" %}
+
+Tap the ↺ button in the panel to go back to the default.
 
 ---
 
@@ -99,7 +101,7 @@ Tap **Back to the default** in the panel to undo your changes.
 2. Fill in the date, description, amount, envelope, and account. Add **Tags** if you like: your most-used tags are listed, and **More** lets you search for one or add a new one.
 3. Tap **Add Transaction**. It shows in the list right away and saves to your Google Sheet in the background.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form" caption="Adding a transaction from the side panel on desktop" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form with Date, Description, Amount, Envelope, Account and Tags" caption="Adding a transaction" %}
 
 ---
 

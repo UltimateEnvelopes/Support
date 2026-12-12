@@ -1,6 +1,6 @@
 ---
 layout: single
-title: 'Insights Tab <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+title: 'Insights Tab'
 description: "Your budget at a glance: what each Insights card shows, and how to arrange the dashboard."
 permalink: /ue26/companion-home/
 toc: true
@@ -10,8 +10,8 @@ toc_label: "On This Page"
 Get a quick pulse on your budget the moment you open the app. The **Insights** tab is a dashboard of cards: net worth, account balances, overspent envelopes, this month's spending, funding progress, recent transactions, and more. Each card links straight to the details behind it.
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-1.jpg" alt="Insights Dashboard showing account balances and envelope health" caption="The Insights Dashboard: your budget at a glance" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-2.jpg" alt="Insights Dashboard showing favorite envelopes and recent transaction activity" caption="Favorite envelopes and recent activity" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-1.jpg" alt="Insights Dashboard with Uncategorized Transactions, This Month's Spending, Account Balances listing three accounts, Recent Transactions and Funding Progress" caption="The Insights Dashboard: your budget at a glance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-2.jpg" alt="Insights Dashboard further down: Envelope Health with no overspent envelopes, and Upcoming Recurring listing the next charges with filters and a Review link for new suggestions" caption="Envelope Health and Upcoming Recurring" %}
 </div>
 
 ---
@@ -160,7 +160,7 @@ Tap **Rearrange** at the bottom left, below the cards. What you see depends on y
 
 1. **Move a card:** drag it to a new spot. It stays where you put it.
 2. **Change its size:** drag its corner.
-3. **Hide it:** tap the eye. Hidden cards wait in a **Hidden widgets** section below the dashboard.
+3. **Hide it:** tap the eye. Hidden cards wait in a section below the dashboard, called **Other widgets** on a phone and **Hidden widgets** on a larger screen.
 4. Choose **Fill gaps** to let the cards close up empty spaces, or **Keep exact order**.
 
 Tap **Done** when you're finished.

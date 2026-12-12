@@ -31,6 +31,8 @@ Each suggestion shows the merchant, how often it comes, its usual amount and whe
 
 Transfers are left out of suggestions unless you include them under **Filter**.
 
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-recurring-suggestions.jpg" alt="Recurring Suggestions: Cinema with a Possible pill, and a score popup showing 85 out of 100 for timing, amount and history" caption="Suggestions, with a score explained" %}
+
 Your choices are saved to a **Recurring Rules** tab in your Google Sheet, so they're the same on every device.
 {: .notice--info}
 
@@ -42,6 +44,8 @@ Your choices are saved to a **Recurring Rules** tab in your Google Sheet, so the
 Your confirmed items, grouped by type, with a monthly total for each group. Use **Filter** to show only certain types, tags, frequencies, or **Active** or **Ended** items, and sort the list. Tap a group's header to fold it.
 
 An item is marked **Ended** when no charge has come for a while after the next one was due.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-recurring-mine.jpg" alt="My Recurring with confirmed items grouped by type, each group showing its monthly total" caption="My Recurring" %}
 
 ### Edit an Item
 {: #edit-an-item}
@@ -56,7 +60,9 @@ Tap **Edit** on an item to open its panel:
 | **Amount** | The amount of the next charge only, for when you know this one will be different. |
 | **Note** | Anything you want to remember about it. |
 
-Tap **Save** to keep your changes, or **Cancel** to drop them. **Delete** removes the rule.
+Tap **Save** to keep your changes, or **Cancel** to drop them. **Delete rule** removes it.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-recurring-edit.jpg" alt="Mobile Wireless open for editing with Status, Tags, Next date, Amount and Note, and Delete rule, Cancel and Save" caption="Editing a recurring item" %}
 
 ---
 
@@ -66,9 +72,11 @@ Tap **Save** to keep your changes, or **Cancel** to drop them. **Delete** remove
 Open any transaction to see a **Recurring** row in its details:
 
 - If it belongs to a recurring item, you'll see the item's name and how often it comes. Tap **View** to open it.
-- If it doesn't, tap **Make recurring**, choose how often it comes and its type, then **Save**.
+- If it doesn't, tap **Make recurring**. Pick its **Type** and, if the app hasn't seen it repeat yet, how often it comes. Then tap **Save**.
 
 A charge that was matched to the wrong item can be taken out of it, and **Put back** later.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-recurring-make.jpg" alt="StreamFlix transaction details with Make recurring open: repeats monthly, Type Subscription, and Save" caption="Make recurring from a transaction" %}
 
 ---
 

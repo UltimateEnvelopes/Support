@@ -22,7 +22,7 @@ Splits one transaction into two or more line items, each with its own envelope/c
 2. Next to the Envelope field, tap the small branch icon (⑂).
 3. This opens the Split Transaction screen.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/split-transaction-1.jpg" alt="Envelope field on an open transaction with a branch icon next to it, tooltip reading Split this transaction" caption="Tap the branch icon (⑂) next to the Envelope field to split a transaction" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/split-transaction-1.jpg" alt="Envelope field on an open transaction with a branch icon next to it" caption="Tap the branch icon (⑂) next to the Envelope field to split a transaction" %}
 
 ### Option B — Split a Brand-New Transaction as You Add It
 
@@ -55,7 +55,7 @@ Tap **+ Add another split** to add more lines — no fixed limit.
 The **Save** button doubles as a running balance check — it shows "Remaining: $X.XX" and stays greyed out until your split amounts add up to exactly the original total, at which point it turns into an active **Save Split** button.
 
 <div class="screenshot-grid">
-{% include figure image_path="/assets/images/split-transaction-4-remaining.jpg" alt="Greyed-out Save button showing Remaining: $-59.81 because the split amounts don't add up yet" caption="Greyed out until the splits balance" %}
+{% include figure image_path="/assets/images/split-transaction-4-remaining.jpg" alt="Greyed-out Save button showing Remaining: $-142.87 because the split amounts don't add up yet" caption="Greyed out until the splits balance" %}
 {% include figure image_path="/assets/images/split-transaction-4-save.jpg" alt="Active blue Save Split button once the split amounts add up to the original total" caption="Active once the splits add up exactly" %}
 </div>
 

@@ -50,7 +50,7 @@ Looking for the Tiller shortcut? It moved to the **ⓘ** menu at the bottom righ
 
 ---
 
-## How the App Loads Your Data <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## How the App Loads Your Data
 {: #how-the-app-loads-your-data}
 
 The app opens quickly by showing the data it saved on your device last time, then checks your sheet for anything newer. What happens depends on how old that data is:
