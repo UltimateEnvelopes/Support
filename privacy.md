@@ -9,7 +9,7 @@ toc_label: "Sections"
 
 
 **Effective Date:** January 1, 2026  
-**Last Updated:** September 5, 2026
+**Last Updated:** December 16, 2026
 
 Ultimate Envelopes ("the App") is a comprehensive envelope budgeting system built on Google Sheets that leverages Tiller for data aggregation. Your privacy is important, and this Privacy Policy explains what information is (and is not) collected, how it is used, and how it is protected.
 
@@ -20,12 +20,13 @@ Ultimate Envelopes collects minimal information necessary to provide its functio
 ### Information Collected:
 
 **Email address**  
-Your Google account email address is used solely to identify you as a user of the app and to enable the app to function properly within your Google account.
+Your Google account email address is used to identify you as a user of the app, to enable the app to function properly within your Google account, and to check your purchase (see [License Check](#license-check)).
 
 ### Information NOT Collected:
 
 - No bank account numbers or credentials (Tiller handles bank connections separately)
 - No personal contact information beyond email
+- No payment details (purchases are handled by Gumroad)
 - No spreadsheet contents stored externally
 - No personal files or documents
 - No usage analytics beyond what Google provides by default
@@ -38,6 +39,7 @@ The email address collected is used only for:
 
 - Identifying the user within the app
 - Ensuring proper app functionality and permissions
+- Starting your free trial and checking whether you've bought Ultimate Envelopes (see [License Check](#license-check))
 
 The information is **not** used for:
 
@@ -92,7 +94,7 @@ Ultimate Envelopes accesses sensitive financial data (transaction amounts, merch
 - We do not read data from unrelated tabs or sheets within your spreadsheet
 
 **No Data Retention**
-- Since we do not store data externally, there is no data retention period
+- Since we do not store your financial data externally, there is no retention period for it (license records are covered in [License Check](#license-check))
 - All financial information exists only in your Google Sheets
 - Deleting your spreadsheet permanently removes all associated data
 
@@ -141,8 +143,9 @@ You have the right to:
 
 ## 4. Data Access and Storage
 
-- Ultimate Envelopes does not store user data on external servers
+- Ultimate Envelopes does not store your budget or spreadsheet data on external servers
 - All budgeting data remains entirely within the user's own Google Sheets
+- The only record kept outside your spreadsheet is the license record described in [License Check](#license-check): your email address, when your trial started, and the results of purchase checks
 - The developer does not have access to user spreadsheet data
 - All processing occurs within your browser and Google's secure infrastructure
 
@@ -150,7 +153,8 @@ You have the right to:
 
 - User data is **never sold, rented, or shared** with third parties
 - No data is shared with advertisers or analytics providers
-- No data is transferred outside of Google's ecosystem
+- No spreadsheet or financial data is transferred outside of Google's ecosystem
+- Your email address is sent to Gumroad only to look up your purchase (see [License Check](#license-check))
 - Your financial information remains completely private
 
 ## 6. Google API Services Compliance
@@ -159,7 +163,32 @@ Ultimate Envelopes' use of information received from Google APIs adheres to the 
 
 User data is accessed only to provide the app's core functionality and for no other purpose.
 
-## 7. Tiller Money Integration
+## 7. License Check {#license-check}
+
+Ultimate Envelopes is free to try for 30 days, then a one-time purchase through [Gumroad](https://gumroad.com). The UE Sheet add-on and the UE Companion App check your license the same way.
+
+**What is checked**
+- The email address of the Google account you're signed in with.
+- No spreadsheet contents, transactions, balances or other budget data are ever sent.
+
+**How it works**
+1. The app sends your email address to the Ultimate Envelopes license service. The request is signed, so it can only ask about your own account.
+2. The license service looks that email address up in the sales records of our Gumroad store. If you bought with a different email address and asked us to link the two, it also looks up that address.
+3. The answer (bought or not, and when your trial ends) goes back to the app and is saved in your Google account's settings for the app, so the check happens only once.
+
+**What is recorded**
+- In our license records (a Google Sheet that only the developer can open): your email address, the date your free trial started, and a log of each check (date, which app asked, the result, and the matching purchase's date, product and email address).
+- These records are used only to run the trial and confirm purchases. They are not used for marketing and are never sold or shared.
+
+**When it happens**
+- The first time you use a tool in the app, when you run Setup & Verify Sheet, or when you choose to check your purchase.
+- Once a purchase is confirmed, the app doesn't check again.
+
+**Gumroad** is a separate service that processes your payment and keeps its own record of your purchase. Please see [Gumroad's Privacy Policy](https://gumroad.com/privacy) for how it handles your information.
+
+To have your license records deleted, email privacy@ultimateenvelopes.com. Deleting them means the app can no longer confirm your purchase or trial.
+
+## 8. Tiller Money Integration
 
 **Important:** Ultimate Envelopes integrates with Tiller Money to access transaction data that Tiller aggregates from your financial institutions.
 
@@ -169,18 +198,18 @@ User data is accessed only to provide the app's core functionality and for no ot
 - All bank connections are managed by Tiller, not Ultimate Envelopes
 - Please review [Tiller's Privacy Policy](https://www.tillerhq.com/privacy-policy/) for information about how Tiller handles your financial data
 
-## 8. User Control and Consent
+## 9. User Control and Consent
 
 - You may revoke the app's access at any time through your [Google Account permissions page](https://myaccount.google.com/permissions)
 - Removing access immediately stops all interaction between the app and your account
 - You can revoke the script's permissions at any time through your Google Account settings
 - Your spreadsheet data remains yours regardless
 
-## 9. Children's Privacy
+## 10. Children's Privacy
 
 Ultimate Envelopes is not directed to children under 13. We do not knowingly collect personal information from children under 13.
 
-## 10. Changes to This Policy
+## 11. Changes to This Policy
 
 This Privacy Policy may be updated from time to time. Any changes will be reflected on this page with an updated "Last Updated" date. 
 
@@ -190,7 +219,7 @@ We will notify users of material changes through:
 
 Continued use of the app after changes constitutes acceptance of the updated policy.
 
-## 11. Contact Information
+## 12. Contact Information
 
 If you have any questions or concerns about this Privacy Policy, you may contact:
 
@@ -205,4 +234,4 @@ For security-related inquiries, we will respond within 48 hours.
 
 **Your privacy is our priority. We are committed to protecting your financial data and maintaining transparency about our practices.**
 
-*Last Updated: September 5, 2026*
+*Last Updated: December 16, 2026*
