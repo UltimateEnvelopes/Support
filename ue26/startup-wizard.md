@@ -44,7 +44,7 @@ Then:
 
 Bring your envelopes and history forward from an earlier Ultimate Envelopes sheet into this one. **Your older sheet isn't changed.** The wizard only reads from it.
 
-Want to keep using your UE 2026 sheet instead of starting a new one? See [Moving from UE 2026](/ue26/move-to-addon/).
+Want to keep using your older sheet instead of starting a new one? See [Moving to the Add-on](/ue26/move-to-addon/).
 {: .notice}
 
 ### Step 1: Connect Tiller first

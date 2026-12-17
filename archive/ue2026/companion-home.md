@@ -11,7 +11,7 @@ sidebar:
 ---
 
 <div class="notice--warning" markdown="1">
-**Archived: UE 2026.** These pages are for UE 2026 sheets that still use their own script, and are no longer updated. Using the Ultimate Envelopes add-on? See the [current documentation](/help/). Ready to move? See [Moving from UE 2026](/ue26/move-to-addon/).
+**Archived: UE 2026.** These pages are for UE 2026 sheets that still use their own script, and are no longer updated. Using the Ultimate Envelopes add-on? See the [current documentation](/help/). Ready to move? See [Moving to the Add-on](/ue26/move-to-addon/).
 </div>
 
 Get a quick pulse on your budget the moment you open the app. The **Insights** tab is a dashboard of cards: net worth, account balances, overspent envelopes, this month's spending, funding progress, recent transactions, and more. Each card links straight to the details behind it.

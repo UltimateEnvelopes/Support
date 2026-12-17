@@ -45,7 +45,7 @@ sidebar:
 ---
 
 <div class="notice--warning" markdown="1">
-**Archived: UE 2026.** These pages are for UE 2026 sheets that still use their own script, and are no longer updated. Using the Ultimate Envelopes add-on? See the [current documentation](/help/). Ready to move? See [Moving from UE 2026](/ue26/move-to-addon/).
+**Archived: UE 2026.** These pages are for UE 2026 sheets that still use their own script, and are no longer updated. Using the Ultimate Envelopes add-on? See the [current documentation](/help/). Ready to move? See [Moving to the Add-on](/ue26/move-to-addon/).
 </div>
 
 The UE Companion App is a browser-based web app that connects directly to your Google Sheet. Use it to manage your budget from your phone or desktop without opening the spreadsheet.

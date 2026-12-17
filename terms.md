@@ -11,7 +11,7 @@ toc_label: "Sections"
 **Effective Date:** January 1, 2026<br>
 **Last Updated:** December 17, 2026
 
-Please read these Terms of Service ("Terms") carefully before using Ultimate Envelopes: the Ultimate Envelopes add-on for Google Sheets, the spreadsheet it builds, the UE Companion App, and, for UE 2026 customers, the Google Sheet template and its accompanying Apps Script code (together, "the Sheet," "the Service").
+Please read these Terms of Service ("Terms") carefully before using Ultimate Envelopes: the Ultimate Envelopes add-on for Google Sheets, the spreadsheet it builds, the UE Companion App, and, for older sheets copied before the add-on, the Google Sheet template and its accompanying Apps Script code (together, "the Sheet," "the Service").
 
 ## 1. Acceptance of Terms
 
@@ -49,7 +49,7 @@ You may use Ultimate Envelopes for:
 
 ## 4. Permissions and Data Access
 
-By installing the add-on (or, for UE 2026 sheets, copying the Sheet and authorizing its script), you grant Ultimate Envelopes permission to:
+By installing the add-on (or, for older sheets, copying the Sheet and authorizing its script), you grant Ultimate Envelopes permission to:
 
 - Access the current Google Sheet you are working in
 - Read and modify spreadsheet data to provide budgeting functionality
@@ -142,7 +142,7 @@ Ultimate Envelopes, including all code, design, graphics, and documentation, is 
 
 **The add-on and the UE Companion App** are licensed to you for your own use under these Terms. You may not copy, decompile, redistribute, or resell them.
 
-**UE 2026 sheets:** your copy of the Sheet includes the Apps Script source code that powers it. Subject to these Terms:
+**Older sheets copied from the template:** your copy of the Sheet includes the Apps Script source code that powers it. Subject to these Terms:
 
 - You **may** freely use and modify that code within your own copy of the Sheet, for your own personal, household, or business budgeting — however you like.
 - You **may not** distribute the code, modified or unmodified, to anyone else. This includes sharing copies of the Sheet or its script, publishing it, reselling it, or otherwise making it available for others to obtain outside of purchasing it directly from Ultimate Envelopes.

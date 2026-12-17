@@ -9,7 +9,7 @@ toc_label: "On This Page"
 
 Ultimate Envelopes is a **Google Sheets add-on**. You install it once, and it builds your budget in a Google Sheet you own. Updates arrive on their own. There's nothing to copy and no code to run.
 
-**Already use a UE 2026 sheet?** See [Moving from UE 2026](/ue26/move-to-addon/) to bring it to the add-on, or the [UE 2026 Archive](/archive/ue2026/) for its docs.
+**Already use an older UE sheet** (one you copied, with its own script)? See [Moving to the Add-on](/ue26/move-to-addon/) to bring it to the add-on, or the [documentation archive](/archive/ue2026/) for its docs.
 {: .notice--info}
 
 ---

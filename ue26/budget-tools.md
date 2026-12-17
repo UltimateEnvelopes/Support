@@ -81,9 +81,9 @@ Each row on **Budget History** is one amount that starts in a given month:
 
 | Category | Type | Template | Effective Month | Amount |
 |---|---|---|---|---|
-| Groceries | Budget | | Jan 2026 | 600 |
-| Groceries | Budget | | Mar 2026 | 650 |
-| Groceries | Funding | Paycheck 1 | Jan 2026 | 300 |
+| Groceries | Budget | | Jan | 600 |
+| Groceries | Budget | | Mar | 650 |
+| Groceries | Funding | Paycheck 1 | Jan | 300 |
 
 - **Type** is **Budget** for monthly budgets or **Funding** for funding templates.
 - The amount stays in effect until a later row changes it. Here, Groceries is $600 for January and February, then $650 from March on.

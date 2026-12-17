@@ -47,9 +47,9 @@ There's no license key to type in. **Buy with the same email address as your Goo
 
 ---
 
-## Already Have UE 2026?
+## Already Have Ultimate Envelopes?
 
-**UE 2027 is a free upgrade** for everyone who got UE 2026, whatever you paid for it. See [Moving from UE 2026](/ue26/move-to-addon/) to bring your sheet to the add-on.
+**The add-on is a free upgrade** for everyone who already bought Ultimate Envelopes, whatever you paid for it. See [Moving to the Add-on](/ue26/move-to-addon/) to bring your sheet to the add-on.
 
 ---
 

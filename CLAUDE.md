@@ -70,7 +70,7 @@ This site is UE's primary source of end-user support documentation — write for
 | `ue26/index.md` | UE overview page (`/ue26/`), links to the Sheet and Companion App pages |
 | `ue26/google-sheet.md` | UE Sheet documentation |
 | `ue26/getting-started.md` | Installing the Sheet add-on (Marketplace link from `site.marketplace_url`), setting up a blank sheet, the menu, the 30-day trial and buying, what the add-on can access (Sheet subpage) |
-| `ue26/move-to-addon.md` | Moving a UE 2026 sheet to the add-on: keep the sheet (Turn Off Old Sheet Code) or start a new one and Upgrade (Getting Started subpage) |
+| `ue26/move-to-addon.md` | Moving to the Add-on: an older (copied) UE sheet to the add-on: keep the sheet (Turn Off Old Sheet Code) or start a new one and Upgrade (Getting Started subpage) |
 | `ue26/startup-wizard.md` | Startup Wizard options; imports use Choose spreadsheet… (Google Picker) (Getting Started subpage) |
 | `ue26/starting-balance.md` | Setting the starting balance with the wizard's Set starting payday amount (Sheet subpage). Replaces the old docs' "Setting your correct initial funding balance" |
 | `ue26/sheet-reference.md` | Connecting Tiller, transaction types, first-time envelope funding, Categories sheet columns, Funding Transactions (Sheet subpage) — rebuilt for 26.x from `old docs/` |
@@ -106,7 +106,7 @@ docs:
       Getting Started → /ue26/getting-started/
         Startup Wizard   → /ue26/startup-wizard/
         Starting Balance → /ue26/starting-balance/
-        Moving from UE 2026 → /ue26/move-to-addon/
+        Moving to the Add-on → /ue26/move-to-addon/
       Payday          → /ue26/payday/
       Budget Tools    → /ue26/budget-tools/
       UE Tools        → /ue26/ue-tools/

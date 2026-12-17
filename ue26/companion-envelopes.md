@@ -115,7 +115,7 @@ Open the envelope, expand **Budget & Templates**, and pick a tab.
 
 **Budget**
 1. Pick the **Budget Month** with the **‹ ›** arrows or the month box. The **Current month** tag shows when you're on the sheet's budget month.
-2. The budget in effect for that month is shown in large type. If it changes later, you'll see when, for example *Changes to $600.00 in Dec 2026*.
+2. The budget in effect for that month is shown in large type. If it changes later, you'll see when, for example *Changes to $600.00 in Dec*.
 3. Enter a **New Amount** and tap **Save Budget**.
 
 **Funding Templates**

@@ -16,7 +16,7 @@ docs:
                 url: /ue26/startup-wizard/
               - title: "Starting Balance"
                 url: /ue26/starting-balance/
-              - title: 'Moving from UE 2026 <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
+              - title: 'Moving to the Add-on <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
                 url: /ue26/move-to-addon/
           - title: 'Payday <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
             url: /ue26/payday/
@@ -80,7 +80,7 @@ docs:
 
 # Sidebar for the UE 2026 archive (archive/ue2026/, sidebar: nav: "archive")
 archive:
-  - title: "UE 2026 Archive"
+  - title: "Documentation Archive"
     url: /archive/ue2026/
     children:
       - title: "UE Sheet"

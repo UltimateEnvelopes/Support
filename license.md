@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "License"
-description: "What you can do with the Ultimate Envelopes add-on, the Companion App, and the code in UE 2026 sheets."
+description: "What you can do with the Ultimate Envelopes add-on, the Companion App, and the code in older UE sheets."
 permalink: /license/
 ---
 
@@ -9,7 +9,7 @@ permalink: /license/
 
 **Your spreadsheet and your data are yours.** The add-on builds your budget in a Google Sheet in your own Drive, and it stays there even if you uninstall the add-on.
 
-**UE 2026 sheets** include the Apps Script source code that powers them.
+**Older UE sheets** (copied from the template, before the add-on) include the Apps Script source code that powers them.
 
 - **You can:** freely use and modify that code in your own copy of the Sheet, for your own personal, household, or business budgeting.
 - **You can't:** distribute the code, modified or unmodified, to anyone else.

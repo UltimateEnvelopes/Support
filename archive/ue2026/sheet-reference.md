@@ -11,7 +11,7 @@ sidebar:
 ---
 
 <div class="notice--warning" markdown="1">
-**Archived: UE 2026.** These pages are for UE 2026 sheets that still use their own script, and are no longer updated. Using the Ultimate Envelopes add-on? See the [current documentation](/help/). Ready to move? See [Moving from UE 2026](/ue26/move-to-addon/).
+**Archived: UE 2026.** These pages are for UE 2026 sheets that still use their own script, and are no longer updated. Using the Ultimate Envelopes add-on? See the [current documentation](/help/). Ready to move? See [Moving to the Add-on](/ue26/move-to-addon/).
 </div>
 
 A quick reference for the parts of the Sheet you'll set up once and then come back to now and then: connecting Tiller, how transactions affect your envelopes, funding your envelopes for the first time, and what each column on the Categories sheet does.

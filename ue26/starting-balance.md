@@ -91,7 +91,7 @@ On the **Categories** sheet, add a category named **Initial balance** with **Typ
 
 On the **Transactions** sheet, add a new row:
 
-- **Date:** the day before your oldest transaction. For example, if your transactions start on 1/1/2026, use 12/31/2025. This keeps it out of your current budget month.
+- **Date:** the day before your oldest transaction. For example, if your transactions start on January 1, use December 31 of the year before. This keeps it out of your current budget month.
 - **Description:** Adjust Funding Balance
 - **Category:** Initial balance
 - **Amount:** your adjustment amount from step 2

@@ -119,7 +119,7 @@ The add-on adds an **Ultimate Envelopes** menu under **Extensions**:
 
 ### Getting Started Walkthrough
 
-A walkthrough of the initial setup in UE 2026 — choosing the UE or Tiller version and opening the companion app for the first time. With the add-on, setup now starts from [Getting Started](/ue26/getting-started/) instead of copying a sheet.
+A walkthrough of the initial setup in the older, copied version of the sheet — choosing the UE or Tiller version and opening the companion app for the first time. With the add-on, setup now starts from [Getting Started](/ue26/getting-started/) instead of copying a sheet.
 
 {% include video id="0kbGHSoEsjY" provider="youtube" %}
 
@@ -162,7 +162,7 @@ How to use the Payday tab to allocate your income to envelopes each pay period.
 3. Follow the [Startup Wizard](/ue26/startup-wizard/) to start fresh, bring in your data, or try sample data.
 4. When your trial ends, [buy Ultimate Envelopes]({{ site.buy_url }}) with the same email as your Google account.
 
-See [Getting Started](/ue26/getting-started/) for each step. Already use UE 2026? See [Moving from UE 2026](/ue26/move-to-addon/).
+See [Getting Started](/ue26/getting-started/) for each step. Already use an older UE sheet? See [Moving to the Add-on](/ue26/move-to-addon/).
 
 ---
 

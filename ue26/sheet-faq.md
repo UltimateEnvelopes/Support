@@ -32,7 +32,7 @@ That's it. No subscriptions.
 
 Install the add-on, create a blank Google Sheet, and run **Extensions → Ultimate Envelopes → Setup & Verify Sheet**. It builds every tab in your own Google Drive, and the sheet is yours permanently. See [Getting Started](/ue26/getting-started/).
 
-Already have a UE 2026 sheet? See [Moving from UE 2026](/ue26/move-to-addon/).
+Already have an older UE sheet? See [Moving to the Add-on](/ue26/move-to-addon/).
 
 ### What happens when my free trial ends?
 

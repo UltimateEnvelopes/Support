@@ -1,13 +1,13 @@
 ---
 layout: single
-title: 'Moving from UE 2026 <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
-description: "Bring a UE 2026 sheet to the add-on: keep using the same sheet, or import it into a new one."
+title: 'Moving to the Add-on <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
+description: "Bring an older UE sheet to the add-on: keep using the same sheet, or import it into a new one."
 permalink: /ue26/move-to-addon/
 toc: true
 toc_label: "On This Page"
 ---
 
-UE 2026 sheets were copies that carried their own script. The add-on replaces that script, so your sheet gets updates on its own from now on. **UE 2027 is a free upgrade** for everyone who got UE 2026.
+Older UE sheets were copies that carried their own script. The add-on replaces that script, so your sheet gets updates on its own from now on. **The add-on is a free upgrade** for everyone who already bought Ultimate Envelopes.
 
 There are two ways to move. Both keep all of your envelopes, budgets and history.
 
@@ -23,7 +23,7 @@ There are two ways to move. Both keep all of your envelopes, budgets and history
 ## Option 1: Keep Your Sheet (Recommended)
 
 1. [Install the add-on](/ue26/getting-started/#step-1-install-the-add-on).
-2. Open your UE 2026 sheet and refresh the page.
+2. Open your older UE sheet and refresh the page.
 3. Open **Extensions → Ultimate Envelopes**.
 4. If you see **⚠️ Turn Off Old Sheet Code**, follow [the steps below](#turn-off-the-old-sheet-code). If you don't, your sheet hands over to the add-on by itself. Go to the next step.
 5. Run **Extensions → Ultimate Envelopes → Setup & Verify Sheet**. It checks your tabs and adds anything that's missing.
@@ -55,7 +55,7 @@ This doesn't delete anything. It replaces the old script's open and edit actions
 1. [Install the add-on and set up a new sheet](/ue26/getting-started/).
 2. If you use Tiller, connect the **new** sheet to Tiller Money Feeds and fill it first. This keeps transactions from being duplicated.
 3. In the Startup Wizard, choose **Upgrade from an older UE sheet**.
-4. Click **Choose spreadsheet…** and pick your UE 2026 sheet.
+4. Click **Choose spreadsheet…** and pick your older UE sheet.
 5. Follow the wizard. See [Upgrade from an Older UE Sheet](/ue26/startup-wizard/#upgrade-from-an-older-ue-sheet) for each step.
 
 Your old sheet isn't changed. Keep it as a backup, or delete it once you're happy with the new one.
@@ -64,7 +64,7 @@ Your old sheet isn't changed. Keep it as a backup, or delete it once you're happ
 
 ## Not Ready to Move?
 
-Your UE 2026 sheet keeps working as it is. Its documentation is in the [UE 2026 Archive](/archive/ue2026/).
+Your older sheet keeps working as it is. Its documentation is in the [documentation archive](/archive/ue2026/).
 
 ---
 
