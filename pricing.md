@@ -17,7 +17,6 @@ Ultimate Envelopes is **only $19.99**, one time. You pay once and keep it for go
 
 - **The UE Sheet add-on** for Google Sheets: envelopes, transactions, account balances, and the Payday funding workflow.
 - **The UE Companion App:** your budget on your phone or any browser, with no app to install.
-- **Both versions:** the standard version for entering transactions yourself, and the Tiller version that brings in your bank transactions automatically.
 - **Every future update and version**, at no extra cost.
 
 There's no subscription and nothing to renew.
