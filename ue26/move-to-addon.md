@@ -62,6 +62,12 @@ Your old sheet isn't changed. Keep it as a backup, or delete it once you're happ
 
 ---
 
+## Not Ready to Move?
+
+Your UE 2026 sheet keeps working as it is. Its documentation is in the [UE 2026 Archive](/archive/ue2026/).
+
+---
+
 ## The Companion App
 
 The [Companion App](/ue26/companion-app/) works with either sheet. If you started a new sheet, open the Companion's **Settings → Sheet Connection** and choose the new one.

@@ -36,7 +36,7 @@ Find instructions for each part of Ultimate Envelopes. Questions? Email [support
 ## More Help
 
 <ul class="help-list">
-{% assign more = "/videos/,/faq/,/pricing/" | split: "," %}{% for u in more %}{% assign p = site.pages | where: "url", u | first %}
+{% assign more = "/videos/,/faq/,/pricing/,/archive/ue2026/" | split: "," %}{% for u in more %}{% assign p = site.pages | where: "url", u | first %}
   <li><a href="{{ u }}">{{ p.title }}</a><span class="help-list__desc">{{ p.description }}</span></li>{% endfor %}
 </ul>
 

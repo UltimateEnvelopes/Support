@@ -87,6 +87,7 @@ This site is UE's primary source of end-user support documentation — write for
 | `_includes/changelog-content.md` | **Single source of truth for Companion App changelog entries** — update this when releasing a new version |
 | `ue26/sheet-changelog.md` | Google Sheet changelog — renders via `{% include sheet-changelog-content.md %}` |
 | `_includes/sheet-changelog-content.md` | **Single source of truth for Sheet changelog entries** — updated automatically by `scripts/promote.py` in the UE-26-Sheet repo; entries are inserted after the `<!-- ENTRIES -->` marker |
+| `archive/ue2026/` | **UE 2026 Archive** (`/archive/ue2026/`, `sitemap: false`): frozen copies of the UE 2026 Sheet and Companion pages as they were on main before the add-on docs (Dec 2026), plus the old self-deploy Companion setup (`companion-setup-own-copy.md`). Own sidebar (`archive` in `_data/navigation.yml`). Don't update them; link out to current docs instead |
 | `_data/navigation.yml` | Sidebar nav and masthead nav — update this when adding pages |
 | `assets/images/` | Screenshots and images — reference as `/assets/images/filename.png` |
 | `assets/css/main.scss` | Custom CSS overrides (footer color, video grid layout) |

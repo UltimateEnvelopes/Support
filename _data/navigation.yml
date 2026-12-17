@@ -77,3 +77,54 @@ docs:
     url: /faq/
   - title: "Get UE"
     url: https://ultimateenvelopes.gumroad.com/l/2026
+
+# Sidebar for the UE 2026 archive (archive/ue2026/, sidebar: nav: "archive")
+archive:
+  - title: "UE 2026 Archive"
+    url: /archive/ue2026/
+    children:
+      - title: "UE Sheet"
+        url: /archive/ue2026/google-sheet/
+        children:
+          - title: "Getting Started"
+            url: /archive/ue2026/getting-started/
+            children:
+              - title: "Startup Wizard"
+                url: /archive/ue2026/startup-wizard/
+              - title: "Starting Balance"
+                url: /archive/ue2026/starting-balance/
+          - title: "Sheet Reference"
+            url: /archive/ue2026/sheet-reference/
+          - title: "Budget Tools"
+            url: /archive/ue2026/budget-tools/
+          - title: "FAQ"
+            url: /archive/ue2026/sheet-faq/
+      - title: "UE Companion App"
+        url: /archive/ue2026/companion-app/
+        children:
+          - title: "Getting Started"
+            url: /archive/ue2026/companion-setup/
+            children:
+              - title: "Your Own Copy"
+                url: /archive/ue2026/companion-setup-own-copy/
+          - title: "Insights"
+            url: /archive/ue2026/companion-home/
+          - title: "Envelopes"
+            url: /archive/ue2026/companion-envelopes/
+          - title: "Balances"
+            url: /archive/ue2026/companion-balances/
+          - title: "Transactions"
+            url: /archive/ue2026/companion-transactions/
+            children:
+              - title: "Categorizing Transactions"
+                url: /archive/ue2026/categorize-transactions/
+              - title: "Split Transaction"
+                url: /archive/ue2026/split-transaction/
+          - title: "Payday"
+            url: /archive/ue2026/companion-payday/
+          - title: "Settings"
+            url: /archive/ue2026/companion-settings/
+          - title: "FAQ"
+            url: /archive/ue2026/companion-faq/
+  - title: "Current Documentation"
+    url: /help/
