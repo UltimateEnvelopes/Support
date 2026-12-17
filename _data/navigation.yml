@@ -9,17 +9,23 @@ docs:
       - title: "UE Sheet"
         url: /ue26/google-sheet/
         children:
-          - title: "Getting Started"
+          - title: 'Getting Started <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/getting-started/
             children:
-              - title: "Startup Wizard"
+              - title: 'Startup Wizard <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
                 url: /ue26/startup-wizard/
               - title: "Starting Balance"
                 url: /ue26/starting-balance/
+              - title: 'Moving from UE 2026 <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
+                url: /ue26/move-to-addon/
+          - title: 'Payday <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
+            url: /ue26/payday/
+          - title: 'Budget Tools <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
+            url: /ue26/budget-tools/
+          - title: 'UE Tools <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>'
+            url: /ue26/ue-tools/
           - title: 'Sheet Reference'
             url: /ue26/sheet-reference/
-          - title: 'Budget Tools'
-            url: /ue26/budget-tools/
           - title: 'FAQ'
             url: /ue26/sheet-faq/
           - title: "Changelog"

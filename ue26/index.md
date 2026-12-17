@@ -15,7 +15,7 @@ UE is the current release of Ultimate Envelopes. It consists of two components t
 
 ### [Google Sheet](/ue26/google-sheet/)
 
-The core of your budget — a Google Sheets template with tabs for Envelopes, Transactions, Balances, and Payday funding. You copy it to your own Google Drive and it's yours to keep.
+The core of your budget — a Google Sheets add-on that builds tabs for Envelopes, Transactions, Balances, and Payday funding in a sheet in your own Google Drive. It's yours to keep, and updates arrive through the add-on.
 
 ### [Companion Web App](/ue26/companion-app/)
 

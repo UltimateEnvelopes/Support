@@ -109,7 +109,7 @@ You choose which charts appear, and in what order, in [Envelope Settings](#envel
 ## Budget & Templates
 {: #budget--templates}
 
-Change an envelope's budget and funding template amounts from a given month, without opening the sheet. This section appears only when your sheet uses [Budget Tools](/ue26/budget-tools/). It works the same way as **Edit Budgets and Templates** in the sheet, and both save to the same place.
+Change an envelope's budget and funding template amounts from a given month, without opening the sheet. This section appears only when your sheet uses [Budget Tools](/ue26/budget-tools/). It works the same way as **Payday → Budgets** and **Funding Templates** in the sheet's add-on, and both save to the same place.
 
 Open the envelope, expand **Budget & Templates**, and pick a tab.
 

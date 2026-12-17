@@ -7,7 +7,9 @@ permalink: /pricing/
 
 Ultimate Envelopes is **only $19.99**, one time. You pay once and keep it for good, including every future version.
 
-[Get Ultimate Envelopes — Only $19.99](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary .btn--large}
+**Try it free for 30 days** first, with everything unlocked. No card needed.
+
+[Get Ultimate Envelopes — Only $19.99]({{ site.buy_url }}){: .btn .btn--primary .btn--large} [Start Your Free Trial](/ue26/getting-started/){: .btn .btn--inverse .btn--large}
 
 ---
 
@@ -25,9 +27,29 @@ Tiller is separate. If you use the Tiller version, Tiller bills you for its own 
 
 ---
 
+## Free Trial
+
+- Every Google account gets **one 30-day free trial**, shared by the add-on and the Companion App.
+- It starts the first time Ultimate Envelopes checks your account, usually when you set up your sheet.
+- When it ends, your sheet and your data keep working. The add-on's tools and the Companion App ask you to buy before they open.
+
+---
+
+## How We Recognize Your Purchase
+
+There's no license key to type in. **Buy with the same email address as your Google account**, and Ultimate Envelopes unlocks for that account in every sheet and in the Companion App.
+
+1. Buy on [Gumroad]({{ site.buy_url }}) with your Google account's email address.
+2. In the add-on, click **🛒 Buy Ultimate Envelopes** (or **About → License options…**) and then **I've bought it — check again**. In the Companion App, use **I've bought it — check again** on the license page.
+
+**Bought with a different email?** Write to [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com?subject=Link%20my%20Ultimate%20Envelopes%20purchase) with both addresses and we'll link them.
+{: .notice--info}
+
+---
+
 ## Already Have UE 2026?
 
-**UE 2027 is a free upgrade** for everyone who got UE 2026, whatever you paid for it.
+**UE 2027 is a free upgrade** for everyone who got UE 2026, whatever you paid for it. See [Moving from UE 2026](/ue26/move-to-addon/) to bring your sheet to the add-on.
 
 ---
 
@@ -35,6 +57,6 @@ Tiller is separate. If you use the Tiller version, Tiller bills you for its own 
 
 Buying through Gumroad lets us:
 
-- Give you access to your copy straight away
+- Unlock Ultimate Envelopes for your Google account straight away
 - Send you setup instructions right after you buy
-- Keep a record of your purchase, so you can get future versions
+- Keep a record of your purchase, so you keep every future version

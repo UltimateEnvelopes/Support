@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "UE Sheet"
-description: "What's in the UE Sheet: its tabs, what each one does, and what you need to use it."
+description: "What's in the UE Sheet add-on: its tabs, its menu, and what you need to use it."
 permalink: /ue26/google-sheet/
 toc: true
 toc_label: "On This Page"
@@ -30,9 +30,12 @@ header:
 excerpt: "Envelope budgeting in a Google Sheet you own."
 ---
 
-The Google Sheet is the foundation of your Ultimate Envelopes budget. It's a template you copy into your own Google Drive — you own it completely, and it never expires.
+The Google Sheet is the foundation of your Ultimate Envelopes budget. The **Ultimate Envelopes add-on** builds it in a Google Sheet in your own Drive, so you own your data completely. Updates arrive through the add-on, with nothing to copy.
 
-[Get the Sheet on Gumroad](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary }
+[Install the Add-on]({{ site.marketplace_url }}){: .btn .btn--primary } [Getting Started](/ue26/getting-started/){: .btn .btn--inverse }
+
+Try everything free for 30 days, then it's $19.99 one time for the add-on and the Companion App. See [Pricing](/pricing/).
+{: .notice--info}
 
 {% include figure image_path="/assets/images/sheet-envelopes-overview.jpg" alt="Ultimate Envelopes Google Sheet showing envelope groups and balances" caption="The Ultimate Envelopes Google Sheet" %}
 
@@ -42,6 +45,7 @@ The Google Sheet is the foundation of your Ultimate Envelopes budget. It's a tem
 
 - A Google account (free)
 - Google Sheets (free, included with Google account)
+- The [Ultimate Envelopes add-on]({{ site.marketplace_url }}) (free 30-day trial)
 - **Optional:** A [Tiller Money](https://www.tillerhq.com) subscription for automatic transaction import
 
 ---
@@ -88,13 +92,20 @@ A structured workflow for funding your envelopes when you get paid. Choose a fun
 
 {% include figure image_path="/assets/images/sheet-payday-tab.jpg" alt="Payday tab showing funding templates and envelope fund amounts" caption="Payday funding workflow — select a template and fund your envelopes" %}
 
+You can also fund every envelope from one window with **Extensions → Ultimate Envelopes → Payday → Fund Envelopes**. See [Payday](/ue26/payday/).
+
 ---
 
-## Startup Wizard
+## The Ultimate Envelopes Menu
 
-The first time you open your copy of the sheet, the Startup Wizard walks you through getting set up — start fresh, upgrade from a previous sheet, migrate from Tiller, or load sample data.
+The add-on adds an **Ultimate Envelopes** menu under **Extensions**:
 
-[See the Startup Wizard guide](/ue26/startup-wizard/){: .btn .btn--primary }
+- **[Startup Wizard](/ue26/startup-wizard/)**: start fresh, upgrade from an older UE sheet, import from Tiller, or try sample data
+- **[Payday](/ue26/payday/)**: fund your envelopes
+- **[Budget Tools](/ue26/budget-tools/)**: budgets and funding templates that change by month
+- **[UE Tools](/ue26/ue-tools/)**: templates, theme, maintenance and setup
+
+[See Getting Started](/ue26/getting-started/){: .btn .btn--primary }
 
 ---
 
@@ -108,7 +119,7 @@ The first time you open your copy of the sheet, the Startup Wizard walks you thr
 
 ### Getting Started Walkthrough
 
-A walkthrough of the initial setup — copying the sheet, choosing UE or Tiller version, and opening the companion app for the first time.
+A walkthrough of the initial setup in UE 2026 — choosing the UE or Tiller version and opening the companion app for the first time. With the add-on, setup now starts from [Getting Started](/ue26/getting-started/) instead of copying a sheet.
 
 {% include video id="0kbGHSoEsjY" provider="youtube" %}
 
@@ -144,14 +155,14 @@ How to use the Payday tab to allocate your income to envelopes each pay period.
 
 ---
 
-## Purchase & Setup
+## Install & Set Up
 
-1. Purchase on [Gumroad](https://ultimateenvelopes.gumroad.com/l/2026)
-2. Open the Google Sheet link from your purchase confirmation
-3. Go to **File → Make a copy** to save it to your own Drive
-4. Follow the [Getting Started guide](/ue26/getting-started/) to authorize the script (one-time only), then create your envelopes and start budgeting
+1. [Install the Ultimate Envelopes add-on]({{ site.marketplace_url }}) from the Google Workspace Marketplace.
+2. Create a blank Google Sheet and run **Extensions → Ultimate Envelopes → Setup & Verify Sheet**.
+3. Follow the [Startup Wizard](/ue26/startup-wizard/) to start fresh, bring in your data, or try sample data.
+4. When your trial ends, [buy Ultimate Envelopes]({{ site.buy_url }}) with the same email as your Google account.
 
-See the [Startup Wizard guide](/ue26/startup-wizard/) for the options you'll see next.
+See [Getting Started](/ue26/getting-started/) for each step. Already use UE 2026? See [Moving from UE 2026](/ue26/move-to-addon/).
 
 ---
 

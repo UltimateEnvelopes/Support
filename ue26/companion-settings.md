@@ -26,7 +26,7 @@ The three icons at the top right of the Settings card:
 |---|---|
 | **Palette** | Pick the accent color used for buttons and highlights. |
 | **Sun** (Theme) | **Light Mode**, **Dark Mode**, or **System** (follows your phone or computer's setting and switches automatically). |
-| **AA** (Font size) | **Small**, **Default**, **Large**, or **Extra Large**. |
+| **AA** (Font size) | **Small**, **Default**, **Large**, or **Extra Large**. Everything grows with it: text, icons and buttons. |
 
 Below them:
 
@@ -35,7 +35,7 @@ Below them:
 | **Starting Tab** | The tab the app opens to: **Insights**, **Envelopes**, **Balances**, **Transactions**, or **Payday**. |
 | **Transaction Record Limit** | How many recent transactions the app loads: **1000**, **2500**, or **5000**. Higher shows more history but loads more slowly. |
 | **Merchant Logos** | Tap **Update Logos** to add logos for merchants that don't have one yet. See [Merchant Logos](#merchant-logos) below. |
-| **Sheet Connection** | Shows which sheet the app is connected to. Tap **Change Connected Sheet** to switch to a different one. |
+| **Sheet Connection** | Shows which sheet the app is connected to, the Google account you're signed in with, and your **License**: your trial days left, or that you've bought it. Tap **Change Connected Sheet** to switch to a different one, or **Buy or check purchase** during your trial. |
 | **Cache last updated** | At the bottom left: when the app last read your sheet fresh. See [How the App Loads Your Data](#how-the-app-loads-your-data). |
 
 These choices are saved with your app, so they're the same on every device.

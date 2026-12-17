@@ -43,5 +43,5 @@ The app's title changes to **Tiller Companion** so you can tell which kind of sh
 - Search, filters, views and adding transactions on the [Transactions tab](/ue26/companion-transactions/).
 - Merchant logos, dark mode, and installing the app on your home screen.
 
-Thinking about moving to the UE Sheet? The [Startup Wizard](/ue26/startup-wizard/#migrate-from-existing-tiller-foundation-sheet) copies your categories, transactions and balances from your Tiller sheet into UE. Your Tiller sheet isn't changed.
+Thinking about moving to the UE Sheet? The [Startup Wizard](/ue26/startup-wizard/#import-from-a-tiller-foundation-sheet) copies your categories, transactions and balances from your Tiller sheet into UE. Your Tiller sheet isn't changed.
 {: .notice--info}

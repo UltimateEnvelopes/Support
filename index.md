@@ -16,14 +16,16 @@ header:
     - image: "/assets/images/companion-envelope-balances.jpg"
       alt: "Companion App envelope balances view"
   actions:
+    - label: "Try It Free for 30 Days"
+      url: "/ue26/getting-started/"
     - label: "Get Ultimate Envelopes — Only $19.99"
       url: "https://ultimateenvelopes.gumroad.com/l/2026"
 excerpt: >
-  Envelope budgeting built entirely in Google Sheets.
-  Your data stays in your spreadsheet — no external servers, no lock-in.
+  Envelope budgeting built entirely in Google Sheets, with a Google Sheets add-on
+  and a Companion App for your phone. Your data stays in your spreadsheet.
 feature_row:
   - title: "Ultimate Envelopes Sheet"
-    excerpt: "Envelopes, transactions, account balances, and a Payday funding workflow — all in a Google spreadsheet you own forever."
+    excerpt: "A Google Sheets add-on: envelopes, transactions, account balances, and a Payday funding workflow, all in a spreadsheet you own forever."
     url: "/ue26/google-sheet/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
@@ -47,11 +49,12 @@ feature_row_tiller:
     btn_label: "Learn About Tiller"
     btn_class: "btn--inverse"
 feature_row_privacy:
-  - title: "Your Data Never Leaves Google"
+  - title: "Your Budget Stays in Google"
     excerpt: >
       All processing happens inside your browser and within Google Sheets.
       Transaction amounts, balances, and budget data are never sent to external servers.
-      Your spreadsheet is yours — delete the add-on and everything stays in your Drive.
+      Only your email address is checked, once, to confirm your purchase.
+      Your spreadsheet is yours — remove the add-on and everything stays in your Drive.
 feature_row_mobile:
   - title: "Built for Mobile"
     excerpt: >

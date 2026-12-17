@@ -1,82 +1,89 @@
 ---
 layout: single
 title: "Startup Wizard"
-description: "Set up your sheet: start fresh, upgrade from a previous UE Sheet, or set starting balances."
+description: "Set up your sheet: start fresh, upgrade from an older UE sheet, import from Tiller, or try sample data."
 permalink: /ue26/startup-wizard/
 toc: true
 toc_label: "On This Page"
 ---
 
-Migrate with ease. The first time you open your copy of the sheet, the Startup Wizard walks you through getting set up. Pick the option that matches where you're starting from. Each one is explained below.
+The Startup Wizard gets your sheet ready. It opens on its own when [setup](/ue26/getting-started/#step-2-set-up-a-sheet) finishes. Pick the option on the left that matches where you're starting from. Each one is explained below.
 
-{% include figure image_path="/assets/images/sheet-startup-wizard.jpg" alt="Startup Wizard with options to start fresh, upgrade, migrate from Tiller, set initial Payday amount, or load sample data" caption="The Startup Wizard" %}
+{% include figure image_path="/assets/images/addon-wizard.png" alt="Set up Ultimate Envelopes window with options Start fresh, Upgrade from an older UE sheet, Import from a Tiller Foundation sheet, and optional Set starting payday amount and Try it with sample data" caption="The Startup Wizard" %}
 
 | If you… | Choose |
 |---|---|
-| Are new to UE and want an empty sheet | Start Fresh |
-| Used an earlier version of UE | Upgrade from a Previous UE Sheet |
-| Use the Tiller Foundation Template today | Migrate from Tiller Foundation Sheet |
-| Need your envelopes to match what's in your bank today | Set Initial Payday Amount |
-| Want to try UE before entering your own numbers | Load Sample Data |
+| Are new to UE and want an empty sheet | Start fresh |
+| Used an earlier version of UE | Upgrade from an older UE sheet |
+| Use the Tiller Foundation Template today | Import from a Tiller Foundation sheet |
+| Need your envelopes to match what's in your bank today | Set starting payday amount |
+| Want to try UE before entering your own numbers | Try it with sample data |
 
-**Need the wizard again later?** Open it any time from **Extensions → Ultimate Envelopes → Setup Tools → Run Setup Wizard**.
+**Need the wizard again later?** Open **Extensions → Ultimate Envelopes → UE Tools**, go to the **Setup** tab, and click **Open** next to **Setup wizard**.
 {: .notice--info}
 
 ---
 
-## Start Fresh with Blank UE Sheet
+## Start Fresh
 
-A 100% blank slate: no envelopes, no transactions, and no account balances.
+A blank slate: no envelopes, no transactions and no account balances.
 
-1. Select **Start Fresh with Blank UE Sheet**, then click **Continue**.
-2. Click **Start Fresh**.
+1. Choose **Start fresh**.
+2. Click **Start fresh**. It clears any funding amounts on the Envelope tab and sets today as your funding date.
 
-Then follow the next steps the wizard shows:
+Then:
 
 1. **Install Tiller Money Feeds** (optional) to bring in your bank transactions automatically. You can also enter or import transactions yourself.
-2. **Create your categories.** These are your envelopes.
+2. **Create your envelopes.** These are the categories you budget for.
 3. **Categorize your transactions.**
-4. **Fund your envelopes.**
+4. **Fund your envelopes** with **Payday → Fund Envelopes**.
 
 ---
 
-## Upgrade from a Previous UE Sheet
+## Upgrade from an Older UE Sheet
 
-Bring your envelopes and history forward from an earlier Ultimate Envelopes sheet. **Your old sheet isn't changed.** The wizard only copies from it.
+Bring your envelopes and history forward from an earlier Ultimate Envelopes sheet into this one. **Your older sheet isn't changed.** The wizard only reads from it.
 
-This happens in two phases.
+Want to keep using your UE 2026 sheet instead of starting a new one? See [Moving from UE 2026](/ue26/move-to-addon/).
+{: .notice}
 
-### Phase 1: Sync Tiller first
+### Step 1: Connect Tiller first
 
-Connect your new sheet to Tiller and fill it before importing. This prevents duplicate transactions.
+Connect this new sheet to Tiller and fill it before importing. This keeps transactions from being duplicated. Skip this step if you don't use Tiller.
 
 1. Install **Tiller Money Feeds** if you haven't already.
-2. Open **Extensions → Tiller Money Feeds** and link your accounts to this new sheet.
-3. Use Tiller's **Fill** option to pull in your latest transactions.
-4. Back in the wizard, click **Phase 1 Complete — Continue to Migration**.
+2. Open **Extensions → Tiller Money Feeds** and link your bank accounts to this spreadsheet.
+3. Use Tiller's **Fill** to pull in your latest transactions.
+4. Back in the wizard, click **Continue →**.
 
-### Phase 2: Import your data
+### Step 2: Import your data
 
-1. Paste the **URL** (or ID) of your previous UE sheet.
-2. Choose which sheets to bring over. All are selected by default:
+1. Click **Choose spreadsheet…** and pick your older UE sheet in Google's file picker. The wizard checks what it has before anything is imported.
+2. Check the list. These are always imported:
    - Categories
    - Transactions
    - Funding Transactions
    - Balance History
    - Accounts
-3. Leave **Archive existing sheets before migrating** checked. It saves hidden backup copies of the new sheet's tabs before they're overwritten.
-4. Click **Migrate Data** and wait for every step to finish.
+
+   If your older sheet has **Merchant Logos**, you can bring that too.
+3. Leave **Back up this sheet's tabs first** ticked. It saves hidden copies of this sheet's tabs before they're replaced.
+4. Click **Import data** and wait for every step to finish.
+
+The file picker gives Ultimate Envelopes access to **only the sheet you pick**, and only to read from it.
+{: .notice--info}
 
 ---
 
-## Migrate from Existing Tiller Foundation Sheet
+## Import from a Tiller Foundation Sheet
 
 Switching from the Tiller Foundation Template? This copies your data into UE. **Your Tiller sheet isn't changed.**
 
-1. Paste the **URL** (or ID) of your Tiller Foundation sheet.
-2. Click **Migrate Data**.
+1. Choose **Import from a Tiller Foundation sheet**.
+2. Click **Choose spreadsheet…** and pick your Tiller Foundation sheet.
+3. Click **Import data**.
 
-The wizard copies these sheets:
+The wizard copies:
 
 - Categories
 - Transactions
@@ -85,36 +92,28 @@ The wizard copies these sheets:
 
 ---
 
-## Set Initial Payday Amount
+## Set Starting Payday Amount
 
-Gives your envelopes a starting balance that matches what's in your bank today. Do it once, after your transactions are categorized and before you fund your envelopes for the first time.
+Puts the money already in your bank account into your envelopes, so your envelope total matches your bank balance. Do it once, after your transactions are categorized and before you fund your envelopes for the first time.
 
-See [Setting Your Starting Balance](/ue26/starting-balance/) for the full walkthrough: what to do first, each step in the wizard, and what it adds to your sheet.
+See [Setting Your Starting Balance](/ue26/starting-balance/) for the full walkthrough.
 
 ---
 
-## Load Sample Data
+## Try It with Sample Data
 
-Explore Ultimate Envelopes with realistic example data before entering your own.
+See how Ultimate Envelopes works before using your own money. The wizard saves hidden copies of your current tabs, then fills them with a few months of sample data: a sample household with accounts, envelopes, two paycheck templates, transactions and funding.
 
-The wizard **archives** your current sheets first, so nothing is lost. Then it replaces these with sample versions:
-
-- Transactions
-- Funding Transactions
-- Categories
-- Balance History
-
-1. Select **Load Sample Data**, then click **Start**.
+1. Choose **Try it with sample data**, then click **Load sample data**.
 2. Wait for each step to finish, then click **Close**.
 
-{% include figure image_path="/assets/images/sheet-startup-wizard-sample-data.jpg" alt="Startup Wizard loading sample data, showing progress through archiving sheets and copying sample transactions" caption="Loading sample data to explore Ultimate Envelopes before entering your own" %}
-
-When you're ready to use your own numbers, run the wizard again and choose **Start Fresh**, **Upgrade**, or **Migrate**.
+When you're ready to use your own numbers, run the wizard again and choose **Start fresh**, **Upgrade** or **Import from Tiller**.
 
 ---
 
 ## Troubleshooting
 
-- **The wizard didn't open.** Make sure you finished the one-time authorization in [Getting Started](/ue26/getting-started/), then refresh the sheet.
-- **A migration stopped partway.** Run the wizard again and choose the same option. If you left "Archive existing sheets" checked, your earlier copies are saved as hidden tabs; show them with **Extensions → Ultimate Envelopes → Admin Tools → Unhide All Sheets**.
+- **The wizard didn't open.** Open **UE Tools → Setup** and click **Open** next to **Setup wizard**. If the menu only shows **Setup & Verify Sheet**, run that first.
+- **An import stopped partway.** Run the wizard again and choose the same option. If you left the backup ticked, your earlier copies are saved as hidden tabs. Show them with **UE Tools → Maintenance → Unhide all tabs**.
+- **My older sheet isn't in the file picker.** The picker shows Google Sheets in your Drive and shared drives. Use the search box, or check that you're signed in to the Google account that owns the sheet.
 - **Still stuck?** Email [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com).

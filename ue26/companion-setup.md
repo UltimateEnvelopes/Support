@@ -47,7 +47,17 @@ Nothing happens when you click **Review Permissions**? Your browser may be block
 If you unticked the Drive box, the app shows a **One more permission** page. Tap **Review permissions**, make sure that box is ticked, then tap **Open Ultimate Envelopes**.
 {: .notice--warning}
 
-## Step 3: Choose Your Sheet Type
+## Step 3: Start Your Free Trial
+
+The first time you sign in, the app checks your Google account:
+
+- **New to Ultimate Envelopes?** Your **30-day free trial** starts. Tap **Continue to the app →**.
+- **Already bought it?** The app recognizes your purchase and goes straight on.
+
+The trial is shared with the [UE Sheet add-on](/ue26/getting-started/#your-free-trial): one trial per person. When it ends, this page asks you to buy. Buy on Gumroad with **the same email as your Google account**, then tap **I've bought it — check again**. See [Pricing](/pricing/).
+{: .notice--info}
+
+## Step 4: Choose Your Sheet Type
 
 Pick the kind of spreadsheet you're connecting:
 
@@ -58,7 +68,7 @@ Pick the kind of spreadsheet you're connecting:
 
 Wrong Google account? Tap **Use a different Google account** at the bottom of the page.
 
-## Step 4: Pick Your Budget Sheet
+## Step 5: Pick Your Budget Sheet
 
 Google's file picker opens.
 

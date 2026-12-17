@@ -24,13 +24,19 @@ No. Tiller is optional.
 
 - A Google account (free)
 - Google Sheets (free, included with Google)
-- Your UE sheet, available on [Gumroad](https://ultimateenvelopes.gumroad.com/l/2026)
+- The [Ultimate Envelopes add-on]({{ site.marketplace_url }}), free for 30 days, then [$19.99 one time](/pricing/)
 
-That's it. No additional installs, no subscriptions.
+That's it. No subscriptions.
 
-### How do I get my copy of the sheet?
+### How do I get the sheet?
 
-After purchasing on Gumroad, you'll receive a link to the Google Sheet template. Open it, then go to **File → Make a copy** to save it to your own Google Drive. The copy is yours permanently.
+Install the add-on, create a blank Google Sheet, and run **Extensions → Ultimate Envelopes → Setup & Verify Sheet**. It builds every tab in your own Google Drive, and the sheet is yours permanently. See [Getting Started](/ue26/getting-started/).
+
+Already have a UE 2026 sheet? See [Moving from UE 2026](/ue26/move-to-addon/).
+
+### What happens when my free trial ends?
+
+Your sheet and your data keep working. The add-on's Payday, Budget and UE Tools windows, and the Companion App, ask you to buy before they open. Buy with the same email as your Google account, and everything unlocks for that account. See [Your Free Trial](/ue26/getting-started/#your-free-trial).
 
 ---
 
@@ -39,6 +45,8 @@ After purchasing on Gumroad, you'll receive a link to the Google Sheet template.
 ### Does my financial data leave Google Sheets?
 
 No. All processing happens inside your browser and within Google's infrastructure. Your transaction amounts, account balances, and budget data are never sent to external servers.
+
+The only thing that leaves Google is your Google account's email address, checked once to confirm your purchase. See the [Privacy Policy](/privacy/#license-check).
 
 ### Can I use the sheet on multiple devices?
 
@@ -82,7 +90,7 @@ On the **Balances** tab, the **Delta** between your **Bank Balance** and **Envel
 
 ### I already have a balance on my card. How do I start?
 
-Use **Extensions → Ultimate Envelopes → Setup Tools → Set Starting Balance**. In **Step 3**, check the credit cards tied to that bank account and it'll account for what you already owe when it sets your starting balance. See [Setting Your Starting Balance](/ue26/starting-balance/).
+Use **Set starting payday amount** (**Extensions → Ultimate Envelopes → UE Tools → Setup**). In **Step 3**, check the credit cards tied to that bank account and it'll account for what you already owe when it sets your starting balance. See [Setting Your Starting Balance](/ue26/starting-balance/).
 
 ---
 
@@ -130,9 +138,9 @@ No. The money you can put into envelopes comes from **income transactions** — 
 ### Why can't I type in the template or monthly budget columns on Categories?
 {: #why-cant-i-type-in-the-template-or-monthly-budget-columns-on-categories}
 
-Once you've migrated to [Budget Tools](/ue26/budget-tools/), those columns are shaded and read-only. They show amounts from the **Budget History** tab, which remembers the month each amount starts. Change them with **Budget Tools → Edit Budgets and Templates** or **Bulk Edit**. In the UE Companion App, use **Budget & Templates** in an envelope's details.
+Once you've migrated to [Budget Tools](/ue26/budget-tools/), those columns are shaded and read-only. They show amounts from the **Budget History** tab, which remembers the month each amount starts. Change them with **Payday → Budgets** and **Payday → Funding Templates**. In the UE Companion App, use **Budget & Templates** in an envelope's details.
 
-If the columns stop filling in, choose **Budget Tools → Refresh Categories Columns**.
+If the columns stop filling in, open **Payday → Budget Settings** and click **Refresh Categories Columns**.
 
 ### Can I have more than four funding templates?
 {: #can-i-have-more-than-four-funding-templates}
@@ -151,11 +159,11 @@ UE is fully compatible with the Tiller Foundation Sheet. All existing Tiller fee
 
 Tiller imports your bank transactions automatically. You then categorize them in the **Transactions** tab by assigning each one to an envelope.
 
-Already using the Tiller Foundation Template? The [Startup Wizard](/ue26/startup-wizard/#migrate-from-existing-tiller-foundation-sheet) can copy your categories, transactions, and balances into UE.
+Already using the Tiller Foundation Template? The [Startup Wizard](/ue26/startup-wizard/#import-from-a-tiller-foundation-sheet) can copy your categories, transactions, and balances into UE.
 
 ### Why isn't UE listed on Tiller's Template section of the add-on?
 
-Tiller does not support the use of Google Apps Script in templates it hosts, so Ultimate Envelopes has to be hosted somewhere else.
+Ultimate Envelopes is its own add-on on the [Google Workspace Marketplace]({{ site.marketplace_url }}), separate from Tiller's templates. Install it, then use it alongside Tiller Money Feeds in the same sheet.
 
 ### Who do I contact for Tiller issues?
 

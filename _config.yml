@@ -31,6 +31,13 @@ footer:
 # SEO
 og_image: /assets/images/og-image.png
 
+# Links used on several pages ({{ site.marketplace_url }}, {{ site.buy_url }}).
+# The Marketplace listing goes live when Google approves it; the URL's number
+# is the add-on's Cloud project (ultimate-envelopes-addon).
+marketplace_url: "https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496"
+buy_url: "https://ultimateenvelopes.gumroad.com/l/2026"
+app_url: "https://www.ultimateenvelopes.com/app"
+
 # Defaults — all pages get single layout + docs sidebar
 defaults:
   - scope:

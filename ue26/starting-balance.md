@@ -35,7 +35,7 @@ After categorizing, some envelopes may show odd or negative balances. That's nor
 
 ## Method 1: Use the Startup Wizard
 
-In the [Startup Wizard](/ue26/startup-wizard/), choose **Set Initial Payday Amount**, or open it on its own from **Extensions → Ultimate Envelopes → Setup Tools → Set Starting Balance**.
+In the [Startup Wizard](/ue26/startup-wizard/), choose **Set starting payday amount**, or open it on its own from **Extensions → Ultimate Envelopes → UE Tools**: go to the **Setup** tab and click **Open** next to **Set starting payday amount**.
 
 1. **Step 1 – Refresh Accounts.** If you still need to update your balances, click **Go to Tiller**.
 2. **Step 2 – Select Funding Account.** Pick the account your paychecks land in, usually checking. You'll see its bank balance, its total envelope balance, and how many transactions are still uncategorized.

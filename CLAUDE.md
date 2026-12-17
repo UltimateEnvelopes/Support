@@ -69,11 +69,14 @@ This site is UE's primary source of end-user support documentation — write for
 | `privacy.md` / `terms.md` | Legal pages (linked in footer, not sidebar) |
 | `ue26/index.md` | UE overview page (`/ue26/`), links to the Sheet and Companion App pages |
 | `ue26/google-sheet.md` | UE Sheet documentation |
-| `ue26/getting-started.md` | One-time Apps Script authorization walkthrough with screenshots (Sheet subpage) |
-| `ue26/startup-wizard.md` | Startup Wizard options (Sheet subpage) |
-| `ue26/starting-balance.md` | Setting the starting balance with the wizard's Set Initial Payday Amount / Set Starting Balance (Sheet subpage). Replaces the old docs' "Setting your correct initial funding balance" |
+| `ue26/getting-started.md` | Installing the Sheet add-on (Marketplace link from `site.marketplace_url`), setting up a blank sheet, the menu, the 30-day trial and buying, what the add-on can access (Sheet subpage) |
+| `ue26/move-to-addon.md` | Moving a UE 2026 sheet to the add-on: keep the sheet (Turn Off Old Sheet Code) or start a new one and Upgrade (Getting Started subpage) |
+| `ue26/startup-wizard.md` | Startup Wizard options; imports use Choose spreadsheet… (Google Picker) (Getting Started subpage) |
+| `ue26/starting-balance.md` | Setting the starting balance with the wizard's Set starting payday amount (Sheet subpage). Replaces the old docs' "Setting your correct initial funding balance" |
 | `ue26/sheet-reference.md` | Connecting Tiller, transaction types, first-time envelope funding, Categories sheet columns, Funding Transactions (Sheet subpage) — rebuilt for 26.x from `old docs/` |
-| `ue26/budget-tools.md` | Budget Tools and the Budget History tab: migration, Edit Budgets and Templates, Bulk Edit, template slots, Rename Template, Budget Settings, Refresh Categories Columns (Sheet subpage). Feature branch `feature/envelope-details` until released |
+| `ue26/payday.md` | The add-on's Payday window: Fill from, Fill remaining, Sweep all, Save as template, funding date, Fund and Undo (Sheet subpage) |
+| `ue26/budget-tools.md` | Budget Tools and the Budget History tab: migration, Payday → Budgets (with Envelope details), Payday → Funding Templates (add, rename, delete), Budget Settings and Refresh Categories Columns (Sheet subpage) |
+| `ue26/ue-tools.md` | The add-on's UE Tools window, one section per tab: Status, Get/Update Templates, Archive or Delete, Theme, Maintenance, Setup (Sheet subpage) |
 | `ue26/companion-app.md` | UE Companion App overview: requirements, a table linking each tab page, screenshot carousel, home-screen install |
 | `ue26/companion-home.md` (the Insights tab; the URL kept its old name) / `companion-envelopes.md` / `companion-balances.md` / `companion-transactions.md` / `companion-payday.md` / `companion-settings.md` | One page per app tab (Companion subpages). Each covers what the tab shows, then that tab's own settings. Per-tab settings (Envelope/Balance Settings) live on that tab's page; app-wide settings and Merchant Logos live on the Settings page |
 | `ue26/companion-setup.md` | Companion App Getting Started: open ultimateenvelopes.com/app, allow access, pick UE/Tiller and the sheet (Companion subpage). The old self-deploy steps were removed in v26.12.0 |
@@ -102,8 +105,11 @@ docs:
       Getting Started → /ue26/getting-started/
         Startup Wizard   → /ue26/startup-wizard/
         Starting Balance → /ue26/starting-balance/
-      Sheet Reference → /ue26/sheet-reference/
+        Moving from UE 2026 → /ue26/move-to-addon/
+      Payday          → /ue26/payday/
       Budget Tools    → /ue26/budget-tools/
+      UE Tools        → /ue26/ue-tools/
+      Sheet Reference → /ue26/sheet-reference/
       FAQ             → /ue26/sheet-faq/
       Changelog       → /ue26/sheet-changelog/
     UE Companion App → /ue26/companion-app/

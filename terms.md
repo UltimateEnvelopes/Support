@@ -8,13 +8,14 @@ toc_label: "Sections"
 ---
 
 
-**Effective Date:** January 1, 2026
+**Effective Date:** January 1, 2026<br>
+**Last Updated:** December 17, 2026
 
-Please read these Terms of Service ("Terms") carefully before using the Ultimate Envelopes Google Sheet template and its accompanying Apps Script code ("the Sheet," "the Service").
+Please read these Terms of Service ("Terms") carefully before using Ultimate Envelopes: the Ultimate Envelopes add-on for Google Sheets, the spreadsheet it builds, the UE Companion App, and, for UE 2026 customers, the Google Sheet template and its accompanying Apps Script code (together, "the Sheet," "the Service").
 
 ## 1. Acceptance of Terms
 
-By copying, accessing, or using Ultimate Envelopes, you agree to be bound by these Terms of Service. If you do not agree to these Terms, do not use the Sheet.
+By installing, copying, accessing, or using Ultimate Envelopes, you agree to be bound by these Terms of Service. If you do not agree to these Terms, do not use the Sheet.
 
 ## 2. Description of Service
 
@@ -22,18 +23,19 @@ Ultimate Envelopes is a comprehensive envelope budgeting system built on Google 
 
 - Provides envelope budgeting functionality within Google Sheets
 - Integrates with Tiller Money for automated transaction data
-- Operates entirely within Google Sheets
+- Operates within Google Sheets, through the Ultimate Envelopes add-on and the UE Companion App
 - Processes your financial data to help you manage budgets using the envelope method
-- Does not store your data on external servers beyond Google's infrastructure
+- Does not store your budget or financial data on external servers beyond Google's infrastructure
+- Checks your purchase by looking up your Google account's email address in our sales records (see the [Privacy Policy](/privacy/#license-check))
 
-**Note:** Tiller Money is a separate third-party service. You must have an active Tiller subscription to use Ultimate Envelopes' full functionality. Ultimate Envelopes is not affiliated with, endorsed by, or officially connected to Tiller Money.
+**Note:** Tiller Money is a separate third-party service. A Tiller subscription is optional: it's needed only to import bank transactions automatically. Ultimate Envelopes is not affiliated with, endorsed by, or officially connected to Tiller Money.
 
 ## 3. User Accounts and Access
 
 ### Account Requirements
 
 - You must have a valid Google account to use the Sheet
-- You must have an active Tiller Money subscription for data aggregation features
+- You need an active Tiller Money subscription only if you use its data aggregation features
 - You must be at least 13 years of age to use the Service
 - You are responsible for maintaining the security of your Google account and Tiller account
 
@@ -47,17 +49,26 @@ You may use Ultimate Envelopes for:
 
 ## 4. Permissions and Data Access
 
-By copying the Sheet and authorizing its script, you grant Ultimate Envelopes permission to:
+By installing the add-on (or, for UE 2026 sheets, copying the Sheet and authorizing its script), you grant Ultimate Envelopes permission to:
 
 - Access the current Google Sheet you are working in
 - Read and modify spreadsheet data to provide budgeting functionality
 - Access financial transaction data provided by Tiller in your spreadsheet
-- Display custom menus and sidebars within Google Sheets
+- Open other files only when you choose them yourself in Google's file picker
+- Display custom menus, dialogs and sidebars within Google Sheets
 - Perform calculations and updates to your envelope budget categories
+- See your Google account's email address, to check your purchase
 
-These permissions are required for the Sheet's script to function. You may revoke these permissions at any time through your Google Account settings.
+These permissions are required for the Service to function. You may revoke these permissions at any time through your Google Account settings.
 
-**Financial Data:** While the Sheet's script accesses financial data in your spreadsheet, it does not transmit this data to external servers. All processing happens within Google Sheets.
+**Financial Data:** While the Service accesses financial data in your spreadsheet, it does not transmit this data to external servers. All processing happens within Google Sheets.
+
+### Free Trial and Purchase
+
+- Each person gets one 30-day free trial, shared by the add-on and the UE Companion App.
+- After the trial, continued use of the add-on's tools and the UE Companion App requires a one-time purchase, as described on the [Pricing](/pricing/) page.
+- A purchase is linked to the email address used to buy it. Use the same email address as your Google account, or contact us to link a different one.
+- When the trial ends without a purchase, your spreadsheet and its data remain yours and keep working; only the add-on's tools and the UE Companion App stop until you buy.
 
 ## 5. User Responsibilities
 
@@ -129,7 +140,9 @@ Ultimate Envelopes, including all code, design, graphics, and documentation, is 
 
 ### License
 
-Your copy of the Sheet includes the Apps Script source code that powers it. Subject to these Terms:
+**The add-on and the UE Companion App** are licensed to you for your own use under these Terms. You may not copy, decompile, redistribute, or resell them.
+
+**UE 2026 sheets:** your copy of the Sheet includes the Apps Script source code that powers it. Subject to these Terms:
 
 - You **may** freely use and modify that code within your own copy of the Sheet, for your own personal, household, or business budgeting — however you like.
 - You **may not** distribute the code, modified or unmodified, to anyone else. This includes sharing copies of the Sheet or its script, publishing it, reselling it, or otherwise making it available for others to obtain outside of purchasing it directly from Ultimate Envelopes.
@@ -208,11 +221,12 @@ You agree to indemnify, defend, and hold harmless Ultimate Envelopes and its dev
 
 ### By You
 
-You may stop using the Sheet at any time by:
-- Revoking the script's permissions through your Google Account settings
-- Deleting your copy of the spreadsheet
+You may stop using the Service at any time by:
+- Uninstalling the add-on (in Google Sheets, **Extensions → Add-ons → Manage add-ons**)
+- Revoking its permissions through your Google Account settings
+- Deleting your spreadsheet
 
-Revoking permissions stops the script from running, but your spreadsheet and data remain intact unless you delete the file yourself.
+Uninstalling the add-on or revoking permissions stops it from running, but your spreadsheet and data remain intact unless you delete the file yourself.
 
 ### By Us
 

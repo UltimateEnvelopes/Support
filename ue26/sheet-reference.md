@@ -20,7 +20,7 @@ Tiller Money Feeds pulls your bank transactions and balances into the Sheet ever
 
 ### 1. Install the Tiller Money Feeds add-on
 
-In your Sheet, go to **Extensions → Ultimate Envelopes → Setup Tools → Install Tiller Money Feeds**, then click **Install Add-on Directly**.
+In your Sheet, open **Extensions → Ultimate Envelopes → UE Tools**, go to the **Setup** tab, and click **Open** next to **Install Tiller Money Feeds**. You can also install it from [Tiller's page on the Google Workspace Marketplace](https://workspace.google.com/marketplace/app/tiller_money_feeds/417666986289).
 
 Tiller has a free 30-day trial. After that it's a paid Tiller subscription, billed by Tiller — not by Ultimate Envelopes.
 
@@ -162,7 +162,7 @@ Preset amounts for funding many envelopes at once from the Payday tab. Name them
 
 How much you plan to **put into** each envelope that month — not how much you plan to spend.
 
-Using [Budget Tools](/ue26/budget-tools/)? Then the funding template and monthly budget columns are shaded and read-only. They fill in from the **Budget History** tab, so you can change amounts from a given month and keep earlier months as they were. Edit them with **Budget Tools → Edit Budgets and Templates** or **Bulk Edit**. To choose which four templates appear, use the dropdowns in the template column headers.
+Using [Budget Tools](/ue26/budget-tools/)? Then the funding template and monthly budget columns are shaded and read-only. They fill in from the **Budget History** tab, so you can change amounts from a given month and keep earlier months as they were. Edit them with **Payday → Budgets** and **Payday → Funding Templates**. To choose which four templates appear, use the dropdowns in the template column headers.
 {: .notice--info}
 
 ---
@@ -184,5 +184,5 @@ Editing or deleting rows here changes your envelope balances. Use the Payday tab
 
 **Envelope Calculations**, **Account Calculations**, and **Sheet References** hold the formulas that power everything else. They're usually hidden.
 
-Don't edit these sheets. If something looks off, try **Extensions → Ultimate Envelopes → Admin Tools → Refresh Formulas** first, then [email support](mailto:support@ultimateenvelopes.com).
+Don't edit these sheets. If something looks off, try **Extensions → Ultimate Envelopes → UE Tools → Maintenance → Refresh formulas** first, then [email support](mailto:support@ultimateenvelopes.com).
 {: .notice--danger}

@@ -17,6 +17,10 @@ Questions about the UE Companion App. For the Google Sheet, see the [UE Sheet FA
 
 Open **[ultimateenvelopes.com/app](https://www.ultimateenvelopes.com/app)**. There's nothing to copy or deploy: sign in with Google and pick your budget sheet. The [Getting Started guide](/ue26/companion-setup/) walks through it.
 
+### How much does it cost?
+
+Every Google account gets a **30-day free trial**, shared with the UE Sheet add-on. After that it's **$19.99 one time** for both the Companion App and the add-on. Buy with the same email as your Google account and the app recognizes it. See [Pricing](/pricing/).
+
 ### Do I need the UE Sheet to use the app?
 
 No. The first time you open the app, you choose which kind of spreadsheet you're connecting to:
@@ -36,7 +40,7 @@ Everyone uses the same link. Each person signs in with their own Google account 
 
 ### Does my data leave Google?
 
-No. The app reads and writes your Google Sheet directly, and your amounts and balances stay in your Google account. To show merchant logos, the app asks Google's icon service for the merchant's website icon. Only the merchant's web address is sent, never your transactions.
+No. The app reads and writes your Google Sheet directly, and your amounts and balances stay in your Google account. Your email address is checked once to confirm your purchase (see the [Privacy Policy](/privacy/#license-check)). To show merchant logos, the app asks Google's icon service for the merchant's website icon. Only the merchant's web address is sent, never your transactions.
 
 ---
 
