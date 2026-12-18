@@ -19,7 +19,7 @@ The list starts with your newest transactions. Each day has a heading with its d
 Each transaction shows:
 
 - The merchant's logo and description
-- The amount. Money coming in has a green **Deposit** or **Credit** strip
+- The amount. Money coming in has a green strip: **Income** for money into an Income envelope (such as a paycheck), **Deposit** for anything else (refunds, credits, or money not categorized yet)
 - Its envelope, shown as a pill (tap it to change the envelope)
 - The account it came from
 

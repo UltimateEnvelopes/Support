@@ -83,9 +83,19 @@ A charge that was matched to the wrong item can be taken out of it, and **Put ba
 ## Recurring Tags
 {: #recurring-tags}
 
-Each confirmed item's transactions are tagged **Recurring**, plus its type (for example **Subscription**) and how often it comes (**Weekly** to **Annual**). New charges are tagged when your transactions load, so you can search or filter by these tags anywhere in the app or in your sheet.
+Each confirmed item's transactions are tagged **Recurring**, plus its type (for example **Subscription**) and how often it comes (**Weekly** to **Annual**), so you can search or filter by these tags anywhere in the app or in your sheet.
 
-Charges you tagged **Recurring** yourself, without confirming them here, show in Suggestions as **Tagged by you**. Tap **Recurring** to make them a rule, or **Remove tag** to take the Recurring, type and frequency tags off together.
+**New charges are tagged automatically** when your transactions load, but only for items you've confirmed as **Recurring**, and only charges from that item's own merchant. Suggestions and ignored items are never tagged.
+
+If a bill shows up under a new name on your statement, the app still counts it so the item isn't shown as late, but it doesn't tag it. Tag it yourself, or use **Make recurring** on the transaction.
+
+### Tagged, No Rule
+{: #tagged-no-rule}
+
+Charges with a **Recurring** tag that no confirmed item covers show in Suggestions as **Tagged, no rule**. That happens when the tag was added by hand or in your sheet, or when a charge no longer matches its item (for example, you moved it to a different envelope).
+
+- Tap **Recurring** to make them an item.
+- Tap **Remove tag** to take the Recurring, type and frequency tags off them together.
 
 ---
 

@@ -52,7 +52,7 @@ docs:
                 url: /ue26/companion-recurring/
           - title: 'Payday <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-payday/
-          - title: 'Settings'
+          - title: 'Settings <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>'
             url: /ue26/companion-settings/
           - title: 'FAQ'
             url: /ue26/companion-faq/

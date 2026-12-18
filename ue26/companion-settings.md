@@ -34,7 +34,7 @@ Below them:
 |---|---|
 | **Starting Tab** | The tab the app opens to: **Insights**, **Envelopes**, **Balances**, **Transactions**, or **Payday**. |
 | **Transaction Record Limit** | How many recent transactions the app loads: **1000**, **2500**, or **5000**. Higher shows more history but loads more slowly. |
-| **Merchant Logos** | Tap **Update Logos** to add logos for merchants that don't have one yet. See [Merchant Logos](#merchant-logos) below. |
+| **Merchant Logos** | Tap **Update Logos** to add logos for merchants that don't have one yet, and to see, edit or delete the rules you've made. See [Merchant Logos](#merchant-logos) below. |
 | **Sheet Connection** | Shows which sheet the app is connected to, the Google account you're signed in with, and your **License**: your trial days left, or that you've bought it. Tap **Change Connected Sheet** to switch to a different one, or **Buy or check purchase** during your trial. |
 | **Cache last updated** | At the bottom left: when the app last read your sheet fresh. See [How the App Loads Your Data](#how-the-app-loads-your-data). |
 
@@ -74,24 +74,62 @@ The saved copy is kept in your browser on each device. Private windows, and brow
 
 ---
 
-## Merchant Logos
+## Merchant Logos <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
+{: #merchant-logos}
 
-The app shows a logo next to transactions from merchants it recognizes. Teach it the ones it's missing by matching each merchant to its website.
+The app shows a logo next to transactions from merchants it recognizes. Teach it the ones it's missing by matching each merchant to its website, and manage the matches (rules) you've already made.
 
-1. On the **Settings** tab, tap **Update Logos**.
-2. The **Merchant Mappings** panel lists your most frequent merchants that don't have a logo yet (up to 20, each with at least 2 transactions).
-3. For each merchant, either:
-   - **Type its website** (for example, `cinemark.com`). The logo appears next to the name so you can check it's right.
-   - Tap **Ignore** for merchants that don't need a logo. They won't be suggested again.
-4. Tap **Save Selected**.
+On the **Settings** tab, tap **Update Logos** to open **Merchant Mappings**. It has two tabs: **New Merchants** and **Your Rules**.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-merchant-mappings.jpg" alt="Merchant Mappings panel listing merchants with website fields and Ignore buttons, plus Save Selected and Clear" caption="Type a website to add a logo, or tap Ignore" %}
+### New Merchants
+{: #new-merchants}
 
-**Don't see a merchant in the list?** Use **Add Manual Entry** at the top of the panel. Enter a word from the transaction description (for example, `starbucks`) and the website (`starbucks.com`), then tap **Add**.
+Your most frequent merchants that don't have a logo yet (up to 20, each with at least 2 transactions).
 
-- **Clear** empties the websites you've typed but haven't saved. Ignored merchants stay ignored.
-- Keywords need at least 3 characters, so they don't match too many transactions.
-- If you see **No new merchants to add!**, every frequent merchant already has a logo or has been ignored.
+1. For each merchant, either:
+   - **Type its website** (for example, `thefreshmarket.com`). Its logo appears next to the name so you can check it's right.
+   - Tap the crossed-out eye (<i class="fas fa-eye-slash" aria-hidden="true"></i>) for merchants that don't need a logo. They won't be suggested again. Tap it again to undo.
+2. Tap **Save Selected** at the bottom. **Clear** empties what you've typed and undoes any hides you haven't saved.
 
-Your mappings are saved in a **MerchantMappings** tab in your budget sheet (columns: Keyword, Domain, Date Added). You can edit or delete rows there directly. To match several spellings to one logo, put them in one cell separated by commas.
+Tap **N transactions** under a merchant to see its transactions before you decide.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-merchant-mappings.jpg" alt="Merchant Mappings on the New Merchants tab: fresh market with thefreshmarket.com typed and its logo showing, acme corp payroll hidden, and Save Selected and Clear at the bottom" caption="Type a website to add a logo, or hide it" %}
+
+When every frequent merchant has a logo or has been hidden, New Merchants says you're all caught up, and the window opens on **Your Rules**.
+
+### Add a Rule Yourself
+{: #add-a-rule}
+
+Don't see a merchant? Use the bar at the top of either tab: type a **keyword** from the transaction description (for example, `starbucks`) and the **website** (`starbucks.com`), then tap **+**. It's saved straight away.
+
+- As you type the keyword, **Matches N transactions** shows how many transactions it would cover. Tap it to see them.
+- Type `ignore` as the website to show no logo for that merchant.
+- Keywords need at least 3 characters.
+
+### Your Rules
+{: #your-rules}
+
+Every rule you've saved, A to Z, each with its logo, website and how many of your transactions it matches.
+
+- **See the matches:** tap **N transactions** to list them under the rule (newest first).
+- **Edit:** tap the pencil to change the keywords or website, then the check mark to save.
+- **Delete:** tap the trash can, then confirm.
+- **Search** for a rule, **filter** to **All**, **With logo** or **Ignored** (rules that hide a logo), and **sort** by **A–Z**, **Newest** or **Most used** (most matching transactions first). On a phone, tap the search, filter and sort icons above the list to open them.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-merchant-rules.jpg" alt="Your Rules tab listing rules with logos and transaction counts; the heb, h-e-b rule is open showing its three transactions" caption="Your Rules, with one rule's transactions open" %}
+
+### How Keywords Match
+{: #how-keywords-match}
+
+A rule matches a transaction when one of its keywords appears in the description **as whole words**. Capital letters and punctuation don't matter.
+
+| Keyword | Matches | Doesn't match |
+|---|---|---|
+| `heb` | HEB #123, H-E-B #456 | HEBREW BOOKS, THEBURGER |
+| `att` | AT&T BILL PAYMENT | SEATTLE, MATT'S BARBER |
+| `target` | TARGET00012345, TARGET.COM | TARGETED ADS |
+
+Store numbers stuck to a name still match. You don't need wildcards: `*heb*` works the same as `heb`. To match several spellings with one rule, separate them with commas, for example `heb, h-e-b`. When more than one rule matches, the longest keyword wins.
+
+Your rules are saved in a **MerchantMappings** tab in your budget sheet (columns: Keyword, Domain, Date Added). You can also edit or delete rows there directly.
 {: .notice--info}
