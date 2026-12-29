@@ -7,6 +7,9 @@ toc: true
 toc_label: "On This Page"
 ---
 
+**Installed Ultimate Envelopes from the Google Workspace™ Marketplace?** Start with [Using the Marketplace Version](/ue26/getting-started/#marketplace-version).
+{: .notice--info}
+
 UE is the current release of Ultimate Envelopes. It consists of two components that work together:
 
 ---
