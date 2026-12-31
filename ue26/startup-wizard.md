@@ -113,7 +113,7 @@ When you're ready to use your own numbers, run the wizard again and choose **Sta
 
 ## Troubleshooting
 
-- **The wizard didn't open.** Open **UE Tools → Setup** and click **Open** next to **Setup wizard**. If the menu only shows **Setup & Verify Sheet**, run that first.
+- **The wizard didn't open.** Open **UE Tools → Setup** and click **Open** next to **Setup wizard**. If the menu only shows **Setup UE Sheet**, run that first.
 - **An import stopped partway.** Run the wizard again and choose the same option. If you left the backup ticked, your earlier copies are saved as hidden tabs. Show them with **UE Tools → Maintenance → Unhide all tabs**.
 - **My older sheet isn't in the file picker.** The picker shows Google Sheets in your Drive and shared drives. Use the search box, or check that you're signed in to the Google account that owns the sheet.
 - **Still stuck?** Email [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com).

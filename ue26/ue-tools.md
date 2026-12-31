@@ -106,5 +106,5 @@ Set up the sheet or bring in data. Each one opens in its own window.
 
 - **Setup wizard**: start fresh, upgrade from an older UE sheet, import from Tiller Foundation, or try it with sample data. See [Startup Wizard](/ue26/startup-wizard/).
 - **Set starting payday amount**: add what's already in your bank accounts to your envelopes. See [Starting Balance](/ue26/starting-balance/).
-- **Setup & verify sheet**: checks the required tabs, formulas, dropdowns and cell references, and fixes anything that's missing.
+- **Setup UE Sheet**: checks the required tabs, formulas, dropdowns and cell references, and fixes anything that's missing.
 - **Install Tiller Money Feeds**: Tiller brings your bank transactions and balances into the sheet automatically.

@@ -24,9 +24,9 @@ There are two ways to move. Both keep all of your envelopes, budgets and history
 
 1. [Install the add-on](/ue26/getting-started/#step-1-install-the-add-on).
 2. Open your older UE sheet and refresh the page.
-3. Open **Extensions → Ultimate Envelopes**.
-4. If you see **⚠️ Turn Off Old Sheet Code**, follow [the steps below](#turn-off-the-old-sheet-code). If you don't, your sheet hands over to the add-on by itself. Go to the next step.
-5. Run **Extensions → Ultimate Envelopes → Setup & Verify Sheet**. It checks your tabs and adds anything that's missing.
+3. Run **Extensions → Ultimate Envelopes → Setup UE Sheet**. It checks your tabs and adds anything that's missing.
+4. Open **Extensions → Ultimate Envelopes** again. It now shows the full menu.
+5. If you see **⚠️ Turn Off Old Sheet Code**, follow [the steps below](#turn-off-the-old-sheet-code). If you don't, go to the next step.
 6. Open **UE Tools → Update Templates** to bring your tabs up to the latest version. See [UE Tools](/ue26/ue-tools/#update-templates).
 
 Don't use the old **Ultimate Envelopes** menu from your sheet's script any more. Everything is now under **Extensions → Ultimate Envelopes**.

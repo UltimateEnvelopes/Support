@@ -154,7 +154,7 @@ How to use the Payday tab to allocate your income to envelopes each pay period.
 ## Install & Set Up
 
 1. [Install the Ultimate Envelopes add-on]({{ site.marketplace_url }}) from the Google Workspace Marketplace.
-2. Create a blank Google Sheet and run **Extensions → Ultimate Envelopes → Setup & Verify Sheet**.
+2. Create a blank Google Sheet and run **Extensions → Ultimate Envelopes → Setup UE Sheet**.
 3. Follow the [Startup Wizard](/ue26/startup-wizard/) to start fresh, bring in your data, or try sample data.
 4. When your trial ends, [buy Ultimate Envelopes]({{ site.buy_url }}) with the same email as your Google account.
 

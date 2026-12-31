@@ -181,7 +181,7 @@ Ultimate Envelopes is free to try for 30 days, then a one-time purchase through 
 - These records are used only to run the trial and confirm purchases. They are not used for marketing and are never sold or shared.
 
 **When it happens**
-- The first time you use a tool in the app, when you run Setup & Verify Sheet, or when you choose to check your purchase.
+- The first time you use a tool in the app, when you run Setup UE Sheet, or when you choose to check your purchase.
 - Once a purchase is confirmed, the app doesn't check again.
 
 **Gumroad** is a separate service that processes your payment and keeps its own record of your purchase. Please see [Gumroad's Privacy Policy](https://gumroad.com/privacy) for how it handles your information.

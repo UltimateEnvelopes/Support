@@ -6,7 +6,7 @@ Ultimate Envelopes is now a **Google Sheets add-on**, on the [Google Workspace M
 
 ### New
 - **One menu:** everything is under **Extensions → Ultimate Envelopes**
-- **Setup & Verify Sheet** builds every tab in a blank Google Sheet, or checks an older sheet and adds what's missing
+- **Setup UE Sheet** builds every tab in a blank Google Sheet, or checks an older sheet and adds what's missing
 - **Payday window:** fund every envelope from one place. Fill from a template, **Fill remaining**, **Sweep all**, save the amounts as a new template, and **Undo** the last funding
 - **Budgets and Funding Templates** are tabs in the same window. Add, rename and delete templates there
 - **UE Tools:** templates, theme, maintenance and setup in one window
