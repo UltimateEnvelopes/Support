@@ -20,7 +20,7 @@ Tiller Money Feeds pulls your bank transactions and balances into the Sheet ever
 
 ### 1. Install the Tiller Money Feeds add-on
 
-In your Sheet, go to **Extensions → Ultimate Envelopes → Setup Tools → Install Tiller Money Feeds**, then click **Install Add-on Directly**.
+In your Sheet, open **Extensions → Ultimate Envelopes → UE Tools**, go to the **Setup** tab, and click **Open** next to **Install Tiller Money Feeds**. You can also install it from [Tiller's page on the Google Workspace Marketplace](https://workspace.google.com/marketplace/app/tiller_money_feeds/417666986289).
 
 Tiller has a free 30-day trial. After that it's a paid Tiller subscription, billed by Tiller — not by Ultimate Envelopes.
 
@@ -135,7 +135,7 @@ Lets this envelope be **swept** — its leftover balance is cleared out so you c
 Sweeping only changes balances in the Sheet. It doesn't move any real money between bank accounts.
 {: .notice--info}
 
-### Emoji <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+### Emoji
 {: #emoji}
 
 An emoji for the envelope, like 🛒 for Groceries. The [UE Companion App](/ue26/companion-envelopes/) shows it in place of the envelope icon.
@@ -150,19 +150,19 @@ To see your progress, expand the Envelopes section and set **Select View** to **
 
 {% include figure image_path="/assets/images/reference-savings-target.jpg" alt="Envelopes tab expanded with Select View set to Saving, showing Savings Target, Time to Target, % of Target, and Remaining to Target for each envelope" caption="Select View → Saving shows progress toward each target" %}
 
-### Funding Templates (4 columns) <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+### Funding Templates (4 columns)
 {: #funding-templates-4-columns}
 
 Preset amounts for funding many envelopes at once from the Payday tab. Name them whatever fits how you're paid — *Paycheck 1*, *Paycheck 2*, *Monthly*, and so on.
 
 {% include figure image_path="/assets/images/reference-funding-templates.jpg" alt="Categories sheet funding template columns with example amounts" caption="Funding template columns" %}
 
-### Monthly Budget Columns <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+### Monthly Budget Columns
 {: #monthly-budget-columns}
 
 How much you plan to **put into** each envelope that month — not how much you plan to spend.
 
-Using [Budget Tools](/ue26/budget-tools/)? Then the funding template and monthly budget columns are shaded and read-only. They fill in from the **Budget History** tab, so you can change amounts from a given month and keep earlier months as they were. Edit them with **Budget Tools → Edit Budgets and Templates** or **Bulk Edit**. To choose which four templates appear, use the dropdowns in the template column headers.
+Using [Budget Tools](/ue26/budget-tools/)? Then the funding template and monthly budget columns are shaded and read-only. They fill in from the **Budget History** tab, so you can change amounts from a given month and keep earlier months as they were. Edit them with **Payday → Budgets** and **Payday → Funding Templates**. To choose which four templates appear, use the dropdowns in the template column headers.
 {: .notice--info}
 
 ---
@@ -184,5 +184,5 @@ Editing or deleting rows here changes your envelope balances. Use the Payday tab
 
 **Envelope Calculations**, **Account Calculations**, and **Sheet References** hold the formulas that power everything else. They're usually hidden.
 
-Don't edit these sheets. If something looks off, try **Extensions → Ultimate Envelopes → Admin Tools → Refresh Formulas** first, then [email support](mailto:support@ultimateenvelopes.com).
+Don't edit these sheets. If something looks off, try **Extensions → Ultimate Envelopes → UE Tools → Maintenance → Refresh formulas** first, then [email support](mailto:support@ultimateenvelopes.com).
 {: .notice--danger}

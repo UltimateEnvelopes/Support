@@ -1,6 +1,6 @@
 ---
 layout: single
-title: 'Insights Tab <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>'
+title: 'Insights Tab'
 description: "Your budget at a glance: what each Insights card shows, and how to arrange the dashboard."
 permalink: /ue26/companion-home/
 toc: true
@@ -10,8 +10,8 @@ toc_label: "On This Page"
 Get a quick pulse on your budget the moment you open the app. The **Insights** tab is a dashboard of cards: net worth, account balances, overspent envelopes, this month's spending, funding progress, recent transactions, and more. Each card links straight to the details behind it.
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-1.jpg" alt="Insights Dashboard showing account balances and envelope health" caption="The Insights Dashboard: your budget at a glance" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-2.jpg" alt="Insights Dashboard showing favorite envelopes and recent transaction activity" caption="Favorite envelopes and recent activity" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-1.jpg" alt="Insights Dashboard with Uncategorized Transactions, This Month's Spending, Account Balances listing three accounts, Recent Transactions and Funding Progress" caption="The Insights Dashboard: your budget at a glance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard-2.jpg" alt="Insights Dashboard further down: Envelope Health with no overspent envelopes, and Upcoming Recurring listing the next charges with filters and a Review link for new suggestions" caption="Envelope Health and Upcoming Recurring" %}
 </div>
 
 ---
@@ -25,7 +25,7 @@ Get a quick pulse on your budget the moment you open the app. The **Insights** t
 
 ---
 
-## The Cards <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## The Cards <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #the-cards}
 
 Tap a card below to see what it shows and what you can do with it.
@@ -36,6 +36,7 @@ Tap a card below to see what it shows and what you can do with it.
 Your assets minus your liabilities.
 
 - A trend line shows your net worth month by month. Move along it (or touch it on a phone) to see each month's value; tap a month to show its **Total**, **Assets**, and **Liabilities** below the chart.
+- Tap **Total**, **Assets** or **Liabilities** to chart just that one.
 - **View full breakdown** opens the net worth section on the [Balances tab](/ue26/companion-balances/).
 
 </details>
@@ -104,6 +105,17 @@ Your five biggest envelopes for the period, with a bar for each.
 </details>
 
 <details class="doc-expand" markdown="1">
+<summary>Upcoming Recurring <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span></summary>
+
+What your [recurring transactions](/ue26/companion-recurring/) have due in the next 30 days.
+
+- Each item shows when it's due and its expected amount. Late ones are flagged.
+- Filter by **Expense**, **Income** or **Transfer**, and by type, tag or frequency.
+- A link at the bottom shows how many new suggestions are waiting. Tap it to review them.
+
+</details>
+
+<details class="doc-expand" markdown="1">
 <summary>Uncategorized Transactions</summary>
 
 The total and number of transactions that still need an envelope.
@@ -126,25 +138,34 @@ Your favorite envelopes and their balances, with a bar for each.
 Your choices on these cards (pills, periods, and accounts) are remembered by the browser you set them in.
 {: .notice}
 
-**Using a Tiller Foundation sheet?** Insights works the same way, in Tiller's terms: **Envelope Health** is **Category Health**, **Top Envelopes** is **Top Categories**, and overspent means a category's Current Amount is below $0.00. **Funding Progress** and **Favorite Envelopes** don't appear, since Tiller sheets have no funding or favorites.
+**Using a Tiller Foundation sheet?** Insights works the same way, in Tiller's terms: **Envelope Health** is **Category Health**, **Top Envelopes** is **Top Categories**, and overspent means a category's Current Amount is below $0.00. **Funding Progress** and **Favorite Envelopes** don't appear, since Tiller sheets have no funding or favorites. See [Insights (Tiller)](/ue26/tiller/insights/).
 {: .notice--info}
 
 ---
 
-## Arrange the Dashboard <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New</span>
+## Arrange the Dashboard <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #customize-the-dashboard}
 
 Put the cards you use most at the top, make them the size you want, and hide the rest.
 
-1. Tap **Edit layout** below the cards, at the bottom right. Each card shows a drag handle, an **S | M | L** size switch, and an eye.
-2. **Move a card:** drag it to a new spot. On a phone, press and hold a moment before dragging, so scrolling doesn't move cards by accident.
-3. **Change its size:** tap **S** (Small), **M** (Medium), or **L** (Large). Small cards show just the headline.
-4. **Hide it:** tap the eye. Hidden cards stay faded while you edit, so you can bring them back; once you're done they're gone from the dashboard.
-5. Tap **Done**.
+Tap **Rearrange** at the bottom left, below the cards. What you see depends on your screen:
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-edit-layout.jpg" alt="Insights tab in Edit layout: each card has a drag handle, an S M L size switch and an eye button; List view and Done are at the bottom right" caption="Edit layout: drag cards, pick a size, or hide them" %}
+**On a phone**, each card shrinks to a bar with a grip, an **S | M | L** size switch, and an eye.
 
-**Prefer a list?** While editing, tap **List view** next to Done to reorder, resize, and hide the cards from a list instead.
+1. **Move a card:** drag its grip up or down.
+2. **Change its size:** tap **S** (Small), **M** (Medium), or **L** (Large). Small cards show just the headline.
+3. **Hide it:** tap the eye. Hidden cards move below a line, under **Other widgets**, dimmed, so you can bring them back.
+
+**On a larger screen**, you arrange the dashboard itself, exactly as it will look.
+
+1. **Move a card:** drag it to a new spot. It stays where you put it.
+2. **Change its size:** drag its corner.
+3. **Hide it:** tap the eye. Hidden cards wait below the dashboard, under **Hidden widgets**, so you can bring them back.
+4. Choose **Fill gaps** to let the cards close up empty spaces, or **Keep exact order**.
+
+Tap **Done** when you're finished.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-edit-layout.jpg" alt="Insights tab while rearranging: each card has a grip, an S M L size switch and an eye button" caption="Rearranging the dashboard" %}
 
 Your layout is saved with your app, so it's the same on every device.
 

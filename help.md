@@ -4,6 +4,10 @@ title: "Documentation"
 description: "Every Ultimate Envelopes page in one list, grouped by product."
 permalink: /help/
 toc: false
+header:
+  overlay_image: /assets/images/companion-envelope-balances-desktop.jpg
+  overlay_filter: 0.55
+excerpt: "Every Ultimate Envelopes page, grouped by product."
 ---
 
 Find instructions for each part of Ultimate Envelopes. Questions? Email [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com).
@@ -32,7 +36,7 @@ Find instructions for each part of Ultimate Envelopes. Questions? Email [support
 ## More Help
 
 <ul class="help-list">
-{% assign more = "/videos/,/faq/,/pricing/" | split: "," %}{% for u in more %}{% assign p = site.pages | where: "url", u | first %}
+{% assign more = "/videos/,/faq/,/pricing/,/archive/ue2026/" | split: "," %}{% for u in more %}{% assign p = site.pages | where: "url", u | first %}
   <li><a href="{{ u }}">{{ p.title }}</a><span class="help-list__desc">{{ p.description }}</span></li>{% endfor %}
 </ul>
 

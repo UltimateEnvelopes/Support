@@ -3,13 +3,13 @@ layout: splash
 title: "Ultimate Envelopes"
 permalink: /
 header:
-  overlay_color: "#1a4731"
+  overlay_color: "#1F5E67"
   side_carousel:
-    - image: "/assets/images/sheet-envelopes-overview.jpg"
+    - image: "/assets/images/sheet-27-overview.jpg"
       alt: "Ultimate Envelopes Google Sheet showing envelope groups and balances"
-    - image: "/assets/images/sheet-balances-tab.jpg"
+    - image: "/assets/images/sheet-27-balances.jpg"
       alt: "Balances tab showing net worth and accounts grouped by type"
-    - image: "/assets/images/sheet-payday-tab.jpg"
+    - image: "/assets/images/sheet-27-payday.jpg"
       alt: "Payday tab showing funding templates and envelope fund amounts"
     - image: "/assets/images/companion-insights-dashboard.jpg"
       alt: "Companion App Insights Dashboard"
@@ -18,14 +18,14 @@ header:
   actions:
     - label: "Try It Free for 30 Days"
       url: "https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496"
-    - label: "Get UE — $19.99"
+    - label: "Get Ultimate Envelopes — Only $19.99"
       url: "https://ultimateenvelopes.gumroad.com/l/2026"
 excerpt: >
-  Envelope budgeting built entirely in Google Sheets.
-  Your data stays in your spreadsheet — no external servers, no lock-in.
+  Envelope budgeting built entirely in Google Sheets, with a Google Sheets add-on
+  and a Companion App for your phone. Your data stays in your spreadsheet.
 feature_row:
   - title: "Ultimate Envelopes Sheet"
-    excerpt: "Envelopes, transactions, account balances, and a Payday funding workflow — all in a Google spreadsheet you own forever."
+    excerpt: "A Google Sheets add-on: envelopes, transactions, account balances, and a Payday funding workflow, all in a spreadsheet you own forever."
     url: "/ue26/google-sheet/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
@@ -42,18 +42,19 @@ feature_row:
 feature_row_tiller:
   - title: "Works With or Without Tiller"
     excerpt: >
-      Choose the **standard version** and enter transactions manually,
-      or use the **Tiller version** to have your bank transactions imported automatically.
-      Both versions are included with every purchase.
+      Enter transactions yourself, or connect **Tiller** to have your bank transactions
+      imported automatically. The add-on works both ways, and the Companion App also
+      connects to a Tiller Foundation sheet.
     url: "https://www.tillerhq.com"
     btn_label: "Learn About Tiller"
     btn_class: "btn--inverse"
 feature_row_privacy:
-  - title: "Your Data Never Leaves Google"
+  - title: "Your Budget Stays in Google"
     excerpt: >
-      All processing happens inside your browser and within Google Sheets.
-      Transaction amounts, balances, and budget data are never sent to external servers.
-      Your spreadsheet is yours — delete the add-on and everything stays in your Drive.
+      Everything runs in your browser and on Google's own servers.
+      Your transactions, balances, and budget data never leave Google.
+      Only your email address is checked, once, to confirm your purchase.
+      Your spreadsheet is yours — remove the add-on and everything stays in your Drive.
 feature_row_mobile:
   - title: "Built for Mobile"
     excerpt: >

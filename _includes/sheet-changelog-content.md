@@ -1,5 +1,26 @@
 <!-- ENTRIES -->
 
+## v27.0 — 2026-12-31
+
+Ultimate Envelopes is now a **Google Sheets add-on**, on the [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496). Install it once and updates arrive on their own, with no more copying a new sheet. It's a **free upgrade** for everyone who already bought Ultimate Envelopes. See [Moving to the Add-on](/ue26/move-to-addon/).
+
+### New
+- **One menu:** everything is under **Extensions → Ultimate Envelopes**
+- **Setup & Verify Sheet** builds every tab in a blank Google Sheet, or checks an older sheet and adds what's missing
+- **Payday window:** fund every envelope from one place. Fill from a template, **Fill remaining**, **Sweep all**, save the amounts as a new template, and **Undo** the last funding
+- **Budgets and Funding Templates** are tabs in the same window. Add, rename and delete templates there
+- **UE Tools:** templates, theme, maintenance and setup in one window
+- **Update Templates:** shows which of your tabs have a newer version and what changed, and updates the ones you pick
+- **Themes** for the sheet's colors
+- **Turn Off Old Sheet Code** helps an older sheet hand over to the add-on
+- **30-day free trial** with everything unlocked, shared with the Companion App
+
+### Improvements
+- **Envelope status bars** show how much of each envelope's money is left
+- **Average Spend** is a monthly average over the last 12 months
+- **Privacy:** the add-on can open only the sheet you're using and files you pick yourself
+
+
 ## v26.11.0 — 2026-10-19
 
 This release makes major improvements to how budgets and funding templates are managed. Gone are the days of years and years of budget amounts piling up in the Categories sheet. Instead, they've moved to a new **Budget History** tab that records the month each amount starts. Your existing Categories sheet works just as before, and those columns are now read-only. Lastly, we've built a suite of tools to add, edit, and delete budget and template data, and it works in both the Sheet and the Companion App.

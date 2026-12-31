@@ -10,6 +10,10 @@
 {%- comment %} https://docs.google.com/presentation/d/1rmxwWa9P6_xHqonmh5ONXRS-jPc5XKbnv99Rjkhe04s/present {% endcomment -%}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+{%- if site.dev_site %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
+
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
   /* Help mode: the Companion App shows pages in its Help panel with

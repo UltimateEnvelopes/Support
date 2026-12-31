@@ -4,12 +4,13 @@
 
 @charset "utf-8";
 
-/* Brand green instead of the mint skin's default teal — this is the site's
+/* Brand teal: the logo teal darkened so white text on it stays readable
+   (contrast 5.6:1). This is the site's
    only accent color: buttons, links, search icon, form focus, notices,
    nav active states all derive from these two variables. */
-$primary-color: #1a4731;
-$link-color: #1a4731;
-$footer-background-color: #1a4731;
+$primary-color: #26717C;
+$link-color: #26717C;
+$footer-background-color: #26717C;
 
 /* Base text size — the theme grows the root font size with screen width
    (16 → 18 → 20 → 22px), which makes body text and headings oversized on
@@ -30,10 +31,10 @@ $doc-font-size-x-large: 18px;  // ≥ 1280px (large screens)
 
 /* Footer — match the dark green header */
 .page__footer {
-  background: #1a4731;
+  background: #26717C;
 
   a {
-    color: mix(#fff, #1a4731, 55%);
+    color: mix(#fff, #26717C, 55%);
 
     &:hover {
       color: #fff;
@@ -50,16 +51,16 @@ $doc-font-size-x-large: 18px;  // ≥ 1280px (large screens)
    alone since it already sits on this same green background. */
 .btn--primary,
 .btn--inverse {
-  background-color: #1a4731;
+  background-color: #26717C;
   color: #fff;
 
   &:visited {
-    background-color: #1a4731;
+    background-color: #26717C;
     color: #fff;
   }
 
   &:hover {
-    background-color: #143a28;
+    background-color: #1B5560;
     color: #fff;
   }
 }

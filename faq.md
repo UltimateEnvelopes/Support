@@ -16,7 +16,19 @@ Pick the FAQ for the part of Ultimate Envelopes you're using:
 
 ### How much does Ultimate Envelopes cost?
 
-**$19.99, one time**, for both the UE Sheet and the Companion App. There's no subscription. You can [try the Google Sheets add-on free for 30 days](https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496) first. See the [Pricing page](/pricing/) for details.
+Ultimate Envelopes is **only $19.99**, one time. That covers the UE Sheet add-on and the Companion App, and every future version. See the [Pricing page](/pricing/) for details.
+
+### Is there a free trial?
+
+Yes. Every Google account gets **one 30-day free trial** with everything unlocked, shared by the UE Sheet add-on and the Companion App. When it ends, your sheet and data keep working; the add-on's tools and the Companion App ask you to buy. See [Getting Started](/ue26/getting-started/#your-free-trial).
+
+### How does Ultimate Envelopes know I bought it?
+
+There's no license key. Buy with the **same email address as your Google account**, and it unlocks for that account in every sheet and in the Companion App. Bought with a different email? Write to [support@ultimateenvelopes.com](mailto:support@ultimateenvelopes.com?subject=Link%20my%20Ultimate%20Envelopes%20purchase) with both addresses and we'll link them.
+
+### I already bought Ultimate Envelopes. Do I have to pay again?
+
+No. **The add-on is a free upgrade** for everyone who already bought Ultimate Envelopes, whatever you paid for it. See [Moving to the Add-on](/ue26/move-to-addon/).
 
 ---
 

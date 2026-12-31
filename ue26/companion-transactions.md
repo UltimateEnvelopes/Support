@@ -11,58 +11,77 @@ Add, find, and categorize transactions without opening Google Sheets.
 
 ---
 
-## Your Transactions
+## Your Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
+{: #your-transactions}
 
-Transactions are grouped by day. Each day's header shows the date with that day's total right after it, for example **TUE, NOV 3 · −$104.00**. Tap a day to open or close it, or use **+** / **−** at the top of the list to open or close every day at once.
+The list starts with your newest transactions. Each day has a heading with its date and total, and a small count circle for each type of transaction that day: expenses, income and transfers. Months are separated by a banner showing the month's total; tap a banner to fold that month. Scroll down for older months.
 
 Each transaction shows:
 
 - The merchant's logo and description
-- The amount
+- The amount. Money coming in has a green strip: **Income** for money into an Income envelope (such as a paycheck), **Deposit** for anything else (refunds, credits, or money not categorized yet)
 - Its envelope, shown as a pill (tap it to change the envelope)
 - The account it came from
 
+Within a day, deposits come first, then purchases, then transfers.
+
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-list.jpg" alt="Transactions grouped by date with daily totals, each showing a merchant logo, description, amount, envelope pill, and account" caption="Transactions grouped by day" %}
+
+**The date strip** at the top shows a week at a time, with a dot under each date for each type of transaction on it. Tap a date to jump to it, or use the arrows for the week before or after. Tap the month above it to pick another month, or **Today** to come back.
 
 The bar at the bottom shows how many transactions are loaded and the date range they cover. To load more history, raise the **Transaction Record Limit** on the [Settings tab](/ue26/companion-settings/).
 
-The red number on the **Transactions** tab is how many transactions still need an envelope.
+The amber number on the **Transactions** tab is how many transactions still need an envelope.
 {: .notice--info}
 
 ---
 
-## The Toolbar <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## The Toolbar <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #the-transactions-menu}
 
-One row at the top of the list holds everything you need:
+One row at the top of the list holds everything you need, from left to right:
 
 | Control | What it does |
 |---|---|
-| **All** / **Uncategorized** | Show every transaction, or only the ones that still need an envelope. The number on Uncategorized is how many are left. |
-| **Search** | Type to find transactions. See [Search and Filter](#search-and-filter). |
-| **⌄** (chevron) | Open the full-width search and the detailed filters. Tap it again to close them. |
 | **＋** | Add a transaction. |
+| **View** | Choose **Month**, **Week**, **Day** or **Table**. See [Views](#views). |
+| **All** / **Uncategorized** | Show every transaction, or only the ones that still need an envelope. The number on Uncategorized is how many are left. |
+| **Filter** | Choose which types of transaction to show. See [Filter by Type](#filter-by-type). |
+| **Sort** | Newest first or oldest first. See [Sort Order](#sort-order). |
+| **Recurring** | Open [Recurring Transactions](/ue26/companion-recurring/). A dot means there are new suggestions. |
+| **Search** | Type to find transactions, with **Advanced** for more filters. On a phone, tap the magnifying glass first. See [Search and Filter](#search-and-filter). |
 
-To hide the row and give the list more room, tap **Transactions** in the tab bar again (the small arrow next to the name is the hint). Tap it once more to bring the row back. The app remembers your choice on each device.
+On a narrow phone, buttons that don't fit are tucked behind **⋯**. Tap it to see them. A dot on it means one of them has something new.
 
 ---
 
 ## Add a Transaction
 
-1. Tap **＋** at the end of the toolbar.
-2. Fill in the date, description, amount, envelope, and account.
+1. Tap **＋** at the start of the toolbar.
+2. Fill in the date, description, amount, envelope, and account. Add **Tags** if you like: your most-used tags are listed, and **More** lets you search for one or add a new one.
 3. Tap **Add Transaction**. It shows in the list right away and saves to your Google Sheet in the background.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form" caption="Adding a transaction from the side panel on desktop" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form with Date, Description, Amount, Envelope, Account and Tags" caption="Adding a transaction" %}
 
 ---
 
-## Search and Filter <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
+## Categorize Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
+{: #categorize-transactions}
+
+Transactions that still need an envelope show an amber **Choose envelope** pill (Tiller sheets: **Choose category**). Tap it to pick an envelope from the Recent, Frequent, Expense, Income, or Transfer tabs. The change shows straight away and saves in the background.
+
+When any transaction needs an envelope, a card at the top of the list shows how many. Tap **Review** to see only those transactions, or **✕** to hide the card.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transaction-categorization.jpg" alt="Envelope picker for categorizing a transaction, organized into Recent, Frequent, Expense, Income, and Transfer tabs" caption="Assigning an envelope to a transaction" %}
+
+---
+
+## Search and Filter <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #search-and-filter}
 
 Type in the search box to match a transaction's description, envelope, account, amount, date, or tags.
 
-For more, tap the **⌄** chevron. The search box moves to its own line and a filter card opens below it:
+For more, tap **Advanced** at the right end of the search box (a **⌄** chevron on a phone). A filter card opens below it:
 
 | Filter | What it does |
 |---|---|
@@ -79,19 +98,53 @@ While the filter card is open, the search box matches descriptions only. Use the
 
 ---
 
-## Categorize Transactions <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated</span>
-{: #categorize-transactions}
+## Views <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
+{: #views}
 
-Transactions that still need an envelope show a dashed **Choose envelope** pill (Tiller sheets: **Choose category**). Tap it to pick an envelope from the Recent, Frequent, Expense, Income, or Transfer tabs. The change shows straight away and saves in the background.
+Pick a view from the menu next to **＋**. The app opens on **Day** and remembers your choice on each device.
 
-When any transaction needs an envelope, a card at the top of the list shows how many. Tap **Review** to see only those transactions, or **✕** to hide the card.
+| View | What it shows |
+|---|---|
+| **Day** | Every day in one scrolling list, as described above. |
+| **Week** | A week at a time, a tall column for each day with every transaction listed. Tap a day for its details. |
+| **Month** | A calendar. Each date shows count circles for its transactions; tap a date to list them. |
+| **Table** | A table with a column for each detail. |
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-transaction-categorization.jpg" alt="Envelope picker for categorizing a transaction, organized into Recent, Frequent, Expense, Income, and Transfer tabs" caption="Assigning an envelope to a transaction" %}
+On a phone, the list always works like **Day**, so it's easy to scroll.
+
+---
+
+## Sort Order <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
+{: #sort-order}
+
+The list starts with the newest transactions at the top. Tap the **Sort** button to put the oldest at the top instead, and tap it again to switch back. Day and Table both follow it, and the app remembers your choice. Month and Week are always in date order, so the button is hidden there.
+
+---
+
+## Filter by Type <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
+{: #filter-by-type}
+
+Tap the **Filter** button to choose what's in the list: **Expenses**, **Income**, **Transfers** and **Expected**. Tap a type to hide or show it.
+
+**Expected** charges are upcoming [recurring](/ue26/companion-recurring/) charges that haven't arrived yet. They're hidden to start. Turn them on to see what's coming, with a dashed envelope pill and an **Expected** label, or a red **Late** label once one is overdue.
+
+The button shows what you've chosen:
+
+- **Grey outline:** the usual list.
+- **Orange ring:** expected charges are shown.
+- **Filled in, with a number:** you've hidden one or more types. The number is how many.
+
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-filter.jpg" alt="Transactions filter menu open with Expenses, Income, Transfers and Expected all on, and expected charges showing in the list" caption="The filter menu, with expected charges shown" %}
+
+**Late only** lists every overdue charge at once, whatever date you're looking at. Tap the ↺ button in the panel to go back to the default.
+
+You can match, skip or edit an expected charge right from the list. See [Match or Skip a Charge](/ue26/companion-recurring/#match-or-skip).
 
 ---
 
 ## Learn More
 
+- [Recurring Transactions](/ue26/companion-recurring/): subscriptions, bills and paychecks, and what's coming next
 - [Categorizing Transactions](/ue26/categorize-transactions/): suggested envelopes, confidence scores, and the full walkthrough
 - [Split Transaction](/ue26/split-transaction/): split one transaction across several envelopes
 - [Merchant Logos](/ue26/companion-settings/#merchant-logos): add logos for merchants the app doesn't recognize
