@@ -25,7 +25,7 @@ Make the app look and work the way you like. Settings live in two places:
 
 Tap **Settings** at the right end of the tab bar.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-tab.jpg" alt="Settings tab with palette, theme, and font size icons at the top, then Starting Tab, Transaction Record Limit, Merchant Logos, Sheet Connection, and the cache date at the bottom" caption="The Settings tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-settings-tab.jpg" alt="Settings tab with palette, theme, and font size icons at the top, then Starting Tab, Transaction Record Limit, Merchant Logos, Sheet Connection, and the cache date at the bottom" caption="The Settings tab" %}
 
 The three icons at the top right of the Settings card:
 
@@ -51,8 +51,8 @@ Looking for the Tiller shortcut? It moved to the **ⓘ** menu at the bottom righ
 {: .notice--info}
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-accent-color.jpg" alt="Settings page with an accent color picker open" caption="Personalizing the accent color" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-dark-mode.jpg" alt="Companion app in dark mode" caption="Dark Mode works across all tabs" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-settings-accent-color.jpg" alt="Settings page with an accent color picker open" caption="Personalizing the accent color" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-dark-mode.jpg" alt="Companion app in dark mode" caption="Dark Mode works across all tabs" %}
 </div>
 
 ---
@@ -92,7 +92,7 @@ The app shows a logo next to transactions from merchants it recognizes. Teach it
    - Tap **Ignore** for merchants that don't need a logo. They won't be suggested again.
 4. Tap **Save Selected**.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-merchant-mappings.jpg" alt="Merchant Mappings panel listing merchants with website fields and Ignore buttons, plus Save Selected and Clear" caption="Type a website to add a logo, or tap Ignore" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-merchant-mappings.jpg" alt="Merchant Mappings panel listing merchants with website fields and Ignore buttons, plus Save Selected and Clear" caption="Type a website to add a logo, or tap Ignore" %}
 
 **Don't see a merchant in the list?** Use **Add Manual Entry** at the top of the panel. Enter a word from the transaction description (for example, `starbucks`) and the website (`starbucks.com`), then tap **Add**.
 

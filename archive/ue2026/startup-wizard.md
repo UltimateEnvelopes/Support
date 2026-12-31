@@ -16,7 +16,7 @@ sidebar:
 
 Migrate with ease. The first time you open your copy of the sheet, the Startup Wizard walks you through getting set up. Pick the option that matches where you're starting from. Each one is explained below.
 
-{% include figure image_path="/assets/images/sheet-startup-wizard.jpg" alt="Startup Wizard with options to start fresh, upgrade, migrate from Tiller, set initial Payday amount, or load sample data" caption="The Startup Wizard" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-startup-wizard.jpg" alt="Startup Wizard with options to start fresh, upgrade, migrate from Tiller, set initial Payday amount, or load sample data" caption="The Startup Wizard" %}
 
 | If you… | Choose |
 |---|---|
@@ -114,7 +114,7 @@ The wizard **archives** your current sheets first, so nothing is lost. Then it r
 1. Select **Load Sample Data**, then click **Start**.
 2. Wait for each step to finish, then click **Close**.
 
-{% include figure image_path="/assets/images/sheet-startup-wizard-sample-data.jpg" alt="Startup Wizard loading sample data, showing progress through archiving sheets and copying sample transactions" caption="Loading sample data to explore Ultimate Envelopes before entering your own" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-startup-wizard-sample-data.jpg" alt="Startup Wizard loading sample data, showing progress through archiving sheets and copying sample transactions" caption="Loading sample data to explore Ultimate Envelopes before entering your own" %}
 
 When you're ready to use your own numbers, run the wizard again and choose **Start Fresh**, **Upgrade**, or **Migrate**.
 

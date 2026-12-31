@@ -29,7 +29,7 @@ Each transaction shows:
 - Its envelope, shown as a pill (tap it to change the envelope)
 - The account it came from
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-list.jpg" alt="Transactions grouped by date with daily totals, each showing a merchant logo, description, amount, envelope pill, and account" caption="Transactions grouped by day" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-transactions-list.jpg" alt="Transactions grouped by date with daily totals, each showing a merchant logo, description, amount, envelope pill, and account" caption="Transactions grouped by day" %}
 
 The bar at the bottom shows how many transactions are loaded and the date range they cover. To load more history, raise the **Transaction Record Limit** on the [Settings tab](/archive/ue2026/companion-settings/).
 
@@ -60,7 +60,7 @@ To hide the row and give the list more room, tap **Transactions** in the tab bar
 2. Fill in the date, description, amount, envelope, and account.
 3. Tap **Add Transaction**. It shows in the list right away and saves to your Google Sheet in the background.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-add-transaction.jpg" alt="Add Transaction form" caption="Adding a transaction from the side panel on desktop" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-add-transaction.jpg" alt="Add Transaction form" caption="Adding a transaction from the side panel on desktop" %}
 
 ---
 
@@ -93,7 +93,7 @@ Transactions that still need an envelope show a dashed **Choose envelope** pill 
 
 When any transaction needs an envelope, a card at the top of the list shows how many. Tap **Review** to see only those transactions, or **✕** to hide the card.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-transaction-categorization.jpg" alt="Envelope picker for categorizing a transaction, organized into Recent, Frequent, Expense, Income, and Transfer tabs" caption="Assigning an envelope to a transaction" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-transaction-categorization.jpg" alt="Envelope picker for categorizing a transaction, organized into Recent, Frequent, Expense, Income, and Transfer tabs" caption="Assigning an envelope to a transaction" %}
 
 ---
 

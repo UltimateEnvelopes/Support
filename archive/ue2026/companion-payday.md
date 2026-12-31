@@ -35,14 +35,14 @@ Envelopes are grouped by their funding account. Tap an account to open it, or us
 
 When you change the month, Payday shows **Loading Payday data…** until that month's numbers are in.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-overview.jpg" alt="Payday tab showing Available to Fund and Remaining to Fund, Show Payday Controls, and envelopes grouped by funding account" caption="The Payday tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-payday-overview.jpg" alt="Payday tab showing Available to Fund and Remaining to Fund, Show Payday Controls, and envelopes grouped by funding account" caption="The Payday tab" %}
 
 ---
 
 ## Each Envelope
 {: #each-envelope}
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-envelope.jpg" alt="Eating Out envelope on the Payday tab with funding amount box, plus-minus button, progress bar, balance, budget, funded, remaining, and notes" caption="An envelope on the Payday tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-payday-envelope.jpg" alt="Eating Out envelope on the Payday tab with funding amount box, plus-minus button, progress bar, balance, budget, funded, remaining, and notes" caption="An envelope on the Payday tab" %}
 
 - **Funding amount:** type how much to add.
   - Use **±** to make it negative and take money *out* of the envelope.
@@ -67,7 +67,7 @@ The amounts are saved to your sheet's **Funding Transactions**, and your envelop
 
 Tap **Show Payday Controls** to open them.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-controls.jpg" alt="Payday Controls with Funding Templates dropdown, Funding Date, and Sweep Eligible Envelopes button" caption="Payday Controls" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-payday-controls.jpg" alt="Payday Controls with Funding Templates dropdown, Funding Date, and Sweep Eligible Envelopes button" caption="Payday Controls" %}
 
 | Control | What it does |
 |---|---|
@@ -99,12 +99,12 @@ Templates save the amounts you usually give each envelope, for example one per p
 
 1. Tap **Payday** in the tab bar again to open the tools panel, then tap **Edit Templates**.
 
-   {% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-tools.jpg" alt="Payday tools panel with an Edit Templates button above Available to Fund" caption="The Payday tools panel" %}
+   {% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-payday-tools.jpg" alt="Payday tools panel with an Edit Templates button above Available to Fund" caption="The Payday tools panel" %}
 2. Choose the template to edit (for example, **Paycheck 1**, **Paycheck 2**). If you have more than fit on the screen, swipe the list or tap the **›** arrow.
 3. Change the amounts. Each account header shows how many envelopes have an amount and the total.
 4. Tap **Save Template**. To leave without saving, tap **×**.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-edit-templates.png" alt="Edit Templates on a phone: a plus button, then Paycheck 1 selected among the template pills with an arrow to see more, and Joint Checking envelope amounts below" caption="Editing a funding template" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-payday-edit-templates.png" alt="Edit Templates on a phone: a plus button, then Paycheck 1 selected among the template pills with an arrow to see more, and Joint Checking envelope amounts below" caption="Editing a funding template" %}
 
 Editing a template only changes its saved amounts. Nothing is funded until you use the template on the Payday screen and tap **Fund Envelopes**.
 {: .notice--info}
@@ -121,7 +121,7 @@ On a sheet using [Budget Tools](/archive/ue2026/budget-tools/), template changes
 3. Enter amounts for the envelopes that should get money from it.
 4. Tap **Save Template**. The new template now appears in the **Funding Templates** list.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-payday-new-template.png" alt="Edit Templates with the new template name box showing Bonus, and Add and Cancel buttons" caption="Adding a template in Edit Templates" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-payday-new-template.png" alt="Edit Templates with the new template name box showing Bonus, and Add and Cancel buttons" caption="Adding a template in Edit Templates" %}
 
 A new template is only kept once it has at least one amount saved.
 

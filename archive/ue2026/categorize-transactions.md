@@ -26,7 +26,7 @@ There are three ways to find them.
 2. **The Uncategorized Transactions card on the Insights tab.** It shows how many need categorizing and their total. Tap a transaction in the card to open it, or tap **Review now** to jump to the filtered list.
 3. **Scroll the Transactions list.** Look for the **Choose envelope** pills. Days that contain uncategorized transactions open automatically.
 
-{% include figure image_path="/assets/images/categorize-04-insights-card.png" alt="The Uncategorized Transactions card on Insights" caption="The Uncategorized Transactions card on Insights" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-04-insights-card.png" alt="The Uncategorized Transactions card on Insights" caption="The Uncategorized Transactions card on Insights" %}
 
 ## Categorize from the Transactions List
 
@@ -38,8 +38,8 @@ This is the fastest way when you have several to do.
 4. Tap the envelope you want. To look elsewhere, use the tabs on the left or the search box (see [Using the Select Envelope Picker](#using-the-select-envelope-picker)).
 5. The picker closes and the pill changes to the envelope name. The envelope's balance and the uncategorized count update straight away, and the change saves to your sheet in the background.
 
-{% include figure image_path="/assets/images/categorize-06-picker-suggested.png" alt="The Select Envelope picker on the Suggested tab" caption="The Select Envelope picker on the Suggested tab" %}
-{% include figure image_path="/assets/images/categorize-07-row-updated.png" alt="The row showing its new envelope" caption="The row showing its new envelope" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-06-picker-suggested.png" alt="The Select Envelope picker on the Suggested tab" caption="The Select Envelope picker on the Suggested tab" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-07-row-updated.png" alt="The row showing its new envelope" caption="The row showing its new envelope" %}
 
 If you are viewing only uncategorized transactions, the row disappears from the list once it has an envelope. When the last one is done, the full list comes back.
 
@@ -53,9 +53,9 @@ Use this when you want to check the transaction first, or change other fields at
 4. Tap the envelope you want. The field updates.
 5. Tap **Save Changes** at the bottom. Unlike the list, the details view does not save until you do this.
 
-{% include figure image_path="/assets/images/categorize-08-details.png" alt="The Transaction Details view" caption="The Transaction Details view" %}
-{% include figure image_path="/assets/images/categorize-08b-envelope-field.png" alt="Tap the Envelope field to pick an envelope. The branch icon next to it splits the transaction" caption="Tap the Envelope field to pick an envelope. The branch icon next to it splits the transaction" %}
-{% include figure image_path="/assets/images/categorize-09-save-changes.png" alt="The Save Changes button after picking an envelope" caption="The Save Changes button after picking an envelope" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-08-details.png" alt="The Transaction Details view" caption="The Transaction Details view" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-08b-envelope-field.png" alt="Tap the Envelope field to pick an envelope. The branch icon next to it splits the transaction" caption="Tap the Envelope field to pick an envelope. The branch icon next to it splits the transaction" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-09-save-changes.png" alt="The Save Changes button after picking an envelope" caption="The Save Changes button after picking an envelope" %}
 
 You can edit other fields, like the description or notes, before tapping **Save Changes**. They all save together.
 
@@ -63,7 +63,7 @@ You can edit other fields, like the description or notes, before tapping **Save 
 
 The picker has a search box at the top, tabs down the left, and the envelopes on the right.
 
-{% include figure image_path="/assets/images/categorize-10-picker-overview.png" alt="The Select Envelope picker" caption="The Select Envelope picker" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-10-picker-overview.png" alt="The Select Envelope picker" caption="The Select Envelope picker" %}
 
 | Tab | What it shows |
 | --- | --- |
@@ -82,13 +82,13 @@ The picker has a search box at the top, tabs down the left, and the envelopes on
 
 The score is a guide. Pick whichever envelope is right; your choice teaches future suggestions.
 
-{% include figure image_path="/assets/images/categorize-11-confidence-scores.png" alt="An amber confidence score (60–84%) — a good match, but check it before you pick it" caption="An amber confidence score (60–84%) — a good match, but check it before you pick it" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-11-confidence-scores.png" alt="An amber confidence score (60–84%) — a good match, but check it before you pick it" caption="An amber confidence score (60–84%) — a good match, but check it before you pick it" %}
 
 ### Search
 
 Type part of an envelope's name in the search box. Results come from every tab, including hidden envelopes, which show an eye-slash icon.
 
-{% include figure image_path="/assets/images/categorize-12-search.png" alt="Typing “clot” in the search box finds Clothing" caption="Typing “clot” in the search box finds Clothing" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-12-search.png" alt="Typing “clot” in the search box finds Clothing" caption="Typing “clot” in the search box finds Clothing" %}
 
 ### Show Hidden
 
@@ -115,7 +115,7 @@ The picker remembers the last tab you used, except Suggested, which only opens w
 
 See [Split Transaction](/archive/ue2026/split-transaction/) for the full walkthrough.
 
-{% include figure image_path="/assets/images/categorize-13-split.png" alt="Splitting a $98.15 receipt between Groceries and Shopping / Household — Save Split is ready once the lines add up" caption="Splitting a $98.15 receipt between Groceries and Shopping / Household — Save Split is ready once the lines add up" %}
+{% include figure image_path="/assets/images/archive-ue2026/categorize-13-split.png" alt="Splitting a $98.15 receipt between Groceries and Shopping / Household — Save Split is ready once the lines add up" caption="Splitting a $98.15 receipt between Groceries and Shopping / Household — Save Split is ready once the lines add up" %}
 
 ## Tips and Common Questions
 

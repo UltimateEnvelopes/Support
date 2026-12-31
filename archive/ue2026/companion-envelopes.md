@@ -29,7 +29,7 @@ Envelopes are organized in collapsible groups, just like the sheet. Tap an envel
 
 If your sheet has an **Emoji** column, each envelope's emoji shows in place of the envelope icon. Savings envelopes show the money bag and the emoji.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-balances.jpg" alt="Envelope balances view showing a list of envelopes with color-coded progress bars" caption="Envelope balances with color-coded progress bars and funded/spent/remaining detail" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-balances.jpg" alt="Envelope balances view showing a list of envelopes with color-coded progress bars" caption="Envelope balances with color-coded progress bars and funded/spent/remaining detail" %}
 
 **Looking at a different month?** Tap the month and year at the top of the screen.
 
@@ -48,8 +48,8 @@ Tap an envelope to open its details. Each section opens and closes with a tap, a
 | **Additional Details** | The envelope's setup: Funding Account, Group, Type, Savings Target, and tags for **Favorite**, **Sweep**, and **Hidden from funding**. |
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-recent-activity.png" alt="Clothing envelope details with Recent Activity open on the Spending tab, showing transactions grouped by month" caption="Recent Activity: Spending and Funding tabs" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-additional-details.png" alt="Additional Details showing the Setup card: Funding Account Joint Checking, Group Monthly, Type Expense, and a Favorite tag" caption="Additional Details: the envelope's setup" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-recent-activity.png" alt="Clothing envelope details with Recent Activity open on the Spending tab, showing transactions grouped by month" caption="Recent Activity: Spending and Funding tabs" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-additional-details.png" alt="Additional Details showing the Setup card: Funding Account Joint Checking, Group Monthly, Type Expense, and a Favorite tag" caption="Additional Details: the envelope's setup" %}
 </div>
 
 ### Edit an Envelope
@@ -73,7 +73,7 @@ The **Emoji** box sits to the left of the envelope's name, in both Edit Envelope
 
 To go back to the regular envelope icon, open the picker and tap **Remove**. **Done** closes it without changing anything.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-emoji-picker.png" alt="Edit Envelope for Cell with the emoji picker open at the bottom: Remove, Choose an emoji, Done, category icons, a Search box, Frequently used and Smileys and People emojis" caption="The emoji picker while editing an envelope" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-emoji-picker.png" alt="Edit Envelope for Cell with the emoji picker open at the bottom: Remove, Choose an emoji, Done, category icons, a Search box, Frequently used and Smileys and People emojis" caption="The emoji picker while editing an envelope" %}
 
 ---
 
@@ -89,12 +89,12 @@ Open any envelope for a full set of insights. The first card, **Summary**, shows
 After that come the charts: current balance, a 12-month spending history chart, spending comparisons, funding progress, and savings balance over time. Tap a bar or point on any chart to focus on that period.
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-summary.png" alt="Clothing envelope's Summary card: Balances current $75 and total $125, Spending this month -$56.64 and last month -$43.27, Budget $50 and Funded $100, Budget used 113% in red" caption="Summary" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-balance.jpg" alt="Envelope Insights balance view for an envelope" caption="Balance" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-history.jpg" alt="Spending history chart for an envelope showing monthly totals and a trend vs. the prior month" caption="Spending History" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-comparison.jpg" alt="Spending comparison chart for an envelope" caption="Spending Comparison" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-funding-progress.jpg" alt="Funding progress chart for an envelope" caption="Funding Progress" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-savings-balance.jpg" alt="Savings balance chart for an envelope" caption="Savings Balance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-insights-summary.png" alt="Clothing envelope's Summary card: Balances current $75 and total $125, Spending this month -$56.64 and last month -$43.27, Budget $50 and Funded $100, Budget used 113% in red" caption="Summary" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-insights-balance.jpg" alt="Envelope Insights balance view for an envelope" caption="Balance" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-insights-spending-history.jpg" alt="Spending history chart for an envelope showing monthly totals and a trend vs. the prior month" caption="Spending History" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-insights-spending-comparison.jpg" alt="Spending comparison chart for an envelope" caption="Spending Comparison" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-insights-funding-progress.jpg" alt="Funding progress chart for an envelope" caption="Funding Progress" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-insights-savings-balance.jpg" alt="Savings balance chart for an envelope" caption="Savings Balance" %}
 </div>
 
 You choose which charts appear, and in what order, in [Envelope Settings](#envelope-settings).
@@ -120,8 +120,8 @@ Open the envelope, expand **Budget & Templates**, and pick a tab.
 4. Tap **Save Funding**.
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-budget-templates-budget.png" alt="Budget and Templates on the Budget tab: Budget Month October 2026 marked Current month, budget $50.00, a New Amount box and Save Budget" caption="Budget tab" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-budget-templates-funding.png" alt="Budget and Templates on the Funding Templates tab: Paycheck 1 and Paycheck 2 at $25.00, a new row with Choose a template, Add Template and Save Funding" caption="Funding Templates tab, adding a template" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-budget-templates-budget.png" alt="Budget and Templates on the Budget tab: Budget Month October 2026 marked Current month, budget $50.00, a New Amount box and Save Budget" caption="Budget tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-budget-templates-funding.png" alt="Budget and Templates on the Funding Templates tab: Paycheck 1 and Paycheck 2 at $25.00, a new row with Choose a template, Add Template and Save Funding" caption="Funding Templates tab, adding a template" %}
 </div>
 
 Changes apply from the month you pick onward. Earlier months keep their amounts. Save buttons stay greyed out until you've changed something.
@@ -141,7 +141,7 @@ Tap **Envelopes** in the tab bar again (the small arrow next to the name is the 
 - **Group By pills:** Account, Group, Type, Visibility, or Off.
 - **New Envelope** creates an envelope, and **More Settings** opens Envelope Settings.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-tools.jpg" alt="Envelopes tools panel with filter pills, Group By pills, and New Envelope and More Settings buttons above the envelope list" caption="The Envelopes tools panel" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-tools.jpg" alt="Envelopes tools panel with filter pills, Group By pills, and New Envelope and More Settings buttons above the envelope list" caption="The Envelopes tools panel" %}
 
 ### More Settings
 
@@ -153,7 +153,7 @@ Tap **More Settings** in the tools panel.
 | **Progress Bar** | Show or hide each envelope's progress bar, and **Show expanded by default** to open every bar with its Funded, Spent, and Remaining. Envelopes you open or close yourself keep your choice. |
 | **Envelope Insight Charts** | Choose which cards appear when you open an envelope: Summary, Current Balance, Funding Progress, Spending Comparison, Spending History, Savings Plan. |
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-settings.png" alt="Envelope Settings panel with Progress Bar and Envelope Insight Charts numbered 1 to 6 starting with Summary" caption="Envelope Settings on a phone. The numbers show the order charts will appear" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-envelope-settings.png" alt="Envelope Settings panel with Progress Bar and Envelope Insight Charts numbered 1 to 6 starting with Summary" caption="Envelope Settings on a phone. The numbers show the order charts will appear" %}
 
 **Tip:** for columns and charts, the order you check them is the order they appear. The number next to each chart shows its position.
 {: .notice--info}

@@ -57,7 +57,7 @@ Migrating is optional. If you don't, the Sheet and the Companion App keep workin
 The read-only columns are shaded so they're easy to spot. They're formulas that fill in from Budget History, so anything typed there is replaced the next time they refresh.
 {: .notice--info}
 
-{% include figure image_path="/assets/images/sheet-categories-read-only.png" alt="Categories sheet after migrating: filter buttons on Category through Savings Target, dropdown arrows on the Paycheck 1 to Template 4 headers, and the template and Sep 2026 onward budget columns shaded" caption="After migrating, the template and monthly budget columns are shaded and fill in automatically. Each template header is a dropdown" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-categories-read-only.png" alt="Categories sheet after migrating: filter buttons on Category through Savings Target, dropdown arrows on the Paycheck 1 to Template 4 headers, and the template and Sep 2026 onward budget columns shaded" caption="After migrating, the template and monthly budget columns are shaded and fill in automatically. Each template header is a dropdown" %}
 
 ---
 
@@ -72,8 +72,8 @@ Before you can use Budget Tools, move your existing budgets and templates into B
 5. When it says **Success**, click **Close**.
 
 <div class="screenshot-grid">
-{% include figure image_path="/assets/images/sheet-budget-migrate.png" alt="Migrate Categories dialog asking which tab is the Categories sheet, with Categories selected and Cancel and Migrate buttons" caption="Pick the Categories tab" %}
-{% include figure image_path="/assets/images/sheet-budget-migrate-success.png" alt="Migrate Categories dialog showing Success: migrated 25 envelopes, 30 budget changes and 33 template amounts" caption="Done: a short summary of what moved" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-budget-migrate.png" alt="Migrate Categories dialog asking which tab is the Categories sheet, with Categories selected and Cancel and Migrate buttons" caption="Pick the Categories tab" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-budget-migrate-success.png" alt="Migrate Categories dialog showing Success: migrated 25 envelopes, 30 budget changes and 33 template amounts" caption="Done: a short summary of what moved" %}
 </div>
 
 Your current Categories sheet is copied to a backup tab before anything changes. The migration copies your funding template amounts and monthly budgets into Budget History. Then it turns those columns on Categories into read-only formulas.
@@ -81,7 +81,7 @@ Your current Categories sheet is copied to a backup tab before anything changes.
 
 After migrating, the Budget Tools menu shows its full set of options. Before migrating, it only shows **Migrate Categories Sheet**.
 
-{% include figure image_path="/assets/images/sheet-budget-tools-menu.png" alt="UE menu showing Refresh Envelope List, Add Envelope, Budget Tools and UE Tools, with Budget Tools open: Edit Budgets and Templates, Bulk Edit, Budget Settings, Refresh Categories Columns, Rename Template" caption="The Budget Tools menu after migrating" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-budget-tools-menu.png" alt="UE menu showing Refresh Envelope List, Add Envelope, Budget Tools and UE Tools, with Budget Tools open: Edit Budgets and Templates, Bulk Edit, Budget Settings, Refresh Categories Columns, Rename Template" caption="The Budget Tools menu after migrating" %}
 
 Use the latest version of the [UE Companion App](/archive/ue2026/companion-app/) with a migrated sheet. It saves budget and template changes to Budget History for you.
 {: .notice--warning}
@@ -117,8 +117,8 @@ The main editor, one envelope at a time.
 4. Make your change on either tab, then save.
 
 <div class="screenshot-grid">
-{% include figure image_path="/assets/images/sheet-edit-budgets-budget.png" alt="Edit Budgets and Templates dialog on the Budget tab: October 2026, Car Insurance, budget $166.67 for viewed month, New Amount box and Save Budget button" caption="Budget tab" %}
-{% include figure image_path="/assets/images/sheet-edit-budgets-templates.png" alt="Edit Budgets and Templates dialog on the Funding Templates tab: Paycheck 1 and Paycheck 2 at $83.33 each, with remove buttons, Save Funding and Add Template" caption="Funding Templates tab" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-edit-budgets-budget.png" alt="Edit Budgets and Templates dialog on the Budget tab: October 2026, Car Insurance, budget $166.67 for viewed month, New Amount box and Save Budget button" caption="Budget tab" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-edit-budgets-templates.png" alt="Edit Budgets and Templates dialog on the Funding Templates tab: Paycheck 1 and Paycheck 2 at $83.33 each, with remove buttons, Save Funding and Add Template" caption="Funding Templates tab" %}
 </div>
 
 **Budget tab**
@@ -151,8 +151,8 @@ Change many envelopes at once.
 5. Click **Save Changes**. Only the amounts you changed are written.
 
 <div class="screenshot-grid">
-{% include figure image_path="/assets/images/sheet-bulk-edit-budgets.png" alt="Bulk Edit dialog, Budgets tab, listing each category's current budget and a New Amount box" caption="Budgets tab" %}
-{% include figure image_path="/assets/images/sheet-bulk-edit-templates.png" alt="Bulk Edit dialog, Funding Templates tab, with Paycheck 1 and Paycheck 2 amounts per category, totals, and a New template name box" caption="Funding Templates tab" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-bulk-edit-budgets.png" alt="Bulk Edit dialog, Budgets tab, listing each category's current budget and a New Amount box" caption="Budgets tab" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-bulk-edit-templates.png" alt="Bulk Edit dialog, Funding Templates tab, with Paycheck 1 and Paycheck 2 amounts per category, totals, and a New template name box" caption="Funding Templates tab" %}
 </div>
 
 ---
@@ -183,7 +183,7 @@ The monthly budget columns on Categories (column O onward) show a run of months 
 2. Pick the **Number of future months**: 3, 6, 9, 12, 18, or 24. The default is 12.
 3. Click **Save**. The month columns on Categories update straight away.
 
-{% include figure image_path="/assets/images/sheet-budget-settings.png" alt="Budget Settings dialog with Number of Future Months set to 12 and a Save button" caption="Budget Settings" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-budget-settings.png" alt="Budget Settings dialog with Number of Future Months set to 12 and a Save button" caption="Budget Settings" %}
 
 The columns start one month before your budget month, so you can see last month alongside this one. The setting is saved on the **Budget History** tab (cell J1).
 {: .notice--info}

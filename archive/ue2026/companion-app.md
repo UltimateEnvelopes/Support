@@ -6,37 +6,37 @@ permalink: /archive/ue2026/companion-app/
 toc: true
 toc_label: "On This Page"
 companion_screenshots:
-  - image: /assets/images/companion-insights-dashboard.jpg
+  - image: /assets/images/archive-ue2026/companion-insights-dashboard.jpg
     alt: "Insights Dashboard showing account balances, envelope health, favorite envelopes, and recent transactions"
     caption: "Insights Dashboard"
-  - image: /assets/images/companion-envelope-balances.jpg
+  - image: /assets/images/archive-ue2026/companion-envelope-balances.jpg
     alt: "Envelope balances view showing a list of envelopes with color-coded progress bars"
     caption: "Envelope Balances"
-  - image: /assets/images/companion-transaction-categorization.jpg
+  - image: /assets/images/archive-ue2026/companion-transaction-categorization.jpg
     alt: "Envelope picker for categorizing a transaction"
     caption: "Add Transaction"
-  - image: /assets/images/companion-spending-history.jpg
+  - image: /assets/images/archive-ue2026/companion-spending-history.jpg
     alt: "Spending history chart for an envelope"
     caption: "Spending History"
-  - image: /assets/images/companion-balances-tab.jpg
+  - image: /assets/images/archive-ue2026/companion-balances-tab.jpg
     alt: "Balances tab showing accounts grouped by type with net worth total"
     caption: "Balances Tab"
-  - image: /assets/images/companion-account-insights.jpg
+  - image: /assets/images/archive-ue2026/companion-account-insights.jpg
     alt: "Account Insights view showing a balance history chart and latest transactions"
     caption: "Account Insights"
-  - image: /assets/images/companion-net-worth-trend.jpg
+  - image: /assets/images/archive-ue2026/companion-net-worth-trend.jpg
     alt: "Net worth trend chart"
     caption: "Net Worth Trend"
-  - image: /assets/images/companion-payday-funding.jpg
+  - image: /assets/images/archive-ue2026/companion-payday-funding.jpg
     alt: "Payday tab showing envelopes to fund with amounts and notes"
     caption: "Payday Funding"
-  - image: /assets/images/companion-payday-funding-templates.jpg
+  - image: /assets/images/archive-ue2026/companion-payday-funding-templates.jpg
     alt: "Funding Templates dropdown on the Payday tab"
     caption: "Funding Templates"
-  - image: /assets/images/companion-dark-mode.jpg
+  - image: /assets/images/archive-ue2026/companion-dark-mode.jpg
     alt: "Companion app in dark mode"
     caption: "Dark Mode"
-  - image: /assets/images/companion-settings-accent-color.jpg
+  - image: /assets/images/archive-ue2026/companion-settings-accent-color.jpg
     alt: "Settings page with an accent color picker open"
     caption: "Settings"
 sitemap: false
@@ -52,7 +52,7 @@ The UE Companion App is a browser-based web app that connects directly to your G
 
 [Get Started](/archive/ue2026/companion-setup/){: .btn .btn--primary }
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-insights-dashboard.jpg" alt="Companion App overview" caption="The UE Companion App" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-insights-dashboard.jpg" alt="Companion App overview" caption="The UE Companion App" %}
 
 ---
 
@@ -89,7 +89,7 @@ If you connected a **Tiller Foundation** sheet instead of a UE Sheet, the app sh
 
 Tap the small **ⓘ** icon at the bottom right of the footer, then **Help & Docs**, to open this support site inside the app. The title bar and tabs stay visible, so you can switch back any time. The same menu has **Open Tiller**, which opens my.tiller.com in a new tab.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-footer-info-menu.jpg" alt="The footer info menu open, showing Help & Docs and Open Tiller" caption="The ⓘ menu: Help & Docs and Open Tiller" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/companion-footer-info-menu.jpg" alt="The footer info menu open, showing Help & Docs and Open Tiller" caption="The ⓘ menu: Help & Docs and Open Tiller" %}
 
 - The ⓘ icon is hidden on the Settings tab.
 - Tap **↗** to open the page in a full browser tab, or **×** (or any tab) to close help.

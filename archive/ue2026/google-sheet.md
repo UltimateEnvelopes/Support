@@ -6,22 +6,22 @@ permalink: /archive/ue2026/google-sheet/
 toc: true
 toc_label: "On This Page"
 sheet_screenshots:
-  - image: /assets/images/sheet-envelopes-overview.jpg
+  - image: /assets/images/archive-ue2026/sheet-envelopes-overview.jpg
     alt: "Ultimate Envelopes Google Sheet showing envelope groups and balances"
     caption: "The Ultimate Envelopes Google Sheet"
-  - image: /assets/images/sheet-envelopes-tab.jpg
+  - image: /assets/images/archive-ue2026/sheet-envelopes-tab.jpg
     alt: "Envelopes tab showing groups with color-coded balance bars"
     caption: "Envelopes tab"
-  - image: /assets/images/sheet-envelopes-funding-view.jpg
+  - image: /assets/images/archive-ue2026/sheet-envelopes-funding-view.jpg
     alt: "Envelopes tab expanded to show Budget Amount, Funded, and Remaining to Fund columns"
     caption: "Envelopes — expanded funding view"
-  - image: /assets/images/sheet-tracker-tab.jpg
+  - image: /assets/images/archive-ue2026/sheet-tracker-tab.jpg
     alt: "Tracker tab showing Groceries envelope with transaction history"
     caption: "Tracker tab"
-  - image: /assets/images/sheet-balances-tab.jpg
+  - image: /assets/images/archive-ue2026/sheet-balances-tab.jpg
     alt: "Balances tab showing net worth and accounts grouped by type"
     caption: "Balances tab"
-  - image: /assets/images/sheet-payday-tab.jpg
+  - image: /assets/images/archive-ue2026/sheet-payday-tab.jpg
     alt: "Payday tab showing funding templates and envelope fund amounts"
     caption: "Payday tab"
 sitemap: false
@@ -37,7 +37,7 @@ The Google Sheet is the foundation of your Ultimate Envelopes budget. It's a tem
 
 [Get the Sheet on Gumroad](https://ultimateenvelopes.gumroad.com/l/2026){: .btn .btn--primary }
 
-{% include figure image_path="/assets/images/sheet-envelopes-overview.jpg" alt="Ultimate Envelopes Google Sheet showing envelope groups and balances" caption="The Ultimate Envelopes Google Sheet" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-envelopes-overview.jpg" alt="Ultimate Envelopes Google Sheet showing envelope groups and balances" caption="The Ultimate Envelopes Google Sheet" %}
 
 ---
 
@@ -59,15 +59,15 @@ The heart of your budget. Create envelopes for every spending category — Groce
 - Color-coded **status bars** show how healthy each envelope is at a glance
 - **Overdrawn envelopes** are highlighted in red so nothing slips by
 
-{% include figure image_path="/assets/images/sheet-envelopes-tab.jpg" alt="Envelopes tab showing groups with color-coded balance bars" caption="Envelope groups with color-coded status bars — green is healthy, red is overdrawn" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-envelopes-tab.jpg" alt="Envelopes tab showing groups with color-coded balance bars" caption="Envelope groups with color-coded status bars — green is healthy, red is overdrawn" %}
 
-{% include figure image_path="/assets/images/sheet-envelopes-funding-view.jpg" alt="Envelopes tab expanded to show Budget Amount, Funded, and Remaining to Fund columns" caption="Expanded view — budget, funded, and remaining-to-fund for each envelope" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-envelopes-funding-view.jpg" alt="Envelopes tab expanded to show Budget Amount, Funded, and Remaining to Fund columns" caption="Expanded view — budget, funded, and remaining-to-fund for each envelope" %}
 
 ### Tracker Tab
 
 Drill into any envelope for a full spending breakdown. The Tracker shows current balance, total actuals, % of budget spent, funded amount, and a complete transaction history.
 
-{% include figure image_path="/assets/images/sheet-tracker-tab.jpg" alt="Tracker tab showing Groceries envelope with transaction history" caption="Envelope detail — balance, spending %, and full transaction history" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-tracker-tab.jpg" alt="Tracker tab showing Groceries envelope with transaction history" caption="Envelope detail — balance, spending %, and full transaction history" %}
 
 ### Balances Tab
 
@@ -78,7 +78,7 @@ A live snapshot of all your accounts — checking, savings, credit cards, invest
 - Accounts grouped by type (Spending, Savings, Investments)
 - Alerts when accounts haven't been updated recently
 
-{% include figure image_path="/assets/images/sheet-balances-tab.jpg" alt="Balances tab showing net worth and accounts grouped by type" caption="All accounts and net worth — grouped by Spending, Savings, and Investments" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-balances-tab.jpg" alt="Balances tab showing net worth and accounts grouped by type" caption="All accounts and net worth — grouped by Spending, Savings, and Investments" %}
 
 ### Payday Tab
 
@@ -89,7 +89,7 @@ A structured workflow for funding your envelopes when you get paid. Choose a fun
 - Warning shown if you over-fill your envelopes
 - Envelopes organized by group with fund amounts and optional comments
 
-{% include figure image_path="/assets/images/sheet-payday-tab.jpg" alt="Payday tab showing funding templates and envelope fund amounts" caption="Payday funding workflow — select a template and fund your envelopes" %}
+{% include figure image_path="/assets/images/archive-ue2026/sheet-payday-tab.jpg" alt="Payday tab showing funding templates and envelope fund amounts" caption="Payday funding workflow — select a template and fund your envelopes" %}
 
 ---
 

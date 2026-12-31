@@ -29,7 +29,7 @@ Splits one transaction into two or more line items, each with its own envelope/c
 2. Next to the Envelope field, tap the small branch icon (⑂).
 3. This opens the Split Transaction screen.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/split-transaction-1.jpg" alt="Envelope field on an open transaction with a branch icon next to it, tooltip reading Split this transaction" caption="Tap the branch icon (⑂) next to the Envelope field to split a transaction" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/split-transaction-1.jpg" alt="Envelope field on an open transaction with a branch icon next to it, tooltip reading Split this transaction" caption="Tap the branch icon (⑂) next to the Envelope field to split a transaction" %}
 
 ### Option B — Split a Brand-New Transaction as You Add It
 
@@ -38,7 +38,7 @@ Splits one transaction into two or more line items, each with its own envelope/c
 3. Once those three are filled in, the same branch icon (⑂) appears next to the Envelope field.
 4. Tap it — this saves the transaction and immediately opens the Split Transaction screen for it. You don't need to pick an envelope first — you'll assign one per split line next.
 
-{% include figure image_path="/assets/images/split-transaction-2.jpg" alt="The split branch icon" caption="The branch icon (⑂) appears next to the Envelope field once Date, Amount, and Account are filled in" %}
+{% include figure image_path="/assets/images/archive-ue2026/split-transaction-2.jpg" alt="The split branch icon" caption="The branch icon (⑂) appears next to the Envelope field once Date, Amount, and Account are filled in" %}
 
 **Note:** Splitting isn't available on funding transactions (transfers into envelopes) — only regular transactions.
 
@@ -48,7 +48,7 @@ Splits one transaction into two or more line items, each with its own envelope/c
 
 The top card shows the original transaction (description, date, amount, account) for reference.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/split-transaction-3.jpg" alt="Split Transaction screen showing the original transaction card and two split lines, each with Description, Envelope, Amount, and Notes fields" caption="The Split Transaction screen" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/archive-ue2026/split-transaction-3.jpg" alt="Split Transaction screen showing the original transaction card and two split lines, each with Description, Envelope, Amount, and Notes fields" caption="The Split Transaction screen" %}
 
 Below it, each split line has:
 
@@ -62,8 +62,8 @@ Tap **+ Add another split** to add more lines — no fixed limit.
 The **Save** button doubles as a running balance check — it shows "Remaining: $X.XX" and stays greyed out until your split amounts add up to exactly the original total, at which point it turns into an active **Save Split** button.
 
 <div class="screenshot-grid">
-{% include figure image_path="/assets/images/split-transaction-4-remaining.jpg" alt="Greyed-out Save button showing Remaining: $-59.81 because the split amounts don't add up yet" caption="Greyed out until the splits balance" %}
-{% include figure image_path="/assets/images/split-transaction-4-save.jpg" alt="Active blue Save Split button once the split amounts add up to the original total" caption="Active once the splits add up exactly" %}
+{% include figure image_path="/assets/images/archive-ue2026/split-transaction-4-remaining.jpg" alt="Greyed-out Save button showing Remaining: $-59.81 because the split amounts don't add up yet" caption="Greyed out until the splits balance" %}
+{% include figure image_path="/assets/images/archive-ue2026/split-transaction-4-save.jpg" alt="Active blue Save Split button once the split amounts add up to the original total" caption="Active once the splits add up exactly" %}
 </div>
 
 **Cancel** backs out without saving anything.
@@ -76,7 +76,7 @@ The **Save** button doubles as a running balance check — it shows "Remaining: 
 - The additional splits are inserted as new rows directly below the original, so the whole group stays together in the sheet.
 - Any transaction that's part of a split shows a small branch icon in the Transactions list (same spot as the tag/notes icons) so it's easy to spot at a glance.
 
-{% include figure image_path="/assets/images/split-transaction-5.jpg" alt="Transactions list showing a branch icon next to a transaction, alongside the tag and notes icons" caption="Split transactions show a branch icon in the Transactions list" %}
+{% include figure image_path="/assets/images/archive-ue2026/split-transaction-5.jpg" alt="Transactions list showing a branch icon next to a transaction, alongside the tag and notes icons" caption="Split transactions show a branch icon in the Transactions list" %}
 
 ---
 
