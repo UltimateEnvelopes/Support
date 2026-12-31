@@ -41,7 +41,7 @@ Your choices are saved to a **Recurring Rules** tab in your Google Sheet, so the
 ## My Recurring
 {: #my-recurring}
 
-Your confirmed items, grouped by type, with a monthly total for each group. Use **Filter** to show only certain types, tags, frequencies, or **Active** or **Ended** items, and sort the list. Tap a group's header to fold it.
+Your confirmed items, grouped by type, with a monthly total for each group. Use **Filter** to show only certain types, tags, frequencies, or **Active**, **Ended** or **Skipped** items, and sort the list. Tap a group's header to fold it.
 
 An item is marked **Ended** when no charge has come for a while after the next one was due.
 
@@ -56,13 +56,14 @@ Tap **Edit** on an item to open its panel:
 |---|---|
 | **Status** | **Recurring** or **Ignore**. |
 | **Tags** | The tags put on its transactions. See [Recurring Tags](#recurring-tags). |
-| **Next date** | When the next charge is expected. The app works it out from your transactions; type a date to set it yourself, or **Use calculated** to go back. |
+| **Next date** | When the next charge is expected. The app works it out from your transactions; type a date to set it yourself, or **Use calculated** to go back. Changing how often the item comes (**Weekly**, **Monthly** and so on) changes this date too. |
 | **Amount** | The amount of the next charge only, for when you know this one will be different. |
+| **Match** and **Skip** | Match the next charge to a transaction, or skip it. See [Match or Skip a Charge](#match-or-skip). |
 | **Note** | Anything you want to remember about it. |
 
 Tap **Save** to keep your changes, or **Cancel** to drop them. **Delete rule** removes it.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-recurring-edit.jpg" alt="Mobile Wireless open for editing with Status, Tags, Next date, Amount and Note, and Delete rule, Cancel and Save" caption="Editing a recurring item" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-recurring-edit.jpg" alt="Mobile Wireless open for editing with Status, Tags, Next date, Amount, Match, Skip and Note, and Delete rule, Cancel and Save" caption="Editing a recurring item" %}
 
 ---
 
@@ -107,5 +108,26 @@ When a recurring item's next charge is due, it shows on the [Transactions tab](/
 - In the list and on the calendar it has a dashed envelope pill, an outlined count circle, and an **Expected** label, or a red **Late** label once it's overdue.
 - Expected charges are hidden to start. Turn them on with the filter button. See [Filter by Type](/ue26/companion-transactions/#filter-by-type).
 - When the real transaction arrives, it replaces the expected one.
+
+### Match or Skip a Charge <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
+{: #match-or-skip}
+
+Sometimes a charge comes in under a different name or amount, or doesn't come at all. Swipe the expected charge in from its right edge (or tap the edge) to see three buttons:
+
+| Button | What it does |
+|---|---|
+| **Match** | Pick the transaction that paid this charge. The closest ones by date and amount are listed first, or search all your transactions. It gets the item's tags and counts as its charge. |
+| **Skip** | This charge won't happen, for example a month you paused a subscription. The app moves on to the next one. |
+| **Edit** | Open the item to change its details. |
+
+<div class="screenshot-grid">
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-expected-actions.jpg" alt="A late Mobile Wireless charge in the Transactions list with Match, Skip and Edit buttons showing on its right side" caption="Match, Skip and Edit on an expected charge" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-match.jpg" alt="Match a transaction window for a $60.00 Mobile Wireless charge, with a search box and a list of transactions, each with a Match button" caption="Pick the transaction that paid the charge" %}
+</div>
+
+**Changed your mind?**
+
+- **Undo a match:** open the transaction and tap **Unmatch** in its Recurring row.
+- **Undo a skip:** on **My Recurring**, set the **Filter** status to **Skipped**, then tap **Undo**.
 
 The **Upcoming Recurring** card on [Insights](/ue26/companion-home/) lists everything due in the next 30 days.

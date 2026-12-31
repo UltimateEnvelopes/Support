@@ -31,7 +31,7 @@ Within a day, deposits come first, then purchases, then transfers.
 
 The bar at the bottom shows how many transactions are loaded and the date range they cover. To load more history, raise the **Transaction Record Limit** on the [Settings tab](/ue26/companion-settings/).
 
-The red number on the **Transactions** tab is how many transactions still need an envelope.
+The amber number on the **Transactions** tab is how many transactions still need an envelope.
 {: .notice--info}
 
 ---
@@ -50,6 +50,8 @@ One row at the top of the list holds everything you need, from left to right:
 | **Sort** | Newest first or oldest first. See [Sort Order](#sort-order). |
 | **Recurring** | Open [Recurring Transactions](/ue26/companion-recurring/). A dot means there are new suggestions. |
 | **Search** | Type to find transactions, with **Advanced** for more filters. On a phone, tap the magnifying glass first. See [Search and Filter](#search-and-filter). |
+
+On a narrow phone, buttons that don't fit are tucked behind **⋯**. Tap it to see them. A dot on it means one of them has something new.
 
 ---
 
@@ -128,13 +130,15 @@ Tap the **Filter** button to choose what's in the list: **Expenses**, **Income**
 
 The button shows what you've chosen:
 
+- **Grey outline:** the usual list.
+- **Orange ring:** expected charges are shown.
 - **Filled in, with a number:** you've hidden one or more types. The number is how many.
-- **Orange outline:** expected charges are shown.
-- **Plain:** the usual list.
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-filter.jpg" alt="Transactions filter menu open with Expenses, Income, Transfers and Expected all on, and expected charges showing in the list" caption="The filter menu, with expected charges shown" %}
 
-Tap the ↺ button in the panel to go back to the default.
+**Late only** lists every overdue charge at once, whatever date you're looking at. Tap the ↺ button in the panel to go back to the default.
+
+You can match, skip or edit an expected charge right from the list. See [Match or Skip a Charge](/ue26/companion-recurring/#match-or-skip).
 
 ---
 

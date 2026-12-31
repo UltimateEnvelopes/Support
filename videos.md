@@ -7,15 +7,10 @@ toc: true
 toc_label: "Videos"
 ---
 
-Watch these short videos to get up and running with Ultimate Envelopes quickly. All setup videos are also available as a [complete playlist on YouTube](https://www.youtube.com/playlist?list=PLkyFkpMDmOmnc26Oh4QCktm7XUX-7XNpd).
+Short videos on using the UE Sheet day to day. They're also available as a [playlist on YouTube](https://www.youtube.com/playlist?list=PLkyFkpMDmOmnc26Oh4QCktm7XUX-7XNpd).
 
----
-
-## Getting Started
-
-A walkthrough of the initial setup — copying the sheet, choosing UE or Tiller version, and opening the companion app for the first time.
-
-{% include video id="0kbGHSoEsjY" provider="youtube" %}
+**Setting up for the first time?** Follow [Getting Started](/ue26/getting-started/). These videos were recorded on an earlier version of the sheet, so small details may look different.
+{: .notice--info}
 
 ---
 

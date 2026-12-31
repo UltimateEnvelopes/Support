@@ -21,7 +21,7 @@ Ultimate Envelopes is **only $19.99**, one time. You pay once and keep it for go
 
 There's no subscription and nothing to renew.
 
-Tiller is separate. If you use the Tiller version, Tiller bills you for its own subscription.
+Tiller is separate and optional. If you use it to import your bank transactions, Tiller bills you for its own subscription.
 {: .notice--info}
 
 ---

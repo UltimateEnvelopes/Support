@@ -5,11 +5,11 @@ permalink: /
 header:
   overlay_color: "#1F5E67"
   side_carousel:
-    - image: "/assets/images/sheet-envelopes-overview.jpg"
+    - image: "/assets/images/sheet-27-overview.jpg"
       alt: "Ultimate Envelopes Google Sheet showing envelope groups and balances"
-    - image: "/assets/images/sheet-balances-tab.jpg"
+    - image: "/assets/images/sheet-27-balances.jpg"
       alt: "Balances tab showing net worth and accounts grouped by type"
-    - image: "/assets/images/sheet-payday-tab.jpg"
+    - image: "/assets/images/sheet-27-payday.jpg"
       alt: "Payday tab showing funding templates and envelope fund amounts"
     - image: "/assets/images/companion-insights-dashboard.jpg"
       alt: "Companion App Insights Dashboard"
@@ -17,7 +17,7 @@ header:
       alt: "Companion App envelope balances view"
   actions:
     - label: "Try It Free for 30 Days"
-      url: "/ue26/getting-started/"
+      url: "https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496"
     - label: "Get Ultimate Envelopes — Only $19.99"
       url: "https://ultimateenvelopes.gumroad.com/l/2026"
 excerpt: >
@@ -42,17 +42,17 @@ feature_row:
 feature_row_tiller:
   - title: "Works With or Without Tiller"
     excerpt: >
-      Choose the **standard version** and enter transactions manually,
-      or use the **Tiller version** to have your bank transactions imported automatically.
-      Both versions are included with every purchase.
+      Enter transactions yourself, or connect **Tiller** to have your bank transactions
+      imported automatically. The add-on works both ways, and the Companion App also
+      connects to a Tiller Foundation sheet.
     url: "https://www.tillerhq.com"
     btn_label: "Learn About Tiller"
     btn_class: "btn--inverse"
 feature_row_privacy:
   - title: "Your Budget Stays in Google"
     excerpt: >
-      All processing happens inside your browser and within Google Sheets.
-      Transaction amounts, balances, and budget data are never sent to external servers.
+      Everything runs in your browser and on Google's own servers.
+      Your transactions, balances, and budget data never leave Google.
       Only your email address is checked, once, to confirm your purchase.
       Your spreadsheet is yours — remove the add-on and everything stays in your Drive.
 feature_row_mobile:

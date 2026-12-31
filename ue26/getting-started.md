@@ -14,6 +14,8 @@ Ultimate Envelopes is a **Google Sheets add-on**. You install it once, and it bu
 
 ---
 
+<span id="marketplace-version"></span>
+
 ## Step 1: Install the Add-on
 
 1. Open [Ultimate Envelopes on the Google Workspace Marketplace]({{ site.marketplace_url }}).

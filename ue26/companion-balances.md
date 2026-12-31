@@ -13,7 +13,7 @@ View all your accounts and your net worth, then tap into any account for its bal
 
 ## Accounts and Net Worth
 
-Accounts are grouped by group, type, class, or institution, with your net worth at the top. Each group's header lines up with the table: its name under Account and its total under Balance.
+Accounts are grouped by group, type, class, or institution, with your net worth at the top. Each group's header lines up with the table: its name and number of accounts under Account, and its total under Balance.
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-balances-tab.jpg" alt="Balances tab showing Net Worth, then accounts grouped into assets and liabilities" caption="All accounts and net worth, grouped by type" %}
 
@@ -48,8 +48,8 @@ Tap **Balances** in the tab bar again (the small arrow next to the name is the h
 | Button | What it does |
 |---|---|
 | **＋** | Add an account that has no bank feed. |
-| **Group** | Group accounts by Group, Type, Class, Institution, or None. |
 | **Filter** | Show only the accounts marked **Hidden**, so you can open and unhide them. |
+| **Group** | Group accounts by Group, Type, Class, Institution, or None. |
 | **Update** | Type new balances for accounts without a bank feed. |
 | **Settings** | Open Balance Settings. |
 

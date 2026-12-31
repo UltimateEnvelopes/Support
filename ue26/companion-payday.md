@@ -25,6 +25,8 @@ At the top, three numbers keep you on track:
 
 A status pill next to them tells you when everything is covered.
 
+The **Payday** tab's icon helps too: a green **$** means there's money ready to fund, and a red **!** means you've funded more than you have.
+
 Below them is the [Payday bar](#the-payday-bar), with the funding date and the Payday tools.
 
 Envelopes are grouped by their funding account. Tap an account to open it, or use **+** / **−** to open or close them all. Each account's header shows how much its envelopes still need, or **$X over-funded** in red, with a red edge, when they have more than they need.

@@ -314,6 +314,6 @@ If you have questions about these Terms of Service, please contact us:
 
 ---
 
-*Last Updated: September 5, 2026*
+*Last Updated: December 17, 2026*
 
 **By using Ultimate Envelopes, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**

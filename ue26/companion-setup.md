@@ -13,9 +13,6 @@ The Companion App lives at one link: **[ultimateenvelopes.com/app](https://www.u
 
 New versions arrive on their own. You always get the latest app the next time you open the link.
 
-Set up the Companion App the old way (deploying it from a Companion App sheet)? You can stop using that copy. Open the link above instead, and connect the same budget sheet.
-{: .notice--info}
-
 ## Before You Start
 
 You need a budget sheet in your Google Drive for the app to connect to:

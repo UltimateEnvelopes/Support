@@ -27,4 +27,4 @@ For what each card shows and how to tap into it, see [The Cards](/ue26/companion
 
 ## Arrange the Dashboard
 
-Moving, resizing and hiding cards works just like on a UE Sheet. See [Arrange the Dashboard](/ue26/companion-home/#arrange-the-dashboard).
+Moving, resizing and hiding cards works just like on a UE Sheet. See [Arrange the Dashboard](/ue26/companion-home/#customize-the-dashboard).

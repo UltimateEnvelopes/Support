@@ -10,7 +10,7 @@ sidebar:
 
 These are the docs for **UE 2026**, kept for anyone still using a UE 2026 sheet with its own script. They're no longer updated.
 
-**Using the Ultimate Envelopes add-on?** See the [current documentation](/help/). **Ready to move?** [Moving to the Add-on](/ue26/move-to-addon/) shows two ways, and UE 2027 is a free upgrade.
+**Using the Ultimate Envelopes add-on?** See the [current documentation](/help/). **Ready to move?** [Moving to the Add-on](/ue26/move-to-addon/) shows two ways, and it's a free upgrade.
 {: .notice--info}
 
 ## UE Sheet

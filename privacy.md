@@ -9,7 +9,7 @@ toc_label: "Sections"
 
 
 **Effective Date:** January 1, 2026  
-**Last Updated:** December 16, 2026
+**Last Updated:** December 31, 2026
 
 Ultimate Envelopes ("the App") is a comprehensive envelope budgeting system built on Google Sheets that leverages Tiller for data aggregation. Your privacy is important, and this Privacy Policy explains what information is (and is not) collected, how it is used, and how it is protected.
 
@@ -54,8 +54,8 @@ Ultimate Envelopes accesses sensitive financial data (transaction amounts, merch
 
 ### Technical Safeguards
 
-**Client-Side Processing Only**
-- All financial data processing occurs entirely within your browser and Google Sheets
+**Processing Stays Within Google**
+- All financial data processing happens in your browser, in Google Sheets, and on Google's servers (Google Apps Script)
 - No financial data is transmitted to external servers or third-party services
 - Calculations and budget operations happen in real-time within your spreadsheet
 
@@ -234,4 +234,4 @@ For security-related inquiries, we will respond within 48 hours.
 
 **Your privacy is our priority. We are committed to protecting your financial data and maintaining transparency about our practices.**
 
-*Last Updated: December 16, 2026*
+*Last Updated: December 31, 2026*

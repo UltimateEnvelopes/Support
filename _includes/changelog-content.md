@@ -1,10 +1,16 @@
-## v27.0.0 — 2026-12-11
+## v27.0.0 — 2026-12-31
 
 ### New
 - **Recurring Transactions:** the app finds your subscriptions, bills, paychecks and transfers in your transactions. Each one gets a score from 0 to 100 based on how regular its timing and amount are and how many times it has come; tap its **Likely** or **Possible** pill to see why, in plain words
 - **My Recurring:** mark a series **Recurring** (pick one or more types) or **Ignore**. Your choices are saved to a new **Recurring Rules** tab in your sheet. The list is grouped by type with monthly totals, and you can filter, sort, collapse groups, and see which ones have ended
 - **Edit a recurring item:** tap **Edit** to change its status, tags, **Next date** and the **Amount** of the next charge, or add a note. **Save** and **Cancel** keep or drop your changes
 - **Make recurring from a transaction:** a transaction's details show which recurring item it belongs to, with **View**. If it isn't recurring yet, tap **Make recurring**, pick how often and the type, and save. You can also take one charge out of a series
+- **Match or skip an expected charge:** on Transactions, swipe an expected or late charge in from its right edge for **Match**, **Skip** and **Edit**. **Match** picks the transaction that paid it, for a charge that came in under another name or amount. **Skip** is for one that won't happen. You can undo both
+- **Late only** in the Transactions filter: every overdue charge in one list
+- **Funding & Spending** rings in an envelope's insights: how much of the budget is funded, and how much of the envelope's money is spent. They replace the Funding Progress chart
+- **Sort button** on Envelopes: by name or by balance
+- **Hidden envelopes with money in them** are flagged with a red **!**, and hiding one that isn't at $0 asks first
+- **Payday badge:** a green **$** on the Payday tab when there's money to fund, a red **!** when you've funded more than you have
 - **Recurring tags:** each series is tagged **Recurring**, its type and how often it comes (Weekly to Annual). New charges are tagged when your transactions load. **Remove tag** takes all of them off
 - **Upcoming Recurring** card on Insights: what's due in the next 30 days, with late charges flagged, suggestions and calendar links. Filter by Expense, Income or Transfer, and by type, tag or frequency
 - **Transactions views:** pick **Month**, **Week**, **Day** or **Table** from the menu next to **+**. The app opens on Day and remembers your choice. Expected charges show with an outlined circle and **Expected** (red **Late** when overdue), and tapping a day lists its transactions
@@ -19,11 +25,13 @@
 - **Payday bar:** the **Funding Date** and four round buttons on one slim line: **Fill from** (your funding templates as pills), **Show**, **Edit** and **Sweep**. The tab's old Payday Controls and tools panel are gone
 - **Payday summary:** Available to fund, Remaining to fund and Total funded side by side, with a status pill
 - **Payday:** the funding amount and its **±** are in one box. On larger screens, the Funding Progress column shows the progress bar; click it for the Balance, Budget, Funded and Remaining details. **Fund Envelopes** shows Saving… then Saved
+- **Group rows** on Envelopes and Balances show how many envelopes or accounts they hold, and how many envelopes are overdrawn
+- **Transactions on phones:** toolbar buttons that don't fit are tucked behind **⋯**
 - **Envelopes and Balances tools:** one row of round buttons, starting with **+**. **Filter** and **Group** open small panels; **Settings** opens the settings
 - **Envelope Settings, Balance Settings and the Settings tab** have a cleaner card layout with switches
 - **Transactions list:** every day in one scrolling list, a month at a time, on phones and in Day view on larger screens. Month banners show the month's total and fold away. The date strip has a dot for each type of transaction on a date and arrows for the week before and after
 - **Day headings** show a count circle for each type of transaction, so you can see a day's mix at a glance
-- **Money in** has a green **Deposit** or **Credit** strip, and each day lists Deposits, then Purchases, then Transfers
+- **Money in** has a green **Income** or **Deposit** strip, and each day lists Deposits, then Purchases, then Transfers
 - **Transactions toolbar:** **+**, the view menu, **All** / **Uncategorized**, then filter, sort and Recurring. Search and **Advanced** filters are one control
 - **Add Transaction:** a **Tags** field with your most-used tags, and **More** to search for or add a tag
 - **Uncategorized** transactions show a solid amber envelope pill everywhere (dashed now means an expected charge)

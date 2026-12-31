@@ -71,3 +71,5 @@ Your older sheet keeps working as it is. Its documentation is in the [documentat
 ## The Companion App
 
 The [Companion App](/ue26/companion-app/) works with either sheet. If you started a new sheet, open the Companion's **Settings → Sheet Connection** and choose the new one.
+
+**Set up your own copy of the Companion App?** You can stop using it. Open [ultimateenvelopes.com/app](https://www.ultimateenvelopes.com/app) instead and connect the same budget sheet. See [Getting Started](/ue26/companion-setup/).

@@ -44,7 +44,7 @@ Your sheet and your data keep working. The add-on's Payday, Budget and UE Tools 
 
 ### Does my financial data leave Google Sheets?
 
-No. All processing happens inside your browser and within Google's infrastructure. Your transaction amounts, account balances, and budget data are never sent to external servers.
+No. Everything runs in your browser and on Google's own servers. Your transaction amounts, account balances, and budget data never leave Google.
 
 The only thing that leaves Google is your Google account's email address, checked once to confirm your purchase. See the [Privacy Policy](/privacy/#license-check).
 
@@ -98,14 +98,14 @@ Use **Set starting payday amount** (**Extensions → Ultimate Envelopes → UE T
 
 ### How do I move money from one envelope to another?
 
-Say you want to move $100 from **Shopping** to **Groceries**. On the **Payday** tab:
+Say you want to move $100 from **Shopping** to **Groceries**:
 
-1. Enter **-100** in the **Fund Amount** next to Shopping.
-2. Enter **100** next to Groceries.
-3. Add a comment if you want — it's saved with the funding history.
-4. Choose **Select Action → Fund Envelopes**.
+1. Open **Extensions → Ultimate Envelopes → Payday → Fund Envelopes**.
+2. Enter **-100** next to Shopping.
+3. Enter **100** next to Groceries.
+4. Click **Fund**.
 
-{% include figure image_path="/assets/images/faq-envelope-transfer.jpg" alt="Payday tab with -100 next to Shopping and 100 next to Groceries" caption="Moving $100 from Shopping to Groceries" %}
+You can do the same on the sheet's **Payday** tab, in the **Fund Amount** column. See [Payday](/ue26/payday/).
 
 ### What is a funding account?
 

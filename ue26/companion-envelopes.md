@@ -16,7 +16,8 @@ See all your envelopes and their current balances at a glance, then tap into any
 
 Envelopes are organized in collapsible groups, just like the sheet. Tap an envelope to open its details.
 
-- **Sort:** tap the **Envelope** or **Current Balance** column header to sort by name or balance; tap again to reverse it. The groups are sorted the same way.
+- **Group rows** show how many envelopes are in the group and its total. A red count means that many are overdrawn.
+- **Sort:** tap the **Sort** button in [the tools row](#the-tools-panel) to order by name or balance. The groups are sorted the same way.
 - **% spent:** under each progress bar, how much of the envelope's money (its starting balance plus what was funded this month) has been spent.
 - **Open a progress bar:** tap it to see Funded, Spent, and Remaining. Each envelope remembers whether you left it open or closed.
 
@@ -66,6 +67,8 @@ Tap the **pencil** next to the envelope's name to edit it: name, emoji, group, t
 
 While you're editing, the pencil is replaced by an **eye**. Tap it to hide the envelope from funding, or show it again. Hidden envelopes drop out of the list right away (unless you're viewing **Hidden** or **All**).
 
+If the envelope still has money in it, or is overdrawn, the app asks first, so that money isn't forgotten. A red **!** on a group means one of its hidden envelopes doesn't have a $0 balance. Tap it to see which.
+
 ### Choose an Emoji
 {: #choose-an-emoji}
 
@@ -82,7 +85,7 @@ To go back to the regular envelope icon, open the picker and tap **Remove**. **D
 
 ---
 
-## Envelope Insights
+## Envelope Insights <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #envelope-insights}
 
 Open any envelope for a full set of insights. The first card, **Summary**, shows the numbers at a glance:
@@ -91,14 +94,16 @@ Open any envelope for a full set of insights. The first card, **Summary**, shows
 - **Spending:** This month and last month.
 - **Budget / Funding:** the envelope's Budget and how much is Funded, with a **Budget used** bar. The bar is green, turns amber near your budget, and red once you're over.
 
-After that come the charts: current balance, a 12-month spending history chart, spending comparisons, funding progress, and a savings plan toward the envelope's target. Tap a bar or point on any chart to focus on that period.
+After that come the charts: current balance, a 12-month spending history chart, spending comparisons, funding and spending, and a savings plan toward the envelope's target. Tap a bar or point on any chart to focus on that period.
+
+**Funding & Spending** has two rings. The outer ring is how much of the budget is funded. The inner ring is how much of the envelope's money (its starting balance plus what was funded) has been spent. Tap a ring, or a line below it, to see its amount.
 
 <div class="screenshot-grid">
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-summary.png" alt="Groceries envelope's Summary card: Balances current and total $444.63, Spending this month -$142.87 and last month -$513.28, Budget $600 and Funded $300, Budget used 24%" caption="Summary" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-balance.jpg" alt="Current Balance chart for the Groceries envelope" caption="Balance" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-history.jpg" alt="Spending History chart for the Groceries envelope showing monthly totals and a trend vs. the prior month" caption="Spending History" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-spending-comparison.jpg" alt="Spending Comparison chart for the Groceries envelope" caption="Spending Comparison" %}
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-funding-progress.jpg" alt="Funding Progress chart for the Groceries envelope" caption="Funding Progress" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-funding-progress.jpg" alt="Funding and Spending rings for the Groceries envelope: funded $300.00 (50%), spent $142.87 (24%), current balance $444.63, left to fund $300.00" caption="Funding & Spending" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-insights-savings-balance.jpg" alt="Savings Plan chart for the Car Maintenance envelope, 39% of the way to its target" caption="Savings Plan" %}
 </div>
 
@@ -147,11 +152,12 @@ Tap **Envelopes** in the tab bar again (the small arrow next to the name is the 
 | **＋** | Create a new envelope. |
 | **Filter** | Show Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All, or Hidden envelopes. Group totals add up only the envelopes you're showing. |
 | **Group** | Group envelopes by Account, Group, Type, Visibility, or Off. |
+| **Sort** | Order by name (A–Z or Z–A) or by balance (high to low or low to high). |
 | **Settings** | Open Envelope Settings. |
 
-**Filter** and **Group** open a small panel of pills. The button is filled in while a filter is on.
+**Filter**, **Group** and **Sort** each open a small panel of pills. The button is filled in while a filter is on.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-tools.jpg" alt="Envelopes tools row with the plus, Filter, Group and Settings buttons, and the Filter panel open showing Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All and Hidden pills" caption="The tools row with the Filter panel open" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-tools.jpg" alt="Envelopes tools row with the plus, Filter, Group, Sort and Settings buttons, and the Filter panel open showing Visible, Favorite, Overspent, Positive, Zero, Income, Transfer, All and Hidden pills" caption="The tools row with the Filter panel open" %}
 
 ### Rearrange Groups <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #rearrange-groups}
@@ -166,7 +172,7 @@ Tap **Settings** in the tools row. Settings are grouped in sections, with switch
 |---|---|
 | **Column Visibility** *(computer only)* | Choose columns: Spent, Budget, Funded, Remaining, Total Balance, Beginning Balance, Previous Spend, Transaction Count. Phones show envelopes as cards, so this section only appears on larger screens. |
 | **Progress Bar** | Show or hide each envelope's progress bar, and **Show expanded by default** to open every bar with its Funded, Spent, and Remaining. Envelopes you open or close yourself keep your choice. |
-| **Envelope Insight Charts** | Choose which cards appear when you open an envelope: Summary, Current Balance, Funding Progress, Spending Comparison, Spending History, Savings Plan. |
+| **Envelope Insight Charts** | Choose which cards appear when you open an envelope: Summary, Current Balance, Funding & Spending, Spending Comparison, Spending History, Savings Plan. |
 
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-envelope-settings.png" alt="Envelope Settings panel with Progress Bar and Envelope Insight Charts numbered 1 to 6 starting with Summary" caption="Envelope Settings. The numbers show the order charts will appear" %}
 

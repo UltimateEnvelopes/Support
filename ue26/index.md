@@ -7,9 +7,6 @@ toc: true
 toc_label: "On This Page"
 ---
 
-**Installed Ultimate Envelopes from the Google Workspace™ Marketplace?** Start with [Using the Marketplace Version](/ue26/getting-started/#marketplace-version).
-{: .notice--info}
-
 UE is the current release of Ultimate Envelopes. It consists of two components that work together:
 
 ---
@@ -26,11 +23,12 @@ A browser-based app that connects to your sheet. Use it on your phone or desktop
 
 ---
 
-## What's New in UE
+## What's New in Version 27
 
-- Add Transaction side panel on desktop
-- Spending History chart per envelope (12-month view)
-- Balances tab settings: group by type, class, or institution
-- Group expand/collapse state saved per device across sessions
-- Full dark mode across all tabs
-- Tiller version with automated transaction import
+- **The UE Sheet is now a Google Sheets add-on.** Install it once, and updates arrive on their own. See [Getting Started](/ue26/getting-started/).
+- **A Payday window:** fund every envelope from one place. See [Payday](/ue26/payday/).
+- **Recurring transactions:** the Companion App finds your subscriptions, bills and paychecks, and shows what's due next. See [Recurring Transactions](/ue26/companion-recurring/).
+- **New Transactions views:** Month, Week, Day and Table. See [Views](/ue26/companion-transactions/#views).
+- **A free 30-day trial** of everything. Already bought Ultimate Envelopes? Version 27 is a free upgrade.
+
+Have an older UE sheet? See [Moving to the Add-on](/ue26/move-to-addon/).

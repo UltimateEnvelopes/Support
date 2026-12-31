@@ -6,26 +6,26 @@ permalink: /ue26/google-sheet/
 toc: true
 toc_label: "On This Page"
 sheet_screenshots:
-  - image: /assets/images/sheet-envelopes-overview.jpg
+  - image: /assets/images/sheet-27-overview.jpg
     alt: "Ultimate Envelopes Google Sheet showing envelope groups and balances"
     caption: "The Ultimate Envelopes Google Sheet"
-  - image: /assets/images/sheet-envelopes-tab.jpg
+  - image: /assets/images/sheet-27-envelopes.jpg
     alt: "Envelopes tab showing groups with color-coded balance bars"
     caption: "Envelopes tab"
-  - image: /assets/images/sheet-envelopes-funding-view.jpg
+  - image: /assets/images/sheet-27-envelopes-funding.jpg
     alt: "Envelopes tab expanded to show Budget Amount, Funded, and Remaining to Fund columns"
     caption: "Envelopes — expanded funding view"
-  - image: /assets/images/sheet-tracker-tab.jpg
+  - image: /assets/images/sheet-27-tracker.jpg
     alt: "Tracker tab showing Groceries envelope with transaction history"
     caption: "Tracker tab"
-  - image: /assets/images/sheet-balances-tab.jpg
+  - image: /assets/images/sheet-27-balances.jpg
     alt: "Balances tab showing net worth and accounts grouped by type"
     caption: "Balances tab"
-  - image: /assets/images/sheet-payday-tab.jpg
+  - image: /assets/images/sheet-27-payday.jpg
     alt: "Payday tab showing funding templates and envelope fund amounts"
     caption: "Payday tab"
 header:
-  overlay_image: /assets/images/sheet-envelopes-overview.jpg
+  overlay_image: /assets/images/sheet-27-overview.jpg
   overlay_filter: 0.55
 excerpt: "Envelope budgeting in a Google Sheet you own."
 ---
@@ -37,7 +37,7 @@ The Google Sheet is the foundation of your Ultimate Envelopes budget. The **Ulti
 Try everything free for 30 days, then it's $19.99 one time for the add-on and the Companion App. See [Pricing](/pricing/).
 {: .notice--info}
 
-{% include figure image_path="/assets/images/sheet-envelopes-overview.jpg" alt="Ultimate Envelopes Google Sheet showing envelope groups and balances" caption="The Ultimate Envelopes Google Sheet" %}
+{% include figure image_path="/assets/images/sheet-27-overview.jpg" alt="Ultimate Envelopes Google Sheet showing envelope groups and balances" caption="The Ultimate Envelopes Google Sheet" %}
 
 ---
 
@@ -60,15 +60,15 @@ The heart of your budget. Create envelopes for every spending category — Groce
 - Color-coded **status bars** show how healthy each envelope is at a glance
 - **Overdrawn envelopes** are highlighted in red so nothing slips by
 
-{% include figure image_path="/assets/images/sheet-envelopes-tab.jpg" alt="Envelopes tab showing groups with color-coded balance bars" caption="Envelope groups with color-coded status bars — green is healthy, red is overdrawn" %}
+{% include figure image_path="/assets/images/sheet-27-envelopes.jpg" alt="Envelopes tab showing groups with color-coded balance bars" caption="Envelope groups with color-coded status bars — green is healthy, red is overdrawn" %}
 
-{% include figure image_path="/assets/images/sheet-envelopes-funding-view.jpg" alt="Envelopes tab expanded to show Budget Amount, Funded, and Remaining to Fund columns" caption="Expanded view — budget, funded, and remaining-to-fund for each envelope" %}
+{% include figure image_path="/assets/images/sheet-27-envelopes-funding.jpg" alt="Envelopes tab expanded to show Budget Amount, Funded, and Remaining to Fund columns" caption="Expanded view — budget, funded, and remaining-to-fund for each envelope" %}
 
 ### Tracker Tab
 
 Drill into any envelope for a full spending breakdown. The Tracker shows current balance, total actuals, % of budget spent, funded amount, and a complete transaction history.
 
-{% include figure image_path="/assets/images/sheet-tracker-tab.jpg" alt="Tracker tab showing Groceries envelope with transaction history" caption="Envelope detail — balance, spending %, and full transaction history" %}
+{% include figure image_path="/assets/images/sheet-27-tracker.jpg" alt="Tracker tab showing Groceries envelope with transaction history" caption="Envelope detail — balance, spending %, and full transaction history" %}
 
 ### Balances Tab
 
@@ -79,7 +79,7 @@ A live snapshot of all your accounts — checking, savings, credit cards, invest
 - Accounts grouped by type (Spending, Savings, Investments)
 - Alerts when accounts haven't been updated recently
 
-{% include figure image_path="/assets/images/sheet-balances-tab.jpg" alt="Balances tab showing net worth and accounts grouped by type" caption="All accounts and net worth — grouped by Spending, Savings, and Investments" %}
+{% include figure image_path="/assets/images/sheet-27-balances.jpg" alt="Balances tab showing net worth and accounts grouped by type" caption="All accounts and net worth, with each account's bank and envelope balance" %}
 
 ### Payday Tab
 
@@ -87,10 +87,10 @@ A structured workflow for funding your envelopes when you get paid. Choose a fun
 
 - **Funding templates** for each paycheck (Paycheck 1, Paycheck 2, etc.)
 - See exactly how much is **remaining to allocate** as you fund each envelope
-- Warning shown if you over-fill your envelopes
+- Warning shown if you put in more than you have
 - Envelopes organized by group with fund amounts and optional comments
 
-{% include figure image_path="/assets/images/sheet-payday-tab.jpg" alt="Payday tab showing funding templates and envelope fund amounts" caption="Payday funding workflow — select a template and fund your envelopes" %}
+{% include figure image_path="/assets/images/sheet-27-payday.jpg" alt="Payday tab showing funding templates and envelope fund amounts" caption="Payday funding workflow — select a template and fund your envelopes" %}
 
 You can also fund every envelope from one window with **Extensions → Ultimate Envelopes → Payday → Fund Envelopes**. See [Payday](/ue26/payday/).
 
@@ -117,11 +117,7 @@ The add-on adds an **Ultimate Envelopes** menu under **Extensions**:
 
 ## Videos
 
-### Getting Started Walkthrough
-
-A walkthrough of the initial setup in the older, copied version of the sheet — choosing the UE or Tiller version and opening the companion app for the first time. With the add-on, setup now starts from [Getting Started](/ue26/getting-started/) instead of copying a sheet.
-
-{% include video id="0kbGHSoEsjY" provider="youtube" %}
+These show everyday use of the sheet's tabs. They were recorded on an earlier version, so small details may look different. To set up the add-on, follow [Getting Started](/ue26/getting-started/).
 
 ### Envelope Balances
 
