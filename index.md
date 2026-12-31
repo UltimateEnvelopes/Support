@@ -16,7 +16,9 @@ header:
     - image: "/assets/images/companion-envelope-balances.jpg"
       alt: "Companion App envelope balances view"
   actions:
-    - label: "Get the Sheet — Pay What You Want"
+    - label: "Try It Free for 30 Days"
+      url: "https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496"
+    - label: "Get UE — $19.99"
       url: "https://ultimateenvelopes.gumroad.com/l/2026"
 excerpt: >
   Envelope budgeting built entirely in Google Sheets.

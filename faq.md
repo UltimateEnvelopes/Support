@@ -16,7 +16,7 @@ Pick the FAQ for the part of Ultimate Envelopes you're using:
 
 ### How much does Ultimate Envelopes cost?
 
-Ultimate Envelopes is **pay what you want**. See the [Pricing page](/pricing/) for details. If you find value in this sheet and you can afford to, please support UE.
+**$19.99, one time**, for both the UE Sheet and the Companion App. There's no subscription. You can [try the Google Sheets add-on free for 30 days](https://workspace.google.com/marketplace/app/ultimate_envelopes/393062744496) first. See the [Pricing page](/pricing/) for details.
 
 ---
 
