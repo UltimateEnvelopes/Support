@@ -109,6 +109,8 @@ When a recurring item's next charge is due, it shows on the [Transactions tab](/
 - Expected charges are hidden to start. Turn them on with the filter button. See [Filter by Type](/ue26/companion-transactions/#filter-by-type).
 - When the real transaction arrives, it replaces the expected one.
 
+The **Upcoming Recurring** card on [Insights](/ue26/companion-home/) lists everything due in the next 30 days.
+
 ### Match or Skip a Charge <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #match-or-skip}
 
@@ -129,5 +131,3 @@ Sometimes a charge comes in under a different name or amount, or doesn't come at
 
 - **Undo a match:** open the transaction and tap **Unmatch** in its Recurring row.
 - **Undo a skip:** on **My Recurring**, set the **Filter** status to **Skipped**, then tap **Undo**.
-
-The **Upcoming Recurring** card on [Insights](/ue26/companion-home/) lists everything due in the next 30 days.
