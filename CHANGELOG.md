@@ -4,6 +4,14 @@ All notable changes to Ultimate Envelopes are documented here.
 
 ---
 
+## v27.0.1 — 2027-01-01
+
+### Fixes
+- **Debts you type in now count as debts in your sheet.** A balance typed in for a loan, mortgage or other liability without a bank feed was added to your money in the UE Sheet's totals instead of subtracted. Debts you entered before are corrected the first time you open the app, so totals and net worth in your sheet may go down to the right amount
+- **When Google Sheets isn't responding,** the app tries again by itself. If that doesn't help, it shows a page that says so, with **Try Again**, instead of a Google error. Your sheet stays connected
+
+---
+
 ## v27.0.0 — 2026-12-31
 
 ### New
