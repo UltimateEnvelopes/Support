@@ -186,7 +186,11 @@ Ultimate Envelopes is free to try for 30 days, then a one-time purchase through 
 
 **Gumroad** is a separate service that processes your payment and keeps its own record of your purchase. Please see [Gumroad's Privacy Policy](https://gumroad.com/privacy) for how it handles your information.
 
-To have your license records deleted, email privacy@ultimateenvelopes.com. Deleting them means the app can no longer confirm your purchase or trial.
+**How long it's kept**
+
+We keep license records only as long as we need them to run the free trial, confirm purchases and help with support questions. After that, we delete them.
+
+To have your license records deleted sooner, email privacy@ultimateenvelopes.com. Your purchase stays on record with Gumroad, so the app can still confirm it unless it relied on a linked email address.
 
 ## 8. Tiller Money Integration
 
