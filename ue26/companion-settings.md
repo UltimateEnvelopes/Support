@@ -105,7 +105,7 @@ The saved copy is kept in your browser on each device. Private windows, and brow
 
 The app shows a logo next to transactions from merchants it recognizes. Teach it the ones it's missing by matching each merchant to its website, and manage the matches (rules) you've already made. Prefer no logos? Turn **Merchant Logos** off.
 
-On the **Settings** tab, tap **Merchant Logos** to open it, then tap **Update Logos** to open **Merchant Mappings**. It has two tabs: **New Merchants** and **Your Rules**.
+On the **Settings** tab, tap **Merchant Logos** to open it, then tap **Update Logos** to open the **Merchant Logos** screen. It has two tabs: **New Merchants** and **Your Rules**.
 
 ### New Merchants
 {: #new-merchants}
@@ -119,14 +119,19 @@ Your most frequent merchants that don't have a logo yet (up to 20, each with at 
 
 Tap **N transactions** under a merchant to see its transactions before you decide.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-merchant-mappings.jpg" alt="Merchant Mappings on the New Merchants tab: fresh market with thefreshmarket.com typed and its logo showing, acme corp payroll hidden, and Save Selected and Clear at the bottom" caption="Type a website to add a logo, or hide it" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-merchant-mappings.jpg" alt="The Merchant Logos screen on the New Merchants tab: fresh market with thefreshmarket.com typed and its logo showing, acme corp payroll hidden, and Save Selected and Clear at the bottom" caption="Type a website to add a logo, or hide it" %}
 
 When every frequent merchant has a logo or has been hidden, New Merchants says you're all caught up, and the window opens on **Your Rules**.
 
 ### Add a Rule Yourself
 {: #add-a-rule}
 
-Don't see a merchant? Use the bar at the top of either tab: type a **keyword** from the transaction description (for example, `starbucks`) and the **website** (`starbucks.com`), then tap **+**. It's saved straight away.
+Don't see a merchant? Add it yourself:
+
+1. On **Your Rules**, tap **Add a logo**. (On **New Merchants**, tap **Add it yourself** under the list.)
+2. Under **When a transaction says**, type a keyword from the transaction description, for example `starbucks`.
+3. Under **Show the logo from**, type the website, for example `starbucks.com`.
+4. Tap **Add**. It's saved straight away.
 
 - As you type the keyword, **Matches N transactions** shows how many transactions it would cover. Tap it to see them.
 - Type `ignore` as the website to show no logo for that merchant.
