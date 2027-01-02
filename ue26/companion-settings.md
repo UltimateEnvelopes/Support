@@ -128,7 +128,7 @@ When every frequent merchant has a logo or has been hidden, New Merchants says y
 
 Don't see a merchant? Add it yourself:
 
-1. On **Your Rules**, tap **Add a logo**. (On **New Merchants**, tap **Add it yourself** under the list.)
+1. On **Your Rules**, tap **+** next to the search. (On **New Merchants**, tap **Add it yourself** under the list.)
 2. Under **When a transaction says**, type a keyword from the transaction description, for example `starbucks`.
 3. Under **Show the logo from**, type the website, for example `starbucks.com`.
 4. Tap **Add**. It's saved straight away.

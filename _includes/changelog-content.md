@@ -6,7 +6,7 @@
 - **Choose whether new charges are tagged for you.** **Automatic Tags**, under Recurring Transactions, off: the app no longer adds tags to your sheet when a new charge matches a rule. The charge still shows under its rule. Turned back on, it tags the ones that came in meanwhile
 - **A shorter Settings page.** Recurring Transactions, Merchant Logos and Sheet Connection are closed at first. Tap the name to open one
 - **Turn merchant logos off.** With **Merchant Logos** off, lists show names only and the app stops asking Google for store logos
-- **Tidier Merchant Logos screen** (was Merchant Mappings). **New Merchants** shows just the merchants that need a logo. Adding one yourself moved to **Your Rules**, behind **Add a logo**, with a label on each box
+- **Tidier Merchant Logos screen** (was Merchant Mappings). **New Merchants** shows just the merchants that need a logo. Adding one yourself moved to **Your Rules**, behind the **+** beside search, with a label on each box
 - **Large text fits on phones.** With Font Size on Large or Extra Large, names, boxes and buttons in **Settings** no longer run off the card
 
 ### Transactions
