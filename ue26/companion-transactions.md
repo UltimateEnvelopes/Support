@@ -137,7 +137,7 @@ The button shows what you've chosen:
 - **Orange ring:** expected charges are shown.
 - **Filled in, with a number:** you've hidden one or more types. The number is how many.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-filter.jpg" alt="Transactions filter menu open with Expenses, Income, Transfers and Expected all on, and expected charges showing in the list" caption="The filter menu, with expected charges shown" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-transactions-filter.jpg" alt="Transactions filter menu open: Expenses, Income and Transfers on under Type, Expected on and Late only off under Timing, and expected charges showing in the list" caption="The filter menu, with expected charges shown" %}
 
 **Late only** lists every overdue charge at once, whatever date you're looking at. Tap the ↺ button in the panel to go back to the default.
 

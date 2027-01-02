@@ -37,7 +37,7 @@ companion_screenshots:
     alt: "Companion app in dark mode"
     caption: "Dark Mode"
   - image: /assets/images/companion-settings-accent-color.jpg
-    alt: "Settings page with an accent color picker open"
+    alt: "Settings tab with the palette icon at the top highlighted and labeled Accent color"
     caption: "Settings"
 header:
   overlay_image: /assets/images/companion-insights-dashboard-desktop.jpg

@@ -18,7 +18,7 @@ Make the app look and work the way you like. Settings live in two places:
 
 Tap **Settings** at the right end of the tab bar.
 
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-tab.jpg" alt="Settings tab with palette, theme, and font size icons at the top, then Starting Tab, Transaction Record Limit, Merchant Logos, Sheet Connection, and the cache date at the bottom" caption="The Settings tab" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-tab.jpg" alt="Settings tab with palette, theme, and font size icons at the top, then Starting Tab, Transaction Record Limit, Recurring Transactions (open, with the Automatic Tags and Expected Transactions switches), Merchant Logos, Sheet Connection, and the cache date at the bottom" caption="The Settings tab" %}
 
 The three icons at the top right of the Settings card:
 
@@ -49,7 +49,7 @@ Looking for help or the Tiller shortcut? They're in the **ⓘ** menu at the bott
 {: .notice--info}
 
 <div class="screenshot-grid">
-{% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-accent-color.jpg" alt="Settings page with an accent color picker open" caption="Personalizing the accent color" %}
+{% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-accent-color.jpg" alt="Settings tab with the palette icon at the top highlighted and labeled Accent color" caption="Tap the palette to change the accent color" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-dark-mode.jpg" alt="Companion app in dark mode" caption="Dark Mode works across all tabs" %}
 </div>
 
