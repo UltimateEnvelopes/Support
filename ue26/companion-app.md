@@ -75,7 +75,7 @@ The app has a tab for each part of your budget. Each page below covers what the 
 | [**Transactions**](/ue26/companion-transactions/) | Add, edit, search, and categorize transactions, in a list or a calendar |
 | [**Recurring**](/ue26/companion-recurring/) | Subscriptions, bills and paychecks: what's recurring and what's due next |
 | [**Payday**](/ue26/companion-payday/) | Fund your envelopes when you get paid, with funding templates |
-| [**Settings**](/ue26/companion-settings/) | Theme, font size, starting tab, merchant logos, and your sheet connection |
+| [**Settings**](/ue26/companion-settings/) | Theme, font size, starting tab, turning features on or off, merchant logos, and your sheet connection |
 
 **Tip:** on Envelopes and Balances, tap the tab you're already on to show its tools (the small arrow next to the name is the hint): add, filter, group, and that tab's settings. Transactions and Payday keep their tools at the top of the screen.
 {: .notice--info}

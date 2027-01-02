@@ -124,7 +124,10 @@ The list starts with the newest transactions at the top. Tap the **Sort** button
 ## Filter by Type <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27</span>
 {: #filter-by-type}
 
-Tap the **Filter** button to choose what's in the list: **Expenses**, **Income**, **Transfers** and **Expected**. Tap a type to hide or show it.
+Tap the **Filter** button to choose what's in the list. The choices are in two groups:
+
+- **Type:** **Expenses**, **Income** and **Transfers**. Tap one to hide or show it.
+- **Timing:** **Expected** and **Late only**. This group is hidden if you've turned **Expected Transactions** off in [Settings](/ue26/companion-settings/#turn-features-on-or-off).
 
 **Expected** charges are upcoming [recurring](/ue26/companion-recurring/) charges that haven't arrived yet. They're hidden to start. Turn them on to see what's coming, with a dashed envelope pill and an **Expected** label, or a red **Late** label once one is overdue.
 

@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Settings Tab"
-description: "Colors, text size, starting tab, merchant logos, and your sheet connection."
+description: "Colors, text size, starting tab, recurring transactions, merchant logos, and your sheet connection."
 permalink: /ue26/companion-settings/
 toc: true
 toc_label: "On This Page"
@@ -9,7 +9,7 @@ toc_label: "On This Page"
 
 Make the app look and work the way you like. Settings live in two places:
 
-- **The Settings tab** (this page) for app-wide choices: colors, text size, which tab opens first, and your sheet connection.
+- **The Settings tab** (this page) for app-wide choices: colors, text size, which tab opens first, which features you use, and your sheet connection.
 - **Each tab's own settings** for what that screen shows. Tap the tab again in the tab bar to show its tools row, then **Settings**. See [Envelope Settings](/ue26/companion-envelopes/#envelope-settings) and [Balance Settings](/ue26/companion-balances/#balance-settings).
 
 ---
@@ -28,17 +28,22 @@ The three icons at the top right of the Settings card:
 | **Sun** (Theme) | **Light Mode**, **Dark Mode**, or **System** (follows your phone or computer's setting and switches automatically). |
 | **AA** (Font size) | **Small**, **Default**, **Large**, or **Extra Large**. Everything grows with it: text, icons and buttons. |
 
+Each of these is saved **separately for phones and for larger screens** (tablets and computers), so you can use large text or dark mode on your phone without changing your computer.
+
 Below them:
 
 | Setting | What it does |
 |---|---|
 | **Starting Tab** | The tab the app opens to: **Insights**, **Envelopes**, **Balances**, **Transactions**, or **Payday**. |
 | **Transaction Record Limit** | How many recent transactions the app loads: **1000**, **2500**, or **5000**. Higher shows more history but loads more slowly. |
-| **Merchant Logos** | Tap **Update Logos** to add logos for merchants that don't have one yet, and to see, edit or delete the rules you've made. See [Merchant Logos](#merchant-logos) below. |
-| **Sheet Connection** | Shows which sheet the app is connected to, the Google account you're signed in with, and your **License**: your trial days left, or that you've bought it. Tap **Change Connected Sheet** to switch to a different one, or **Buy or check purchase** during your trial. |
+| **Recurring Transactions** | Turn [recurring transactions](/ue26/companion-recurring/) on or off. Open it for **Automatic Tags** and **Expected Transactions**. See [Turn Features On or Off](#turn-features-on-or-off). |
+| **Merchant Logos** | Show or hide logos. Open it for **Update Logos**, where you add logos for merchants that don't have one yet, and see, edit or delete the rules you've made. See [Merchant Logos](#merchant-logos) below. |
+| **Sheet Connection** | The name of your connected sheet. Open it to see which sheet the app is connected to, the Google account you're signed in with, and your **License**: your trial days left, or that you've bought it. Tap **Change Connected Sheet** to switch to a different one, or **Buy or check purchase** during your trial. |
 | **Cache last updated** | At the bottom left: when the app last read your sheet fresh. See [How the App Loads Your Data](#how-the-app-loads-your-data). |
 
-These choices are saved with your app, so they're the same on every device.
+**To open a setting that has an arrow** (<i class="fas fa-chevron-down" aria-hidden="true"></i>), tap its name. Tap the <i class="fas fa-circle-info" aria-hidden="true"></i> next to a setting to see what it does.
+
+The settings in this list are the same on every device you use.
 
 Looking for help or the Tiller shortcut? They're in the **ⓘ** menu at the bottom right of the footer (**Help & Docs** and **Open Tiller**), on every tab except Settings. See [Help Inside the App](/ue26/companion-app/#help-inside-the-app-now-available).
 {: .notice--info}
@@ -47,6 +52,27 @@ Looking for help or the Tiller shortcut? They're in the **ⓘ** menu at the bott
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-settings-accent-color.jpg" alt="Settings page with an accent color picker open" caption="Personalizing the accent color" %}
 {% include figure class="phone-screenshot" image_path="/assets/images/companion-dark-mode.jpg" alt="Companion app in dark mode" caption="Dark Mode works across all tabs" %}
 </div>
+
+---
+
+## Turn Features On or Off <span class="badge-new"><i class="fas fa-star" aria-hidden="true"></i> New in 27.1</span>
+{: #turn-features-on-or-off}
+
+Don't need something? Switch it off in **Settings**. Everything is on to start, and you can change your mind at any time.
+
+| Switch | When it's off |
+|---|---|
+| **Recurring Transactions** | No suggestions, no tags on new charges, no expected charges and no **Recurring** button. The two switches under it are hidden too. |
+| **Automatic Tags** | New charges that match your recurring items aren't tagged in your sheet. They still show under their item. |
+| **Expected Transactions** | No upcoming or late charges on the Transactions tab, and no **Upcoming Recurring** card on Insights. |
+| **Merchant Logos** | Names only, with no logos. The app stops asking Google for them. |
+
+**Automatic Tags** and **Expected Transactions** are under **Recurring Transactions**. Tap its name to see them.
+
+Turning a switch off doesn't delete anything. Your recurring items, the tags already in your sheet and your logo rules are all kept.
+
+- **Automatic Tags back on:** the app tags the charges that came in while it was off.
+- **Expected Transactions back on:** the **Expected** filter on the Transactions tab is turned on for you, so the charges show right away.
 
 ---
 
@@ -77,9 +103,9 @@ The saved copy is kept in your browser on each device. Private windows, and brow
 ## Merchant Logos <span class="badge-updated"><i class="fas fa-pen" aria-hidden="true"></i> Updated in 27</span>
 {: #merchant-logos}
 
-The app shows a logo next to transactions from merchants it recognizes. Teach it the ones it's missing by matching each merchant to its website, and manage the matches (rules) you've already made.
+The app shows a logo next to transactions from merchants it recognizes. Teach it the ones it's missing by matching each merchant to its website, and manage the matches (rules) you've already made. Prefer no logos? Turn **Merchant Logos** off.
 
-On the **Settings** tab, tap **Update Logos** to open **Merchant Mappings**. It has two tabs: **New Merchants** and **Your Rules**.
+On the **Settings** tab, tap **Merchant Logos** to open it, then tap **Update Logos** to open **Merchant Mappings**. It has two tabs: **New Merchants** and **Your Rules**.
 
 ### New Merchants
 {: #new-merchants}

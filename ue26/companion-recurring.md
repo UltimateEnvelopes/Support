@@ -9,6 +9,9 @@ toc_label: "On This Page"
 
 The app looks through your transactions for charges that repeat on a schedule: subscriptions, bills, paychecks, transfers and more. Confirm the ones that are real, and the app tags them, shows when the next one is due, and warns you when one is late.
 
+Don't want this? You can turn all of it off, or just the tags or the expected charges. See [Turn Features On or Off](/ue26/companion-settings/#turn-features-on-or-off).
+{: .notice--info}
+
 ---
 
 ## Open Recurring
@@ -88,6 +91,8 @@ Each confirmed item's transactions are tagged **Recurring**, plus its type (for 
 
 **New charges are tagged automatically** when your transactions load, but only for items you've confirmed as **Recurring**, and only charges from that item's own merchant. Suggestions and ignored items are never tagged.
 
+To stop the app from adding tags to your sheet, turn off **Automatic Tags** in **Settings** (under **Recurring Transactions**). Tags you already have stay.
+
 If a bill shows up under a new name on your statement, the app still counts it so the item isn't shown as late, but it doesn't tag it. Tag it yourself, or use **Make recurring** on the transaction.
 
 ### Tagged, No Rule
@@ -108,6 +113,7 @@ When a recurring item's next charge is due, it shows on the [Transactions tab](/
 - In the list and on the calendar it has a dashed envelope pill, an outlined count circle, and an **Expected** label, or a red **Late** label once it's overdue.
 - Expected charges are hidden to start. Turn them on with the filter button. See [Filter by Type](/ue26/companion-transactions/#filter-by-type).
 - When the real transaction arrives, it replaces the expected one.
+- Don't want to see them at all? Turn off **Expected Transactions** in [Settings](/ue26/companion-settings/#turn-features-on-or-off).
 
 The **Upcoming Recurring** card on [Insights](/ue26/companion-home/) lists everything due in the next 30 days.
 

@@ -1,3 +1,17 @@
+## v27.1.0 — 2027-01-01
+
+### Settings
+- **Phones have their own look.** Font size, light / dark theme and accent color are now saved separately for phones and for larger screens (tablets and computers). Both start with what you have now
+- **Turn recurring or expected transactions off.** Two new choices in **Settings**, both on to start with. **Recurring Transactions** off: no suggestions, automatic tags, expected charges or Recurring button. **Expected Transactions**, under it, off: no upcoming or late charges in Transactions, and no Upcoming Recurring card on Insights. Turning it on also picks **Expected** in the Transactions filter, so they show right away. Rules and tags you already have stay in your sheet
+- **Choose whether new charges are tagged for you.** **Automatic Tags**, under Recurring Transactions, off: the app no longer adds tags to your sheet when a new charge matches a rule. The charge still shows under its rule. Turned back on, it tags the ones that came in meanwhile
+- **A shorter Settings page.** Recurring Transactions, Merchant Logos and Sheet Connection are closed at first. Tap the name to open one
+- **Turn merchant logos off.** With **Merchant Logos** off, lists show names only and the app stops asking Google for store logos
+- **Large text fits on phones.** With Font Size on Large or Extra Large, names, boxes and buttons in **Settings** no longer run off the card
+
+### Transactions
+- **Clearer filter.** The filter's choices are in two labeled groups: **Type** (Expenses, Income, Transfers) and **Timing** (Expected, Late only)
+- **Dates stay on one line on phones.** Where there isn't room for "Thu, Dec 31", the day heading shows "Dec 31", and the day's total always fits
+
 ## v27.0.1 — 2027-01-01
 
 ### Fixes

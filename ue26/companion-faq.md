@@ -40,7 +40,7 @@ Everyone uses the same link. Each person signs in with their own Google account 
 
 ### Does my data leave Google?
 
-No. The app reads and writes your Google Sheet directly, and your amounts and balances stay in your Google account. Your email address is checked once to confirm your purchase (see the [Privacy Policy](/privacy/#license-check)). To show merchant logos, the app asks Google's icon service for the merchant's website icon. Only the merchant's web address is sent, never your transactions.
+No. The app reads and writes your Google Sheet directly, and your amounts and balances stay in your Google account. Your email address is checked once to confirm your purchase (see the [Privacy Policy](/privacy/#license-check)). To show merchant logos, the app asks Google's icon service for the merchant's website icon. Only the merchant's web address is sent, never your transactions. You can turn this off with **Merchant Logos** in [Settings](/ue26/companion-settings/#turn-features-on-or-off).
 
 ---
 
